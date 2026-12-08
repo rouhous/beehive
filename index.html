@@ -1,58 +1,45 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Beehive — مكتب الاستشارات</title>
-<style>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Beehive — مكتب الاستشارات</title><style>
 :root{--bg:#10162b;--wall:#1b2444;--floor:#27325c;--ink:#eef1ff;--doing:#2ecc8f;--wait:#ffb02e;--done:#6ea8ff}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 600px at 70% -10%,#2a3a7a,#10162b);color:var(--ink);font-family:system-ui,"Segoe UI",Tahoma,sans-serif;min-height:100vh}
+*{box-sizing:border-box}body{margin:0;background:#10162b;background:radial-gradient(1200px 600px at 70% -10%,#2a3a7a,#10162b);color:var(--ink);font-family:system-ui,"Segoe UI",Tahoma,sans-serif;min-height:100vh}
 header{padding:18px 16px 6px;text-align:center}
 h1{margin:0;font-size:30px;letter-spacing:.5px}h1 small{display:block;font-size:13px;font-weight:400;opacity:.7;margin-top:2px}
-.bar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.bar{text-align:center;margin:10px 0}.pill{display:inline-block;margin:3px}
 .pill{padding:5px 12px;border-radius:99px;font-size:13px;background:#ffffff14;border:1px solid #ffffff22}
 .pill b{margin-inline-start:4px}
 .live{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ff4d4d;margin-inline-end:6px;animation:blink 1.2s infinite}
 @keyframes blink{50%{opacity:.2}}
-.office{max-width:1100px;margin:8px auto 30px;padding:0 12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
-.room{position:relative;background:linear-gradient(#1f2a52 0 38%,var(--floor) 38%);border:2px solid #3a4a86;border-radius:16px;padding:12px;min-height:215px;overflow:hidden;box-shadow:0 8px 20px #0006}
+.office{max-width:1100px;margin:8px auto 30px;padding:0 12px;display:block;text-align:center;font-size:0}
+.room{display:inline-block;vertical-align:top;width:250px;margin:7px;text-align:right;font-size:16px;position:relative;background:linear-gradient(#1f2a52 0 38%,var(--floor) 38%);border:2px solid #3a4a86;border-radius:16px;padding:12px;min-height:215px;overflow:hidden;box-shadow:0 8px 20px #0006}
 .room.muse{border-color:#7c5cff;box-shadow:0 0 22px #7c5cff55}
-.room:before{content:"";position:absolute;inset:0 0 auto 0;height:38%;background:repeating-linear-gradient(90deg,#ffffff06 0 2px,transparent 2px 40px)}
+.room:before{content:"";position:absolute;top:0;left:0;right:0;height:38%;background:repeating-linear-gradient(90deg,#ffffff06 0 2px,transparent 2px 40px)}
 .sign{position:relative;font-size:12px;opacity:.8;display:flex;justify-content:space-between}
-.window{position:absolute;top:30px;inset-inline-start:12px;width:54px;height:34px;border-radius:5px;background:linear-gradient(#7fb7ff,#bfe0ff);opacity:.35}
-.person{position:relative;margin-top:26px;display:flex;align-items:flex-end;gap:10px}
-.av{font-size:46px;line-height:1;width:66px;height:66px;border-radius:50%;display:grid;place-items:center;background:var(--c);box-shadow:0 4px 0 #0005;animation:bob 2.4s ease-in-out infinite}
+.window{position:absolute;top:30px;right:12px;width:54px;height:34px;border-radius:5px;background:linear-gradient(#7fb7ff,#bfe0ff);opacity:.35}
+.person{position:relative;margin-top:26px;overflow:hidden}.av{float:right;margin-left:10px}
+.av{font-size:40px;width:66px;height:66px;border-radius:50%;display:block;text-align:center;line-height:66px;background:var(--c);box-shadow:0 4px 0 #0005;animation:bob 2.4s ease-in-out infinite}
 .waiting .av{animation:sway 3s ease-in-out infinite}.done .av{animation:none}
 @keyframes bob{50%{transform:translateY(-4px)}}@keyframes sway{50%{transform:rotate(-6deg)}}
-.desk{position:absolute;bottom:60px;inset-inline:12px;height:34px;background:#8a6a45;border-radius:8px 8px 4px 4px;box-shadow:0 5px 0 #5b4429}
-.desk:after{content:"";position:absolute;top:-22px;inset-inline-end:16px;width:44px;height:24px;background:#0c1228;border:3px solid #cfd6ff;border-radius:4px;animation:scr 2s infinite}
+.desk{position:absolute;bottom:60px;left:12px;right:12px;height:34px;background:#8a6a45;border-radius:8px 8px 4px 4px;box-shadow:0 5px 0 #5b4429}
+.desk:after{content:"";position:absolute;top:-22px;left:16px;width:44px;height:24px;background:#0c1228;border:3px solid #cfd6ff;border-radius:4px;animation:scr 2s infinite}
 .doing .desk:after{background:linear-gradient(#0c1228 0 30%,#2ecc8f 30% 36%,#0c1228 36% 55%,#2ecc8f 55% 61%,#0c1228 61%)}
 .waiting .desk:after{animation:none;background:#3a2a05}
 @keyframes scr{50%{filter:brightness(1.6)}}
 .who{position:relative}.who b{font-size:18px}.who span{display:block;font-size:12px;opacity:.7}
 .bubble{position:relative;margin-top:10px;background:#fff;color:#1a2040;border-radius:12px;padding:8px 10px;font-size:13px;line-height:1.5;z-index:2}
-.bubble:before{content:"";position:absolute;top:-7px;inset-inline-start:26px;border:7px solid transparent;border-top:0;border-bottom-color:#fff}
-.badge{position:absolute;top:10px;inset-inline-end:10px;font-size:11px;padding:3px 9px;border-radius:99px;font-weight:600;color:#10162b;z-index:3}
+.bubble:before{content:"";position:absolute;top:-7px;right:26px;border:7px solid transparent;border-top:0;border-bottom-color:#fff}
+.badge{position:absolute;top:10px;left:10px;font-size:11px;padding:3px 9px;border-radius:99px;font-weight:600;color:#10162b;z-index:3}
 .doing .badge{background:var(--doing)}.waiting .badge{background:var(--wait)}.done .badge{background:var(--done)}
 .dots i{display:inline-block;width:5px;height:5px;margin:0 1px;background:#1a2040;border-radius:50%;animation:d 1.2s infinite}.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
 @keyframes d{50%{transform:translateY(-4px)}}
-.walker{position:fixed;bottom:6px;font-size:28px;animation:walk 22s linear infinite;pointer-events:none;z-index:9}
+.walker{display:none;position:fixed;bottom:6px;font-size:28px;animation:walk 22s linear infinite;pointer-events:none;z-index:9}
 @keyframes walk{from{left:-8%}to{left:104%}}
 footer{text-align:center;font-size:12px;opacity:.6;padding:0 12px 24px}
-@media(max-width:560px){h1{font-size:24px}.office{grid-template-columns:1fr}}
-</style></head><body>
+@media(max-width:560px){h1{font-size:24px}.room{display:block;width:auto;margin:12px 0}}
+</style></head><body style="background:#10162b;color:#eef1ff">
 <header><h1>🐝 Beehive<small>خلية العمل · كاميرا داخل المكتب</small></h1>
-<div class="bar"><span class="pill"><span class="live"></span>مباشر</span><span class="pill">يعمل <b id="n1">0</b></span><span class="pill">بانتظارك <b id="n2">0</b></span><span class="pill">منجز <b id="n3">0</b></span><span class="pill" id="upd">—</span></div>
-<div class="pill" id="note" style="display:inline-block"></div></header>
-<main class="office" id="office"></main>
-<div class="walker">🚶</div>
-<footer>لوحة حالة فقط · تُحدَّث تلقائياً كل بضع دقائق من سير العمل الفعلي</footer>
+<div class="bar"><span class="pill"><span class="live"></span>مباشر</span><span class="pill">يعمل <b id="n1">6</b></span><span class="pill">بانتظارك <b id="n2">5</b></span><span class="pill">منجز <b id="n3">0</b></span></div>
+<div class="pill" id="note">المكتب يعمل — الفريق في اجتماع صباحي ممتد 🙂</div></header>
+<main class="office" id="office"><section class="room reception doing" style="--c:#f4b942;"><div class="window"></div><div class="sign"><span>Office Manager</span></div><span class="badge">يعمل الآن</span><div class="person"><div class="av" style="background:#f4b942">👔</div><div class="who"><b>سراج</b><span>Office Manager</span></div></div><div class="desk"></div><div class="bubble"><span class="dots"><i></i><i></i><i></i></span> توزيع المهام ومتابعة الفريق وتحديث لوحة المكتب</div></section><section class="room muse doing" style="--c:#7c5cff;"><div class="window"></div><div class="sign"><span>Wally · Muse</span></div><span class="badge">يعمل الآن</span><div class="person"><div class="av" style="background:#7c5cff">🪄</div><div class="who"><b>والي</b><span>Wally · Muse</span></div></div><div class="desk"></div><div class="bubble"><span class="dots"><i></i><i></i><i></i></span> مراجعة دفعات الامتحانات الواحدة تلو الأخرى</div></section><section class="room exams doing" style="--c:#ef6f6c;"><div class="window"></div><div class="sign"><span>Exams Desk</span></div><span class="badge">يعمل الآن</span><div class="person"><div class="av" style="background:#ef6f6c">📚</div><div class="who"><b>ليان</b><span>Exams Desk</span></div></div><div class="desk"></div><div class="bubble"><span class="dots"><i></i><i></i><i></i></span> اختباراتي: تدقيق وتصحيح الامتحانات وفق المنهج ونمط الوزارة</div></section><section class="room noor waiting" style="--c:#2bb3a3;"><div class="window"></div><div class="sign"><span>Noor Extension</span></div><span class="badge">بانتظار حسام</span><div class="person"><div class="av" style="background:#2bb3a3">🧩</div><div class="who"><b>نبيل</b><span>Noor Extension</span></div></div><div class="desk"></div><div class="bubble">⏳ إضافة نور (جاهز): قرار فايرفوكس/كروم بانتظار حسام</div></section><section class="room daftar waiting" style="--c:#4a90e2;"><div class="window"></div><div class="sign"><span>Daftar App</span></div><span class="badge">بانتظار حسام</span><div class="person"><div class="av" style="background:#4a90e2">📱</div><div class="who"><b>هدى</b><span>Daftar App</span></div></div><div class="desk"></div><div class="bubble">⏳ تطبيق دفتر: النسخة النهائية جاهزة لتجربتها على هاتفك</div></section><section class="room school doing" style="--c:#e07bb8;"><div class="window"></div><div class="sign"><span>School Site</span></div><span class="badge">يعمل الآن</span><div class="person"><div class="av" style="background:#e07bb8">🏫</div><div class="who"><b>رنا</b><span>School Site</span></div></div><div class="desk"></div><div class="bubble"><span class="dots"><i></i><i></i><i></i></span> إصلاحات موقع المدرسة ودفعة التعديلات الاثنتي عشرة</div></section><section class="room strategy waiting" style="--c:#8d6e63;"><div class="window"></div><div class="sign"><span>Strategy & Pricing</span></div><span class="badge">بانتظار حسام</span><div class="person"><div class="av" style="background:#8d6e63">💰</div><div class="who"><b>سالم</b><span>Strategy & Pricing</span></div></div><div class="desk"></div><div class="bubble">⏳ خطط التسويق والتسعير: بانتظار قرارك</div></section><section class="room android waiting" style="--c:#6aa84f;"><div class="window"></div><div class="sign"><span>Android Apps</span></div><span class="badge">بانتظار حسام</span><div class="person"><div class="av" style="background:#6aa84f">🤖</div><div class="who"><b>مها</b><span>Android Apps</span></div></div><div class="desk"></div><div class="bubble">⏳ نشر التطبيقات على أبتودون: معاينة الإصدار بانتظارك</div></section><section class="room ministry waiting" style="--c:#5c6bc0;"><div class="window"></div><div class="sign"><span>Ministry Liaison</span></div><span class="badge">بانتظار حسام</span><div class="person"><div class="av" style="background:#5c6bc0">🏛️</div><div class="who"><b>زكي</b><span>Ministry Liaison</span></div></div><div class="desk"></div><div class="bubble">⏳ ملف الوزارة وخطاب الطلب: بانتظار مراجعتك</div></section><section class="room audit doing" style="--c:#26a69a;"><div class="window"></div><div class="sign"><span>Audit & Quality</span></div><span class="badge">يعمل الآن</span><div class="person"><div class="av" style="background:#26a69a">🕵️</div><div class="who"><b>فارس</b><span>Audit & Quality</span></div></div><div class="desk"></div><div class="bubble"><span class="dots"><i></i><i></i><i></i></span> تدقيق التصميم وتنظيم المحتوى حسب الصفوف والمهارات</div></section><section class="room ads doing" style="--c:#ff8a65;"><div class="window"></div><div class="sign"><span>Ads & Growth</span></div><span class="badge">يعمل الآن</span><div class="person"><div class="av" style="background:#ff8a65">📣</div><div class="who"><b>دينا</b><span>Ads & Growth</span></div></div><div class="desk"></div><div class="bubble"><span class="dots"><i></i><i></i><i></i></span> إعلانات التطبيقات وإعداد أدسنس: دراسة الخيارات</div></section></main>
+<footer>لوحة حالة فقط · تُحدَّث كل بضع دقائق · آخر تحديث: 2026-12-08 20:30</footer>
 <script>
-const L={doing:"يعمل الآن",waiting:"بانتظار حسام",done:"تم ✓"};
-async function load(){let d;try{d=await (await fetch("status.json?"+Date.now())).json()}catch(e){return}
-let c={doing:0,waiting:0,done:0};const o=document.getElementById("office");
-o.innerHTML=d.staff.map(s=>{c[s.state]++;
-const b=s.state=="doing"?'<span class="dots"><i></i><i></i><i></i></span> ':s.state=="waiting"?"⏳ ":"✅ ";
-return `<section class="room ${s.room} ${s.state}" style="--c:${s.color}"><div class="window"></div><div class="sign"><span>🏢 ${s.en}</span></div><span class="badge">${L[s.state]}</span>
-<div class="person"><div class="av">${s.emoji}</div><div class="who"><b>${s.name}</b><span>${s.en}</span></div></div><div class="desk"></div><div class="bubble">${b}${s.task}</div></section>`}).join("");
-n1.textContent=c.doing;n2.textContent=c.waiting;n3.textContent=c.done;
-let t=new Date(d.updated);upd.textContent="آخر تحديث "+t.toLocaleTimeString("ar",{hour:"2-digit",minute:"2-digit"});
-note.textContent=d.office_note||""}
-load();setInterval(load,60000);
+(function(){try{var x=new XMLHttpRequest();x.open("GET","status.json?"+new Date().getTime(),true);x.onload=function(){try{var d=JSON.parse(x.responseText);var last=document.getElementsByTagName("footer")[0];if(d.updated!=="2026-12-08T20:30:00+04:00"){location.reload()}}catch(e){}};x.send()}catch(e){}setTimeout(function(){location.reload()},900000)})();
 </script></body></html>

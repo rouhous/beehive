@@ -1,0 +1,58 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beehive — مكتب الاستشارات</title>
+<style>
+:root{--bg:#10162b;--wall:#1b2444;--floor:#27325c;--ink:#eef1ff;--doing:#2ecc8f;--wait:#ffb02e;--done:#6ea8ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 600px at 70% -10%,#2a3a7a,#10162b);color:var(--ink);font-family:system-ui,"Segoe UI",Tahoma,sans-serif;min-height:100vh}
+header{padding:18px 16px 6px;text-align:center}
+h1{margin:0;font-size:30px;letter-spacing:.5px}h1 small{display:block;font-size:13px;font-weight:400;opacity:.7;margin-top:2px}
+.bar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.pill{padding:5px 12px;border-radius:99px;font-size:13px;background:#ffffff14;border:1px solid #ffffff22}
+.pill b{margin-inline-start:4px}
+.live{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ff4d4d;margin-inline-end:6px;animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.2}}
+.office{max-width:1100px;margin:8px auto 30px;padding:0 12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.room{position:relative;background:linear-gradient(#1f2a52 0 38%,var(--floor) 38%);border:2px solid #3a4a86;border-radius:16px;padding:12px;min-height:215px;overflow:hidden;box-shadow:0 8px 20px #0006}
+.room.muse{border-color:#7c5cff;box-shadow:0 0 22px #7c5cff55}
+.room:before{content:"";position:absolute;inset:0 0 auto 0;height:38%;background:repeating-linear-gradient(90deg,#ffffff06 0 2px,transparent 2px 40px)}
+.sign{position:relative;font-size:12px;opacity:.8;display:flex;justify-content:space-between}
+.window{position:absolute;top:30px;inset-inline-start:12px;width:54px;height:34px;border-radius:5px;background:linear-gradient(#7fb7ff,#bfe0ff);opacity:.35}
+.person{position:relative;margin-top:26px;display:flex;align-items:flex-end;gap:10px}
+.av{font-size:46px;line-height:1;width:66px;height:66px;border-radius:50%;display:grid;place-items:center;background:var(--c);box-shadow:0 4px 0 #0005;animation:bob 2.4s ease-in-out infinite}
+.waiting .av{animation:sway 3s ease-in-out infinite}.done .av{animation:none}
+@keyframes bob{50%{transform:translateY(-4px)}}@keyframes sway{50%{transform:rotate(-6deg)}}
+.desk{position:absolute;bottom:60px;inset-inline:12px;height:34px;background:#8a6a45;border-radius:8px 8px 4px 4px;box-shadow:0 5px 0 #5b4429}
+.desk:after{content:"";position:absolute;top:-22px;inset-inline-end:16px;width:44px;height:24px;background:#0c1228;border:3px solid #cfd6ff;border-radius:4px;animation:scr 2s infinite}
+.doing .desk:after{background:linear-gradient(#0c1228 0 30%,#2ecc8f 30% 36%,#0c1228 36% 55%,#2ecc8f 55% 61%,#0c1228 61%)}
+.waiting .desk:after{animation:none;background:#3a2a05}
+@keyframes scr{50%{filter:brightness(1.6)}}
+.who{position:relative}.who b{font-size:18px}.who span{display:block;font-size:12px;opacity:.7}
+.bubble{position:relative;margin-top:10px;background:#fff;color:#1a2040;border-radius:12px;padding:8px 10px;font-size:13px;line-height:1.5;z-index:2}
+.bubble:before{content:"";position:absolute;top:-7px;inset-inline-start:26px;border:7px solid transparent;border-top:0;border-bottom-color:#fff}
+.badge{position:absolute;top:10px;inset-inline-end:10px;font-size:11px;padding:3px 9px;border-radius:99px;font-weight:600;color:#10162b;z-index:3}
+.doing .badge{background:var(--doing)}.waiting .badge{background:var(--wait)}.done .badge{background:var(--done)}
+.dots i{display:inline-block;width:5px;height:5px;margin:0 1px;background:#1a2040;border-radius:50%;animation:d 1.2s infinite}.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+@keyframes d{50%{transform:translateY(-4px)}}
+.walker{position:fixed;bottom:6px;font-size:28px;animation:walk 22s linear infinite;pointer-events:none;z-index:9}
+@keyframes walk{from{left:-8%}to{left:104%}}
+footer{text-align:center;font-size:12px;opacity:.6;padding:0 12px 24px}
+@media(max-width:560px){h1{font-size:24px}.office{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>🐝 Beehive<small>خلية العمل · كاميرا داخل المكتب</small></h1>
+<div class="bar"><span class="pill"><span class="live"></span>مباشر</span><span class="pill">يعمل <b id="n1">0</b></span><span class="pill">بانتظارك <b id="n2">0</b></span><span class="pill">منجز <b id="n3">0</b></span><span class="pill" id="upd">—</span></div>
+<div class="pill" id="note" style="display:inline-block"></div></header>
+<main class="office" id="office"></main>
+<div class="walker">🚶</div>
+<footer>لوحة حالة فقط · تُحدَّث تلقائياً كل بضع دقائق من سير العمل الفعلي</footer>
+<script>
+const L={doing:"يعمل الآن",waiting:"بانتظار حسام",done:"تم ✓"};
+async function load(){let d;try{d=await (await fetch("status.json?"+Date.now())).json()}catch(e){return}
+let c={doing:0,waiting:0,done:0};const o=document.getElementById("office");
+o.innerHTML=d.staff.map(s=>{c[s.state]++;
+const b=s.state=="doing"?'<span class="dots"><i></i><i></i><i></i></span> ':s.state=="waiting"?"⏳ ":"✅ ";
+return `<section class="room ${s.room} ${s.state}" style="--c:${s.color}"><div class="window"></div><div class="sign"><span>🏢 ${s.en}</span></div><span class="badge">${L[s.state]}</span>
+<div class="person"><div class="av">${s.emoji}</div><div class="who"><b>${s.name}</b><span>${s.en}</span></div></div><div class="desk"></div><div class="bubble">${b}${s.task}</div></section>`}).join("");
+n1.textContent=c.doing;n2.textContent=c.waiting;n3.textContent=c.done;
+let t=new Date(d.updated);upd.textContent="آخر تحديث "+t.toLocaleTimeString("ar",{hour:"2-digit",minute:"2-digit"});
+note.textContent=d.office_note||""}
+load();setInterval(load,60000);
+</script></body></html>

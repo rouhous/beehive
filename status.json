@@ -1,0 +1,13 @@
+{"updated":"2026-12-08T20:30:00+04:00","office_note":"المكتب يعمل — الفريق في اجتماع صباحي ممتد 🙂","staff":[
+{"id":"siraj","name":"سراج","en":"Office Manager","room":"reception","emoji":"👔","color":"#f4b942","state":"doing","task":"توزيع المهام ومتابعة الفريق وتحديث لوحة المكتب"},
+{"id":"wally","name":"والي","en":"Wally · Muse","room":"muse","emoji":"🪄","color":"#7c5cff","state":"doing","task":"مراجعة دفعات الامتحانات الواحدة تلو الأخرى"},
+{"id":"layan","name":"ليان","en":"Exams Desk","room":"exams","emoji":"📚","color":"#ef6f6c","state":"doing","task":"اختباراتي: تدقيق وتصحيح الامتحانات وفق المنهج ونمط الوزارة"},
+{"id":"nabil","name":"نبيل","en":"Noor Extension","room":"noor","emoji":"🧩","color":"#2bb3a3","state":"waiting","task":"إضافة نور (جاهز): قرار فايرفوكس/كروم بانتظار حسام"},
+{"id":"huda","name":"هدى","en":"Daftar App","room":"daftar","emoji":"📱","color":"#4a90e2","state":"waiting","task":"تطبيق دفتر: النسخة النهائية جاهزة لتجربتها على هاتفك"},
+{"id":"rana","name":"رنا","en":"School Site","room":"school","emoji":"🏫","color":"#e07bb8","state":"doing","task":"إصلاحات موقع المدرسة ودفعة التعديلات الاثنتي عشرة"},
+{"id":"salem","name":"سالم","en":"Strategy & Pricing","room":"strategy","emoji":"💰","color":"#8d6e63","state":"waiting","task":"خطط التسويق والتسعير: بانتظار قرارك"},
+{"id":"maha","name":"مها","en":"Android Apps","room":"android","emoji":"🤖","color":"#6aa84f","state":"waiting","task":"نشر التطبيقات على أبتودون: معاينة الإصدار بانتظارك"},
+{"id":"zaki","name":"زكي","en":"Ministry Liaison","room":"ministry","emoji":"🏛️","color":"#5c6bc0","state":"waiting","task":"ملف الوزارة وخطاب الطلب: بانتظار مراجعتك"},
+{"id":"fares","name":"فارس","en":"Audit & Quality","room":"audit","emoji":"🕵️","color":"#26a69a","state":"doing","task":"تدقيق التصميم وتنظيم المحتوى حسب الصفوف والمهارات"},
+{"id":"dina","name":"دينا","en":"Ads & Growth","room":"ads","emoji":"📣","color":"#ff8a65","state":"doing","task":"إعلانات التطبيقات وإعداد أدسنس: دراسة الخيارات"}
+]}

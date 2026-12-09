@@ -744,6 +744,96 @@ setInterval(function(){
   loadProjects().then(function(){if(S.tab==="projects"||S.tab==="files")render()});
 },45000);
 
+/* ================= v3: app mode (standalone wrapper) ================= */
+(function(){
+  var css=document.createElement("style");
+  css.textContent=
+    "#top{padding-top:calc(env(safe-area-inset-top,0px))}"
+   +".scroll{overscroll-behavior:contain}"
+   +"#bub{position:fixed;left:12px;bottom:calc(72px + env(safe-area-inset-bottom,0px));width:48px;height:48px;border-radius:24px;border:1px solid #3a4a86;background:linear-gradient(180deg,#ffd166,#e9b64a);color:#1a1430;display:none;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.42);opacity:.94;z-index:40;cursor:pointer}"
+   +"#bub b{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;border-radius:10px;background:#ff4d4d;color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;padding:0 5px;border:2px solid #0d1226}"
+   +"#appbar{display:none;padding:8px 10px;background:#0b1022;border-top:1px solid #1e2750;flex:0 0 auto}"
+   +"#appbar .in{display:flex;align-items:center;gap:10px;background:#141b36;border:1px solid #3a4a86;border-radius:14px;padding:8px 12px}"
+   +"#appbar .tx{font-size:12px;color:#cdd5f7;line-height:1.35}"
+   +"#appbar button{border:0;border-radius:10px;padding:7px 12px;font-size:12px;font-weight:800;cursor:pointer}"
+   +"#appbar .yes{background:#ffd166;color:#1a1430}"
+   +"#appbar .no{background:transparent;color:#8e98c8}"
+   +"body.bhbar #list{padding-bottom:96px}"
+   +"#list{padding-bottom:96px}"
+   +"body.bhbar #bub{bottom:calc(142px + env(safe-area-inset-bottom,0px))}";
+  document.head.appendChild(css);
+
+  var bub=document.createElement("button");
+  bub.id="bub"; bub.type="button"; bub.title="الشات";
+  bub.innerHTML='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H8l-4 3v-5.5A8 8 0 0 1 12 4h1a8 8 0 0 1 8 8z"/></svg><b id="bubn">0</b>';
+  document.body.appendChild(bub);
+  bub.onclick=function(){
+    S.chat=null;
+    var pc=$("paneChat"); if(pc){pc.classList.remove("open"); pc.style.display="none";}
+    var ap=$("app"); if(ap) ap.style.display="flex";
+    S.tab="threads"; render(); updateBub();
+  };
+
+  var bar=document.createElement("div");
+  bar.id="appbar";
+  bar.innerHTML='<div class="in"><span class="tx" id="appbarTx"></span><button class="yes" id="appbarYes">تفعيل</button><button class="no" id="appbarNo">لاحقاً</button></div>';
+  document.body.appendChild(bar);
+  var ap0=$("app");
+  if(ap0){ ap0.insertBefore(bar, $("nav")||null); }
+
+  function updateBub(){
+    var n=unreadCount(), pcc=$("paneChat"), open=!!(pcc&&pcc.classList.contains("open"));
+    $("bubn").textContent=n>9?"9+":String(n);
+    $("bubn").style.display=n?"flex":"none";
+    bub.style.display=(!open && (n>0 || S.tab!=="threads"))?"flex":"none";
+    try{
+      if(n && navigator.setAppBadge) navigator.setAppBadge(n);
+      else if(!n && navigator.clearAppBadge) navigator.clearAppBadge();
+    }catch(e){}
+  }
+  var _render=render;
+  render=function(){_render(); updateBub();};
+  var _oc=openChat;
+  openChat=function(id){_oc(id); updateBub();};
+  if(typeof closeChat==="function"){
+    var _cc=closeChat;
+    closeChat=function(){_cc(); updateBub();};
+  }
+
+  function hideBar(){bar.style.display="none";document.body.classList.remove("bhbar");}
+  function ask(which){
+    var tx=$("appbarTx"), yes=$("appbarYes");
+    bar.style.display="flex";
+    document.body.classList.add("bhbar");
+    bar.style.justifyContent="center";
+    if(which==="install"){
+      tx.textContent="ثبّت Beehive على الشاشة، يفتح كتطبيق مستقل.";
+      yes.textContent="تثبيت";
+      yes.onclick=function(){ hideBar(); if(window.__bhPrompt){window.__bhPrompt.prompt(); window.__bhPrompt=null;} };
+    }else{
+      tx.textContent="فعّل التنبيهات حتى توصلك ردود الوكلاء وأنت خارج الصفحة.";
+      yes.textContent="تفعيل";
+      yes.onclick=function(){
+        hideBar();
+        try{ Notification.requestPermission(); }catch(e){}
+      };
+    }
+    $("appbarNo").onclick=function(){ hideBar(); };
+  }
+  window.addEventListener("beforeinstallprompt",function(e){
+    e.preventDefault(); window.__bhPrompt=e;
+    if(!localStorage.getItem("bh_inst_off")) ask("install");
+  });
+  $("appbarNo").addEventListener("click",function(){ try{localStorage.setItem("bh_inst_off","1")}catch(e){} });
+  window.addEventListener("appinstalled",function(){ bar.style.display="none"; try{localStorage.setItem("bh_inst_off","1")}catch(e){} });
+
+  setTimeout(function(){
+    if(S.tok && "Notification" in window && Notification.permission==="default" && !localStorage.getItem("bh_notif_off")){
+      if(bar.style.display!=="flex") ask("notif");
+    }
+  },2500);
+})();
+
 boot();
 })();
 </script>

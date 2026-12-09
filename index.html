@@ -199,7 +199,7 @@ function openTab(t){CUR=t;markTab();
  $("chatlog").innerHTML='<div class="cmtime">جارٍ التحميل…</div>';chatLoad()}
 function drawLog(msgs){var g=$("chatlog");g.innerHTML="";if(!msgs.length){g.innerHTML='<div class="cmtime">لا رسائل بعد. ابدأ المحادثة.</div>';return}
  for(var i=0;i<msgs.length;i++){var m=msgs[i],d=el("div","cm "+(m.f=="u"?"u":"a"));var tm=new Date(m.ts);var hh=tm.getHours(),mm=tm.getMinutes();if(mm<10)mm="0"+mm;
-  var who=(m.f=="u")?"أنت":(m.n||(CUR=="me"?"المساعد":"الزميل"));
+  var who=(m.f=="u")?"أنت":(m.n||(CUR=="me"?"المساعد":(CUR=="group"?"الزميل":nameOf(CUR))));
   d.innerHTML=esc(m.t)+"<small>"+who+" \u00b7 "+hh+":"+mm+"</small>";g.appendChild(d)}
  g.scrollTop=g.scrollHeight}
 function chatLoad(){if(!CHAT_ID)return;var want=CHAT_ID;

@@ -121,6 +121,7 @@ function apply(d,first){
     o.seat=seat}}
  var h1="",h2="",c1=0,c2=0;for(i=0;i<d.staff.length;i++){s=d.staff[i];var r='<div class="row" onclick="void 0"><span class="d" style="background:'+(cols[s.state]||"#999")+'"></span><b>'+s.name+'</b><small>'+s.en+' · '+OFFLBL[roomFor(s)]+'</small><br>'+s.task+'</div>';if(s.state=="wait"||s.state=="consult"){h2+=r;c2++}else{h1+=r;c1++}}
  $("l1").innerHTML=h1||'<div class="row">لا أحد حالياً</div>';$("l2").innerHTML=h2||'<div class="row">لا شيء بانتظارك</div>';$("n1").textContent="("+c1+")";$("n2").textContent="("+c2+")";
+ if($("tabbar")&&$("tabbar").innerHTML&&typeof buildTabs=="function")buildTabs();
 }
 function sel(id){var o=chars[id];if(!o)return;for(var k in chars)chars[k].el.className="ch";o.el.className="ch sel";var b=$("bub");b.style.display="block";b.textContent=o.s.name+": "+o.s.task;var x=o.x-b.offsetWidth/2;if(x<4)x=4;if(x+b.offsetWidth>1425)x=1425-b.offsetWidth;b.style.left=x+"px";b.style.top=(o.y-150)+"px"}
 var last=0;

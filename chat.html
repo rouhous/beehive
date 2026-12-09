@@ -234,14 +234,18 @@ function start(){
   });
 }
 function loadStatus(){
-  return fetch("status.json?_="+Date.now()).then(function(r){return r.json()}).then(function(d){
-    if(d&&d.staff&&d.staff.length){S.staff=d.staff;S.office=d;return}
+  function use(d){
+    if(d&&d.staff&&d.staff.length){S.staff=d.staff;S.office=d;return true}
+    return false;
+  }
+  return fetch(API+"/status?t="+Date.now()).then(function(r){return r.json()}).then(function(d){
+    if(use(d)) return;
     throw new Error("empty");
   }).catch(function(){
-    return api("/status",{}).then(function(x){
-      if(x&&x.staff&&x.staff.length){S.staff=x.staff;S.office=x}
-      else S.staff=S.staff||[];
-    }).catch(function(){S.staff=S.staff||[]});
+    return fetch("status.json?_="+Date.now()).then(function(r){return r.json()}).then(function(d){
+      if(use(d)) return;
+      throw new Error("empty");
+    }).catch(function(){ S.staff=S.staff||[]; });
   });
 }
 function ensureStaff(){

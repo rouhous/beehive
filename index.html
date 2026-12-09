@@ -125,6 +125,16 @@ function apply(d,first){
     o.seat=seat}}
  teamGrid(d);
 }
+function isUnread(id){var o=SUM&&SUM[id];return !!(o&&o.a&&o.a>(o.s||0))}
+function sumBody(){var b={};if(TOK)b.token=TOK;else if(LEGACY)b.code=LEGACY;else return null;return b}
+function sumLoad(){var b=sumBody();if(!b)return;
+ cfetch("/summary",b,function(st,d){
+  if(st==200&&d&&d.ok&&d.threads){SUM=d.threads;if(data&&data.staff)teamGrid(data)}
+  else if(st==401){clearTok();showLogin("انتهت الجلسة، أدخل الرمز من جديد")}})}
+function markSeen(id,msgs){var a=0,i;for(i=0;i<msgs.length;i++){var m=msgs[i];if(m.f!="u"&&(m.ts||0)>a)a=m.ts||0}
+ if(!a)return;var o=SUM[id];if(o&&(o.s||0)>=a)return;
+ var b=sumBody();if(!b)return;b.id=id;b.ts=a;
+ cfetch("/seen",b,function(st,d){if(st==200&&d&&d.ok){if(!SUM[id])SUM[id]={a:a,s:0};SUM[id].s=d.seen||a;if(data&&data.staff)teamGrid(data)}})}
 function stCol(st){if(st=="work"||st=="sup"||st=="meet")return "#2bd37a";if(st=="wait"||st=="consult")return "#ff9f1c";return "#e5484d"}
 function teamGrid(d){
  var g=$("teamgrid");if(!g)return;
@@ -132,7 +142,7 @@ function teamGrid(d){
  for(i=0;i<d.staff.length;i++){s=d.staff[i];if(s.state=="wait"||s.state=="consult")arr.unshift(s);else arr.push(s)}
  var h="";
  for(i=0;i<arr.length;i++){s=arr[i];
-  h+='<div class="tc" data-c="'+esc(s.id)+'"><span class="dd" style="background:'+stCol(s.state)+'"></span><span class="tx"><b>'+esc(s.name)+'</b><small>'+esc(s.en||"")+'</small><span class="st">'+esc(s.task||"")+'</span></span></div>'}
+  h+='<div class="tc" data-c="'+esc(s.id)+'" style="border-right:3px solid '+stCol(s.state)+'"><span class="dd" style="background:'+(isUnread(s.id)?"#e5484d":"#2bd37a")+'"></span><span class="tx"><b>'+esc(s.name)+'</b><small>'+esc(s.en||"")+'</small><span class="st">'+esc(s.task||"")+'</span></span></div>'}
  g.innerHTML=h;
  var cs=g.getElementsByTagName("div");
  for(i=0;i<cs.length;i++){if(cs[i].className=="tc")cs[i].onclick=function(){openTab(this.getAttribute("data-c"));window.scrollTo(0,0)}}
@@ -171,18 +181,18 @@ function parse(s){var m=/(\d+)-(\d+)-(\d+)T(\d+):(\d+):(\d+)([+-])(\d+):(\d+)/.e
 function fresh(){if(!data)return;var mins=Math.round((new Date().getTime()-parse(data.updated))/60000);var f=$("fresh");f.textContent="آخر تحديث مؤكد: "+(mins<1?"قبل أقل من دقيقة":"قبل "+mins+" دقيقة")+(mins>60?" (قد تكون الحالات قديمة)":"");f.className="pill"+(mins>60?" stale":"")}
 function size(){var w=$("wrap").clientWidth;if(!w)return;SC=w/1429;var s=$("stage");s.style.webkitTransform=s.style.transform="scale("+SC+")";$("wrap").style.height=(804*SC)+"px"}
 function load(first){var x=new XMLHttpRequest();x.open("GET","status.json?"+new Date().getTime(),true);x.onreadystatechange=function(){if(x.readyState==4&&x.status==200){try{var d=JSON.parse(x.responseText);data=d;apply(d,first);fresh()}catch(e){}}};x.send()}
-$("bgi").src=window.IMG_BG||"";window.onresize=size;size();load(true);setInterval(function(){load(false)},30000);setInterval(fresh,30000);
+$("bgi").src=window.IMG_BG||"";window.onresize=size;size();load(true);setInterval(function(){load(false)},30000);setInterval(fresh,30000);setInterval(sumLoad,45000);
 
 // ---- private app: session, tabs, chat ----
 var CHAT_API="https://beehive-chat.jahezsupportnoor.workers.dev";
-var TOK="",LEGACY="",CHAT_ID=null,CUR="offices",LOADED=false;
+var TOK="",LEGACY="",CHAT_ID=null,CUR="offices",LOADED=false,SUM={};
 try{TOK=localStorage.getItem("bh_tok")||""}catch(e){}
 function cfetch(path,obj,cb){var x=new XMLHttpRequest();x.open("POST",CHAT_API+path,true);x.setRequestHeader("content-type","application/json");x.onreadystatechange=function(){if(x.readyState==4){var d=null;try{d=JSON.parse(x.responseText)}catch(e){}cb(x.status,d)}};x.send(JSON.stringify(obj))}
 function authBody(id){var b={id:id};if(TOK)b.token=TOK;else b.code=LEGACY;return b}
 function esc(t){var d=el("div");d.textContent=t;return d.innerHTML}
 function cerr(m){var e=$("chaterr");if(e)e.textContent=m||""}
 function nameOf(id){if(data)for(var i=0;i<data.staff.length;i++)if(data.staff[i].id==id)return data.staff[i].name;return id}
-function showApp(){var l=$("login");if(l)l.style.display="none";$("app").style.display="block";openTab(CUR);if(!LOADED){LOADED=true;load(true)}size()}
+function showApp(){var l=$("login");if(l)l.style.display="none";$("app").style.display="block";openTab(CUR);if(!LOADED){LOADED=true;load(true)}sumLoad();size()}
 function showLogin(m){$("app").style.display="none";$("login").style.display="block";cerr(m||"")}
 function saveTok(t){TOK=t;try{localStorage.setItem("bh_tok",t)}catch(e){}}
 function clearTok(){TOK="";try{localStorage.removeItem("bh_tok")}catch(e){}}
@@ -208,7 +218,7 @@ function drawLog(msgs){var g=$("chatlog");g.innerHTML="";if(!msgs.length){g.inne
  g.scrollTop=g.scrollHeight}
 function chatLoad(){if(!CHAT_ID)return;var want=CHAT_ID;
  cfetch("/thread",authBody(want),function(st,d){
-  if(st==200&&d&&d.ok){if(want==CHAT_ID)drawLog(d.messages)}
+  if(st==200&&d&&d.ok){if(want==CHAT_ID){drawLog(d.messages);markSeen(want,d.messages||[])}}
   else if(st==401){clearTok();showLogin("انتهت الجلسة، أدخل الرمز من جديد")}})}
 function chatSend(){var t=($("chatin").value||"").trim();if(!CHAT_ID||!t)return;var btn=$("chatsend");btn.disabled=true;
  var b=authBody(CHAT_ID);b.text=t;

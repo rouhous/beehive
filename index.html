@@ -122,7 +122,7 @@ function apply(d,first){
  var i,s,o;
  for(i=0;i<d.staff.length;i++){s=d.staff[i];if(sprites[s.id]===undefined)sprites[s.id]=i%11;s.sprite=sprites[s.id];
   if(!chars[s.id]){chars[s.id]=build(s)}
-  o=chars[s.id];o.s=s;var seat=seatFor(s,d.staff);var rm=roomFor(s);o.dot.style.background=cols[s.state]||"#999";
+  o=chars[s.id];o.s=s;var seat=seatFor(s,d.staff);var rm=roomFor(s);o.dot.style.background=stCol(s.state);
   if(o.zone===null||first){o.x=seat[0];o.y=seat[1];o.zone=rm;o.seat=seat;o.q=[];place(o)}
   else if(o.zone!=rm||o.seat[0]!=seat[0]||o.seat[1]!=seat[1]){
     o.ph=0;if(o.trip){o.trip=null;TRIP=null}o.nx=8+Math.random()*8;if(o.zone!=rm){o.q=route(o.zone,rm,seat);o.zone=rm}else{o.q=[seat]}
@@ -130,13 +130,14 @@ function apply(d,first){
  teamGrid(d);
  if($("tabbar")&&$("tabbar").innerHTML&&typeof buildTabs=="function")buildTabs();
 }
+function stCol(st){if(st=="work"||st=="sup"||st=="meet")return "#2bd37a";if(st=="wait"||st=="consult")return "#ff9f1c";return "#e5484d"}
 function teamGrid(d){
  var g=$("teamgrid");if(!g)return;
  var arr=[],i,s;
  for(i=0;i<d.staff.length;i++){s=d.staff[i];if(s.state=="wait"||s.state=="consult")arr.unshift(s);else arr.push(s)}
  var h="";
  for(i=0;i<arr.length;i++){s=arr[i];
-  h+='<div class="tc" data-c="'+esc(s.id)+'"><span class="dd" style="background:'+(cols[s.state]||"#999")+'"></span><span class="tx"><b>'+esc(s.name)+'</b><small>'+esc(s.en||"")+'</small><span class="st">'+esc(s.task||"")+'</span></span></div>'}
+  h+='<div class="tc" data-c="'+esc(s.id)+'" style="border-right:3px solid '+stCol(s.state)+'"><span class="dd" style="background:'+stCol(s.state)+'"></span><span class="tx"><b>'+esc(s.name)+'</b><small>'+esc(s.en||"")+'</small><span class="st">'+esc(s.task||"")+'</span></span></div>'}
  g.innerHTML=h;
  var cs=g.getElementsByTagName("div");
  for(i=0;i<cs.length;i++){if(cs[i].className=="tc")cs[i].onclick=function(){openTab(this.getAttribute("data-c"));window.scrollTo(0,0)}}

@@ -144,7 +144,7 @@ $("cp").onclick=function(){link();var ta=el("textarea");ta.value=window.curMsg;d
 var CHAT_API="https://beehive-chat.jahezsupportnoor.workers.dev";
 var CHAT_ID=null,CHAT_OK=false,CHAT_T=null;
 function chatCode(){return $("codein").value||""}
-function cfetch(path,cb){var x=new XMLHttpRequest();x.open("GET",CHAT_API+path,true);x.onreadystatechange=function(){if(x.readyState==4){var d=null;try{d=JSON.parse(x.responseText)}catch(e){}cb(x.status,d)}};x.send()}
+function cfetch(path,obj,cb){var x=new XMLHttpRequest();x.open("POST",CHAT_API+path,true);x.setRequestHeader("content-type","application/json");x.onreadystatechange=function(){if(x.readyState==4){var d=null;try{d=JSON.parse(x.responseText)}catch(e){}cb(x.status,d)}};x.send(JSON.stringify(obj))}
 function chatNames(){var w=$("who"),o=[],i;for(i=0;i<w.options.length;i++)o.push([w.options[i].value,w.options[i].textContent.split(" \u2014 ")[0]]);return o}
 function drawChips(){var c=$("chips");c.innerHTML="";var ns=chatNames(),i;for(i=0;i<ns.length;i++){(function(id,nm){var s=el("span");s.textContent=nm;if(id==CHAT_ID)s.className="on";s.onclick=function(){CHAT_ID=id;drawChips();chatLoad()};c.appendChild(s)})(ns[i][0],ns[i][1])}}
 function esc(t){var d=el("div");d.textContent=t;return d.innerHTML}
@@ -152,13 +152,13 @@ function drawLog(msgs){var g=$("chatlog");g.innerHTML="";if(!msgs.length){g.inne
  for(var i=0;i<msgs.length;i++){var m=msgs[i],d=el("div","cm "+(m.f=="u"?"u":"a"));var tm=new Date(m.ts);var hh=tm.getHours(),mm=tm.getMinutes();if(mm<10)mm="0"+mm;
   d.innerHTML=esc(m.t)+"<small>"+(m.f=="u"?"أنت":"الزميل")+" \u00b7 "+hh+":"+mm+"</small>";g.appendChild(d)}
  g.scrollTop=g.scrollHeight}
-function chatLoad(){if(!CHAT_ID)return;cfetch("/thread?id="+CHAT_ID+"&code="+encodeURIComponent(chatCode()),function(st,d){if(st==200&&d&&d.ok)drawLog(d.messages)})}
+function chatLoad(){if(!CHAT_ID)return;cfetch("/thread",{id:CHAT_ID,code:chatCode()},function(st,d){if(st==200&&d&&d.ok)drawLog(d.messages)})}
 function chatUnlock(){var c=chatCode();if(!c){$("chaterr").textContent="اكتب الرمز أولاً";return}
- cfetch("/thread?id=wally&code="+encodeURIComponent(c),function(st,d){
+ cfetch("/thread",{id:"wally",code:c},function(st,d){
   if(st==200&&d&&d.ok){CHAT_OK=true;$("chatlock").style.display="none";$("chatmain").style.display="block";drawChips();CHAT_T=setInterval(chatLoad,20000)}
   else $("chaterr").textContent="الرمز غير صحيح"})}
 function chatSend(){var t=$("chatin").value;if(!CHAT_ID||!t)return;var btn=$("chatsend");btn.disabled=true;
- cfetch("/send?id="+CHAT_ID+"&code="+encodeURIComponent(chatCode())+"&text="+encodeURIComponent(t),function(st,d){btn.disabled=false;if(st==200&&d&&d.ok){$("chatin").value="";chatLoad()}})}
+ cfetch("/send",{id:CHAT_ID,code:chatCode(),text:t},function(st,d){btn.disabled=false;if(st==200&&d&&d.ok){$("chatin").value="";chatLoad()}})}
 $("codebtn").onclick=chatUnlock;$("chatsend").onclick=chatSend;
 $("codein").onkeydown=function(e){if((e||window.event).keyCode==13)chatUnlock()};
 $("chatin").onkeydown=function(e){if((e||window.event).keyCode==13)chatSend()};

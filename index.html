@@ -50,9 +50,6 @@ footer{text-align:center;font-size:12px;color:#8e98c8;padding:0 14px 24px;line-h
 .cm small{display:block;color:#98a3d6;font-size:10.5px;margin-top:3px}
 .cmtime{color:#98a3d6;font-size:12px;text-align:center}
 
-#tabbar{position:-webkit-sticky;position:sticky;top:0;z-index:60;display:-webkit-flex;display:flex;gap:6px;overflow-x:auto;overflow-y:hidden;padding:8px 6px;background:#0d1226;border-bottom:1px solid #232c52;-webkit-overflow-scrolling:touch}
-#tabbar button{-webkit-flex:0 0 auto;flex:0 0 auto;white-space:nowrap;background:#1c2447;color:#d6dcff;border:1px solid #2c3766;border-radius:16px;padding:7px 13px;font-size:13.5px;font-family:inherit;cursor:pointer}
-#tabbar button.on{background:#ffd166;color:#1a1430;font-weight:700;border-color:#ffd166}
 #login{max-width:520px;margin:0 auto;padding:0 12px}
 #logincard{max-width:430px;margin:18px auto}
 #chatcard{max-width:760px;margin:10px auto 16px}
@@ -68,8 +65,7 @@ footer{text-align:center;font-size:12px;color:#8e98c8;padding:0 14px 24px;line-h
 .tc b{display:block;font-size:13.5px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tc small{display:block;color:#98a3d6;font-size:10.5px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tc .st{display:block;color:#d6dcff;font-size:11.5px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#chatback{display:none;background:#1c2447;color:#d6dcff;border:1px solid #2c3766;border-radius:10px;padding:7px 12px;font-size:13.5px;font-family:inherit;margin-bottom:8px;cursor:pointer}
-#chatback.on{display:inline-block}
+#chatback{display:inline-block;background:#1c2447;color:#d6dcff;border:1px solid #2c3766;border-radius:10px;padding:7px 12px;font-size:13.5px;font-family:inherit;margin-bottom:8px;cursor:pointer}
 @media(min-width:640px){.tc{width:calc(33.333% - 6px)}.tc b{font-size:15px}.tc small{font-size:12px}.tc .st{font-size:13px}}
 </style></head><body>
 <div id="login"><h1>Beehive</h1><div class="sub">خلية العمل · تطبيق خاص</div>
@@ -78,7 +74,6 @@ footer{text-align:center;font-size:12px;color:#8e98c8;padding:0 14px 24px;line-h
 <div id="chaterr"></div>
 <div class="note">الرمز يُدخل مرة واحدة على هذا الجهاز، وبعدها يفتح التطبيق مباشرة. هذه المحادثات خاصة بك وحدك.</div></div></div>
 <div id="app" style="display:none">
-<nav id="tabbar"></nav>
 <section id="paneOffices">
 <h1>Beehive</h1>
 <div class="pills"><span class="pill live"><i></i>مباشر</span><span class="pill" id="fresh">جارٍ التحميل…</span></div>
@@ -129,7 +124,6 @@ function apply(d,first){
     o.ph=0;if(o.trip){o.trip=null;TRIP=null}o.nx=8+Math.random()*8;if(o.zone!=rm){o.q=route(o.zone,rm,seat);o.zone=rm}else{o.q=[seat]}
     o.seat=seat}}
  teamGrid(d);
- if($("tabbar")&&$("tabbar").innerHTML&&typeof buildTabs=="function")buildTabs();
 }
 function stCol(st){if(st=="work"||st=="sup"||st=="meet")return "#2bd37a";if(st=="wait"||st=="consult")return "#ff9f1c";return "#e5484d"}
 function teamGrid(d){
@@ -138,7 +132,7 @@ function teamGrid(d){
  for(i=0;i<d.staff.length;i++){s=d.staff[i];if(s.state=="wait"||s.state=="consult")arr.unshift(s);else arr.push(s)}
  var h="";
  for(i=0;i<arr.length;i++){s=arr[i];
-  h+='<div class="tc" data-c="'+esc(s.id)+'" style="border-right:3px solid '+stCol(s.state)+'"><span class="dd" style="background:'+stCol(s.state)+'"></span><span class="tx"><b>'+esc(s.name)+'</b><small>'+esc(s.en||"")+'</small><span class="st">'+esc(s.task||"")+'</span></span></div>'}
+  h+='<div class="tc" data-c="'+esc(s.id)+'"><span class="dd" style="background:'+stCol(s.state)+'"></span><span class="tx"><b>'+esc(s.name)+'</b><small>'+esc(s.en||"")+'</small><span class="st">'+esc(s.task||"")+'</span></span></div>'}
  g.innerHTML=h;
  var cs=g.getElementsByTagName("div");
  for(i=0;i<cs.length;i++){if(cs[i].className=="tc")cs[i].onclick=function(){openTab(this.getAttribute("data-c"));window.scrollTo(0,0)}}
@@ -188,7 +182,7 @@ function authBody(id){var b={id:id};if(TOK)b.token=TOK;else b.code=LEGACY;return
 function esc(t){var d=el("div");d.textContent=t;return d.innerHTML}
 function cerr(m){var e=$("chaterr");if(e)e.textContent=m||""}
 function nameOf(id){if(data)for(var i=0;i<data.staff.length;i++)if(data.staff[i].id==id)return data.staff[i].name;return id}
-function showApp(){var l=$("login");if(l)l.style.display="none";$("app").style.display="block";buildTabs();openTab(CUR);if(!LOADED){LOADED=true;load(true)}size()}
+function showApp(){var l=$("login");if(l)l.style.display="none";$("app").style.display="block";openTab(CUR);if(!LOADED){LOADED=true;load(true)}size()}
 function showLogin(m){$("app").style.display="none";$("login").style.display="block";cerr(m||"")}
 function saveTok(t){TOK=t;try{localStorage.setItem("bh_tok",t)}catch(e){}}
 function clearTok(){TOK="";try{localStorage.removeItem("bh_tok")}catch(e){}}
@@ -198,31 +192,18 @@ function doLogin(){var c=($("codein").value||"").trim();if(!c){cerr("اكتب ا
   if(st==200&&d&&d.ok&&d.token){saveTok(d.token);$("codein").value="";cerr("");showApp()}
   else if(st==403){cerr("الرمز غير صحيح")}
   else if(st==429){cerr("محاولات كثيرة، انتظر دقائق ثم حاول")}
-  else{cfetch("/thread",{id:"me",code:c},function(s2,d2){if(s2==200&&d2&&d2.ok){LEGACY=c;$("codein").value="";cerr("");showApp()}else cerr("تعذّر الدخول الآن، حاول بعد قليل")})}})}
-function tabsList(){return [["offices","المكاتب"],["me","أنا"],["group","المجموعة"]]}
-function buildTabs(){var t=$("tabbar");if(!t)return;var a=tabsList(),i,html="";
- for(i=0;i<a.length;i++)html+='<button type="button" data-t="'+a[i][0]+'">'+esc(a[i][1])+'</button>';
- t.innerHTML=html;var bs=t.getElementsByTagName("button");
- for(i=0;i<bs.length;i++)bs[i].onclick=function(){openTab(this.getAttribute("data-t"))};
- markTab()}
-function markTab(){var t=$("tabbar");if(!t)return;var bs=t.getElementsByTagName("button"),i;
- var cur=(CUR=="me"||CUR=="group"||CUR=="offices")?CUR:"offices";
- for(i=0;i<bs.length;i++)bs[i].className=(bs[i].getAttribute("data-t")==cur)?"on":"";
- var on=t.querySelector?t.querySelector("button.on"):null;
- if(on&&on.scrollIntoView)try{on.scrollIntoView({block:"nearest",inline:"center"})}catch(e){}}
-function openTab(t){CUR=t;markTab();
+  else{cfetch("/thread",{id:"siraj",code:c},function(s2,d2){if(s2==200&&d2&&d2.ok){LEGACY=c;$("codein").value="";cerr("");showApp()}else cerr("تعذّر الدخول الآن، حاول بعد قليل")})}})}
+function openTab(t){CUR=t;
  if(t=="offices"){CHAT_ID=null;$("paneOffices").style.display="block";$("paneChat").style.display="none";size();return}
  $("paneOffices").style.display="none";$("paneChat").style.display="block";
- var bk=$("chatback");if(bk){bk.className=((t=="me"||t=="group")?"":"on");bk.onclick=function(){openTab("offices")}}
+ var bk=$("chatback");if(bk)bk.onclick=function(){openTab("offices")};
  CHAT_ID=t;
- $("chatTitle").textContent=(t=="me")?"محادثتي مع المساعد":(t=="group")?"المجموعة":nameOf(t);
- $("chatnote").textContent=(t=="me")?"رسالتك توصل للمساعد، وردّه يوصل هنا. قد يتأخر الردّ بضع دقائق."
-  :(t=="group")?"رسالتك توصل للمجموعة، ويردّ عليك المعنيّون من الزملاء. قد يتأخر الردّ بضع دقائق."
-  :"تصل الرسالة إلى الزميل، ويظهر ردّه هنا. قد يتأخر الردّ بضع دقائق.";
+ $("chatTitle").textContent=nameOf(t);
+ $("chatnote").textContent="تصل الرسالة إلى الزميل، ويظهر ردّه هنا. قد يتأخر الردّ بضع دقائق.";
  $("chatlog").innerHTML='<div class="cmtime">جارٍ التحميل…</div>';chatLoad()}
 function drawLog(msgs){var g=$("chatlog");g.innerHTML="";if(!msgs.length){g.innerHTML='<div class="cmtime">لا رسائل بعد. ابدأ المحادثة.</div>';return}
  for(var i=0;i<msgs.length;i++){var m=msgs[i],d=el("div","cm "+(m.f=="u"?"u":"a"));var tm=new Date(m.ts);var hh=tm.getHours(),mm=tm.getMinutes();if(mm<10)mm="0"+mm;
-  var who=(m.f=="u")?"أنت":(m.n||(CUR=="me"?"المساعد":(CUR=="group"?"الزميل":nameOf(CUR))));
+  var who=(m.f=="u")?"أنت":(m.n||nameOf(CUR));
   d.innerHTML=esc(m.t)+"<small>"+who+" \u00b7 "+hh+":"+mm+"</small>";g.appendChild(d)}
  g.scrollTop=g.scrollHeight}
 function chatLoad(){if(!CHAT_ID)return;var want=CHAT_ID;

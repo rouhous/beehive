@@ -13,7 +13,7 @@
 *{box-sizing:border-box}body{margin:0;background:#0d1226;color:#fff;font-family:Tahoma,Arial,sans-serif}
 h1{margin:14px 0 0;text-align:center;color:#ffd166;font-size:30px;letter-spacing:1px}
 .sub{text-align:center;color:#a9b3e0;font-size:14px;margin:2px 0 8px}
-.pills{text-align:center;margin-bottom:10px}.pill{display:inline-block;background:#1c2447;border-radius:14px;padding:5px 12px;font-size:13px;margin:0 3px;color:#d6dcff}.pill.stale{background:#6b4a10;color:#ffe2a0}@-webkit-keyframes pl{0%{opacity:1;-webkit-transform:scale(1)}50%{opacity:.25;-webkit-transform:scale(1.7)}100%{opacity:1;-webkit-transform:scale(1)}}@keyframes pl{0%{opacity:1;transform:scale(1)}50%{opacity:.25;transform:scale(1.7)}100%{opacity:1;transform:scale(1)}}@-webkit-keyframes pg{0%,100%{box-shadow:0 0 0 0 rgba(255,77,77,.0)}50%{box-shadow:0 0 10px 2px rgba(255,77,77,.7)}}@keyframes pg{0%,100%{box-shadow:0 0 0 0 rgba(255,77,77,0)}50%{box-shadow:0 0 10px 2px rgba(255,77,77,.7)}}.pill.live{-webkit-animation:pg 1.6s infinite;animation:pg 1.6s infinite}.live i{-webkit-animation:pl 1.2s infinite;animation:pl 1.2s infinite;display:inline-block;width:8px;height:8px;border-radius:4px;background:#ff4d4d;margin-left:5px}
+.pills{text-align:center;margin-bottom:10px}.pill.chat{background:#ffd166;color:#1a1430;font-weight:700;text-decoration:none;box-shadow:0 2px 10px rgba(255,209,102,.35)}.pill{display:inline-block;background:#1c2447;border-radius:14px;padding:5px 12px;font-size:13px;margin:0 3px;color:#d6dcff}.pill.stale{background:#6b4a10;color:#ffe2a0}@-webkit-keyframes pl{0%{opacity:1;-webkit-transform:scale(1)}50%{opacity:.25;-webkit-transform:scale(1.7)}100%{opacity:1;-webkit-transform:scale(1)}}@keyframes pl{0%{opacity:1;transform:scale(1)}50%{opacity:.25;transform:scale(1.7)}100%{opacity:1;transform:scale(1)}}@-webkit-keyframes pg{0%,100%{box-shadow:0 0 0 0 rgba(255,77,77,.0)}50%{box-shadow:0 0 10px 2px rgba(255,77,77,.7)}}@keyframes pg{0%,100%{box-shadow:0 0 0 0 rgba(255,77,77,0)}50%{box-shadow:0 0 10px 2px rgba(255,77,77,.7)}}.pill.live{-webkit-animation:pg 1.6s infinite;animation:pg 1.6s infinite}.live i{-webkit-animation:pl 1.2s infinite;animation:pl 1.2s infinite;display:inline-block;width:8px;height:8px;border-radius:4px;background:#ff4d4d;margin-left:5px}
 #wrap{max-width:1429px;margin:0 auto;direction:ltr;position:relative;overflow:hidden}
 #stage{position:absolute;left:0;top:0;width:1429px;height:804px;transform-origin:0 0;-webkit-transform-origin:0 0}
 #stage img{position:absolute;left:0;top:0;width:1429px;height:804px}
@@ -76,7 +76,7 @@ footer{text-align:center;font-size:12px;color:#8e98c8;padding:0 14px 24px;line-h
 <div id="app" style="display:none">
 <section id="paneOffices">
 <h1>Beehive</h1>
-<div class="pills"><span class="pill live"><i></i>مباشر</span><span class="pill" id="fresh">جارٍ التحميل…</span></div>
+<div class="pills"><a class="pill chat" href="chat.html">الشات</a><span class="pill live"><i></i>مباشر</span><span class="pill" id="fresh">جارٍ التحميل…</span></div>
 <div id="wrap"><div id="stage"><img id="bgi" alt="مكتب Beehive"><div class="rl" style="left:60px;top:390px">مكتب الفريق</div><div class="rl" style="left:1050px;top:132px">مكتب المدير</div><div id="bub"></div></div></div>
 <div id="team"><div id="teamhead"><span>الزملاء <span id="tn"></span></span><span class="hint">اضغط على أي زميل للمحادثة</span></div><div id="teamgrid"></div></div>
 </section>

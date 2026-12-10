@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T02:40:47+04:00",
+ "updated_at": "2026-12-11T02:51:36+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9F7PVPQAAQF6AMX5ZHAHS60",
@@ -93,6 +93,15 @@
    "changed_at": "2026-12-10T20:46:51Z"
   },
   {
+   "agent_id": "agent-01M9GQ56MQHYV2GZPENBM8XGRX",
+   "name": "الصف 7: مراجعة رياضيات",
+   "grade": "7",
+   "subject": "رياضيات",
+   "task": "يبني مراجعة رياضيات للصف 7",
+   "waiting_on": null,
+   "changed_at": "2026-12-10T22:45:22Z"
+  },
+  {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
    "name": "المساعد المحلي بدون إنترنت",
    "grade": null,
@@ -100,15 +109,6 @@
    "task": "يبني مساعد الهاتف الذي يخدم بدون إنترنت",
    "waiting_on": null,
    "changed_at": "2026-12-10T22:02:45Z"
-  },
-  {
-   "agent_id": "agent-01M9GQ56MQHYV2GZPENBM8XGRX",
-   "name": "الصف 7: مراجعة رياضيات",
-   "grade": "7",
-   "subject": "رياضيات",
-   "task": "يبني مراجعة رياضيات للصف 7",
-   "waiting_on": null,
-   "changed_at": "2026-12-10T22:16:22Z"
   },
   {
    "agent_id": "agent-01M9GQ57S7MWJSGHW9D3R86HAA",

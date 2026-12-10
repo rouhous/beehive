@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-10T23:38:07+04:00",
+ "updated_at": "2026-12-10T23:38:57+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -130,10 +130,10 @@
   },
   {
    "agent_id": "agent-01M9GQ56MQHYV2GZPENBM8XGRX",
-   "name": "Grade 7 maths review",
+   "name": "الصف 7: مراجعة maths",
    "grade": "7",
    "subject": "رياضيات",
-   "task": "Grade 7 maths review",
+   "task": "يبني مراجعة maths للصف 7",
    "waiting_on": null,
    "changed_at": "2026-12-10T19:38:04Z"
   },
@@ -148,10 +148,10 @@
   },
   {
    "agent_id": "agent-01M9GQ57S7MWJSGHW9D3R86HAA",
-   "name": "Grade 7 science review",
+   "name": "الصف 7: مراجعة علوم",
    "grade": "7",
    "subject": "علوم",
-   "task": "Grade 7 science review",
+   "task": "يبني مراجعة علوم للصف 7",
    "waiting_on": null,
    "changed_at": "2026-12-10T19:37:57Z"
   },

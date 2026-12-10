@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T00:42:32+04:00",
+ "updated_at": "2026-12-11T00:43:23+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -85,10 +85,10 @@
   },
   {
    "agent_id": "agent-01M9GTZJJ138C05SKN8BNQBW04",
-   "name": "Muse video capability",
+   "name": "Muse: فيديو الدروس القصيرة",
    "grade": null,
    "subject": null,
-   "task": "What Muse/Wally can do for short lesson videos",
+   "task": "يشوف شنوة ينجم Muse يعمل في فيديو الدروس القصيرة",
    "waiting_on": null,
    "changed_at": "2026-12-10T20:42:27Z"
   },

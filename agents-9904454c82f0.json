@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T00:31:47+04:00",
+ "updated_at": "2026-12-11T00:42:32+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-10T20:19:19Z"
+   "changed_at": "2026-12-10T20:39:29Z"
   },
   {
    "agent_id": "agent-01M9G6GVK26G0G9JT2R491Z7HD",
@@ -19,6 +19,15 @@
    "task": "يرسم صور قصص الكتابة للصف 6",
    "waiting_on": null,
    "changed_at": "2026-12-10T20:30:19Z"
+  },
+  {
+   "agent_id": "agent-01M9F7PWYAKNADTV0BRR3TAGXT",
+   "name": "الصف 11: مراجعة واختبارات",
+   "grade": "11",
+   "subject": null,
+   "task": "يبني مراجعة واختبارات كل مواد الصف 11",
+   "waiting_on": null,
+   "changed_at": "2026-12-10T20:40:13Z"
   },
   {
    "agent_id": "agent-01M9F7PY420JT8APM8E8X6NN30",
@@ -39,13 +48,13 @@
    "changed_at": "2026-12-10T20:19:33Z"
   },
   {
-   "agent_id": "agent-01M9F7PWYAKNADTV0BRR3TAGXT",
-   "name": "الصف 11: مراجعة واختبارات",
-   "grade": "11",
+   "agent_id": "agent-01M9F7PVPQAAQF6AMX5ZHAHS60",
+   "name": "الصف 10: مراجعة واختبارات",
+   "grade": "10",
    "subject": null,
-   "task": "يبني مراجعة واختبارات كل مواد الصف 11",
+   "task": "يبني مراجعة واختبارات كل مواد الصف 10",
    "waiting_on": null,
-   "changed_at": "2026-12-10T20:17:00Z"
+   "changed_at": "2026-12-10T20:42:14Z"
   },
   {
    "agent_id": "agent-01M9GQ56MQHYV2GZPENBM8XGRX",
@@ -57,6 +66,15 @@
    "changed_at": "2026-12-10T20:31:18Z"
   },
   {
+   "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
+   "name": "متابعة تطبيق الإنجليزي",
+   "grade": null,
+   "subject": "إنجليزي",
+   "task": "يتابع تطبيق الإنجليزي",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-10T20:36:08Z"
+  },
+  {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
    "name": "المساعد المحلي بدون إنترنت",
    "grade": null,
@@ -66,13 +84,13 @@
    "changed_at": "2026-12-10T20:04:43Z"
   },
   {
-   "agent_id": "agent-01M9F7PVPQAAQF6AMX5ZHAHS60",
-   "name": "الصف 10: مراجعة واختبارات",
-   "grade": "10",
+   "agent_id": "agent-01M9GTZJJ138C05SKN8BNQBW04",
+   "name": "Muse video capability",
+   "grade": null,
    "subject": null,
-   "task": "يبني مراجعة واختبارات كل مواد الصف 10",
+   "task": "What Muse/Wally can do for short lesson videos",
    "waiting_on": null,
-   "changed_at": "2026-12-10T20:31:43Z"
+   "changed_at": "2026-12-10T20:42:27Z"
   },
   {
    "agent_id": "agent-01M9GQ57S7MWJSGHW9D3R86HAA",
@@ -171,15 +189,6 @@
    "subject": null,
    "task": "يتابع خطة التسويق والأسعار لإضافة نور",
    "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
-   "name": "متابعة تطبيق الإنجليزي",
-   "grade": null,
-   "subject": "إنجليزي",
-   "task": "يتابع تطبيق الإنجليزي",
-   "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
   }
  ]

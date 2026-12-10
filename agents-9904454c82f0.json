@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-10T23:39:45+04:00",
+ "updated_at": "2026-12-10T23:48:51+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:38:03Z"
+   "changed_at": "2026-12-10T19:48:43Z"
   },
   {
    "agent_id": "agent-01M9F7PWYAKNADTV0BRR3TAGXT",
@@ -27,7 +27,7 @@
    "subject": null,
    "task": "يبني مراجعة واختبارات كل مواد الصف 12",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:37:36Z"
+   "changed_at": "2026-12-10T19:46:46Z"
   },
   {
    "agent_id": "agent-01M9F7PVPQAAQF6AMX5ZHAHS60",
@@ -63,7 +63,7 @@
    "subject": null,
    "task": "يراجع الصفحات الحية بالعين كيما التلميذ",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:38:04Z"
+   "changed_at": "2026-12-10T19:38:30Z"
   },
   {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
@@ -75,6 +75,15 @@
    "changed_at": "2026-12-10T19:35:10Z"
   },
   {
+   "agent_id": "agent-01M9GNY4XBBQ75QPHM0KWQ83ZF",
+   "name": "الصف 5: جرد المحتوى",
+   "grade": "5",
+   "subject": null,
+   "task": "يجرد محتوى الصف 5 مادة بمادة",
+   "waiting_on": null,
+   "changed_at": "2026-12-10T19:47:39Z"
+  },
+  {
    "agent_id": "agent-01M92QY61T8WZB2HY8XYJE3TGT",
    "name": "AdSense لـ My Exams",
    "grade": null,
@@ -84,22 +93,31 @@
    "changed_at": "2026-12-10T12:48:37Z"
   },
   {
-   "agent_id": "agent-01M9GNY4XBBQ75QPHM0KWQ83ZF",
-   "name": "الصف 5: جرد المحتوى",
-   "grade": "5",
-   "subject": null,
-   "task": "يجرد محتوى الصف 5 مادة بمادة",
-   "waiting_on": null,
-   "changed_at": "2026-12-10T19:37:56Z"
-  },
-  {
    "agent_id": "agent-01M9G6GVK26G0G9JT2R491Z7HD",
    "name": "رسوم قصص الصور (الصف 6)",
    "grade": null,
    "subject": null,
    "task": "يرسم صور قصص الكتابة للصف 6",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:37:47Z"
+   "changed_at": "2026-12-10T19:48:44Z"
+  },
+  {
+   "agent_id": "agent-01M9GQ56MQHYV2GZPENBM8XGRX",
+   "name": "الصف 7: مراجعة رياضيات",
+   "grade": "7",
+   "subject": "رياضيات",
+   "task": "يبني مراجعة رياضيات للصف 7",
+   "waiting_on": null,
+   "changed_at": "2026-12-10T19:48:44Z"
+  },
+  {
+   "agent_id": "agent-01M9GQ57S7MWJSGHW9D3R86HAA",
+   "name": "الصف 7: مراجعة علوم",
+   "grade": "7",
+   "subject": "علوم",
+   "task": "يبني مراجعة علوم للصف 7",
+   "waiting_on": null,
+   "changed_at": "2026-12-10T19:46:06Z"
   },
   {
    "agent_id": "agent-01M9GG72SC7X7PY3FRA185B9WY",
@@ -129,15 +147,6 @@
    "changed_at": "2026-12-10T19:32:35Z"
   },
   {
-   "agent_id": "agent-01M9GQ56MQHYV2GZPENBM8XGRX",
-   "name": "الصف 7: مراجعة رياضيات",
-   "grade": "7",
-   "subject": "رياضيات",
-   "task": "يبني مراجعة رياضيات للصف 7",
-   "waiting_on": null,
-   "changed_at": "2026-12-10T19:38:04Z"
-  },
-  {
    "agent_id": "agent-01M9GH9E89QHAJ2N0TCFXYE712",
    "name": "نشر الدفتر على AppGallery",
    "grade": null,
@@ -145,15 +154,6 @@
    "task": "يجهز نشر الدفتر على AppGallery",
    "waiting_on": null,
    "changed_at": "2026-12-10T17:59:35Z"
-  },
-  {
-   "agent_id": "agent-01M9GQ57S7MWJSGHW9D3R86HAA",
-   "name": "الصف 7: مراجعة علوم",
-   "grade": "7",
-   "subject": "علوم",
-   "task": "يبني مراجعة علوم للصف 7",
-   "waiting_on": null,
-   "changed_at": "2026-12-10T19:37:57Z"
   },
   {
    "agent_id": "agent-01M9FSTY6YB5KEKPCE3AGH3MFF",

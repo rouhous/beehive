@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T00:21:12+04:00",
+ "updated_at": "2026-12-11T00:31:47+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -12,6 +12,24 @@
    "changed_at": "2026-12-10T20:19:19Z"
   },
   {
+   "agent_id": "agent-01M9G6GVK26G0G9JT2R491Z7HD",
+   "name": "رسوم قصص الصور (الصف 6)",
+   "grade": null,
+   "subject": null,
+   "task": "يرسم صور قصص الكتابة للصف 6",
+   "waiting_on": null,
+   "changed_at": "2026-12-10T20:30:19Z"
+  },
+  {
+   "agent_id": "agent-01M9F7PY420JT8APM8E8X6NN30",
+   "name": "الصف 12: مراجعة واختبارات",
+   "grade": "12",
+   "subject": null,
+   "task": "يبني مراجعة واختبارات كل مواد الصف 12",
+   "waiting_on": null,
+   "changed_at": "2026-12-10T20:23:16Z"
+  },
+  {
    "agent_id": "agent-01M9GG72SC7X7PY3FRA185B9WY",
    "name": "تصليح تخطيط تطبيق الدفتر",
    "grade": null,
@@ -19,15 +37,6 @@
    "task": "أصلح تخطيط الجدول في تطبيق الدفتر",
    "waiting_on": null,
    "changed_at": "2026-12-10T20:19:33Z"
-  },
-  {
-   "agent_id": "agent-01M9G6GVK26G0G9JT2R491Z7HD",
-   "name": "رسوم قصص الصور (الصف 6)",
-   "grade": null,
-   "subject": null,
-   "task": "يرسم صور قصص الكتابة للصف 6",
-   "waiting_on": null,
-   "changed_at": "2026-12-10T20:20:45Z"
   },
   {
    "agent_id": "agent-01M9F7PWYAKNADTV0BRR3TAGXT",
@@ -39,22 +48,13 @@
    "changed_at": "2026-12-10T20:17:00Z"
   },
   {
-   "agent_id": "agent-01M9F7PY420JT8APM8E8X6NN30",
-   "name": "الصف 12: مراجعة واختبارات",
-   "grade": "12",
-   "subject": null,
-   "task": "يبني مراجعة واختبارات كل مواد الصف 12",
-   "waiting_on": null,
-   "changed_at": "2026-12-10T20:21:07Z"
-  },
-  {
    "agent_id": "agent-01M9GQ56MQHYV2GZPENBM8XGRX",
    "name": "الصف 7: مراجعة رياضيات",
    "grade": "7",
    "subject": "رياضيات",
    "task": "يبني مراجعة رياضيات للصف 7",
    "waiting_on": null,
-   "changed_at": "2026-12-10T20:21:08Z"
+   "changed_at": "2026-12-10T20:31:18Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
@@ -64,6 +64,15 @@
    "task": "يبني مساعد الهاتف الذي يخدم بدون إنترنت",
    "waiting_on": null,
    "changed_at": "2026-12-10T20:04:43Z"
+  },
+  {
+   "agent_id": "agent-01M9F7PVPQAAQF6AMX5ZHAHS60",
+   "name": "الصف 10: مراجعة واختبارات",
+   "grade": "10",
+   "subject": null,
+   "task": "يبني مراجعة واختبارات كل مواد الصف 10",
+   "waiting_on": null,
+   "changed_at": "2026-12-10T20:31:43Z"
   },
   {
    "agent_id": "agent-01M9GQ57S7MWJSGHW9D3R86HAA",
@@ -125,15 +134,6 @@
    "grade": null,
    "subject": null,
    "task": "يراجع الصفحات الحية بالعين كيما التلميذ",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01M9F7PVPQAAQF6AMX5ZHAHS60",
-   "name": "الصف 10: مراجعة واختبارات",
-   "grade": "10",
-   "subject": null,
-   "task": "يبني مراجعة واختبارات كل مواد الصف 10",
    "waiting_on": null,
    "changed_at": null
   },

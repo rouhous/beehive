@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-10T23:21:10+04:00",
+ "updated_at": "2026-12-10T23:27:23+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:20:43Z"
+   "changed_at": "2026-12-10T19:27:02Z"
   },
   {
    "agent_id": "agent-01M9F7PWYAKNADTV0BRR3TAGXT",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يبني مراجعة واختبارات كل مواد الصف 11",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:20:41Z"
+   "changed_at": "2026-12-10T19:23:16Z"
   },
   {
    "agent_id": "agent-01M9F7PY420JT8APM8E8X6NN30",
@@ -27,7 +27,7 @@
    "subject": null,
    "task": "يبني مراجعة واختبارات كل مواد الصف 12",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:20:49Z"
+   "changed_at": "2026-12-10T19:22:43Z"
   },
   {
    "agent_id": "agent-01M9F7PVPQAAQF6AMX5ZHAHS60",
@@ -36,7 +36,7 @@
    "subject": null,
    "task": "يبني مراجعة واختبارات كل مواد الصف 10",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:20:49Z"
+   "changed_at": "2026-12-10T19:25:01Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
@@ -63,7 +63,7 @@
    "subject": null,
    "task": "يحدث لوحة الحالة كل 10 دقائق",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:20:12Z"
+   "changed_at": "2026-12-10T19:27:17Z"
   },
   {
    "agent_id": "agent-01M9FGK35SQWVD2EMJ9CAQ4XJ3",
@@ -108,7 +108,16 @@
    "subject": null,
    "task": "يرسم صور قصص الكتابة للصف 6",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:07:49Z"
+   "changed_at": "2026-12-10T19:27:17Z"
+  },
+  {
+   "agent_id": "agent-01M9GNY4XBBQ75QPHM0KWQ83ZF",
+   "name": "الصف 5: جرد المحتوى",
+   "grade": "5",
+   "subject": null,
+   "task": "يجرد محتوى الصف 5 مادة بمادة",
+   "waiting_on": null,
+   "changed_at": "2026-12-10T19:27:17Z"
   },
   {
    "agent_id": "agent-01M9G86CXFA7BA4WNEFX93RA9K",
@@ -129,13 +138,13 @@
    "changed_at": "2026-12-10T17:59:35Z"
   },
   {
-   "agent_id": "agent-01M9GNY4XBBQ75QPHM0KWQ83ZF",
-   "name": "الصف 5: جرد المحتوى",
+   "agent_id": "agent-01M9GP8H2C7AC6WT108HT1SGGC",
+   "name": "تجربة Wally: وحدة علوم للصف 5",
    "grade": "5",
-   "subject": null,
-   "task": "يجرد محتوى الصف 5 مادة بمادة",
+   "subject": "علوم",
+   "task": "يجرب Wally في وحدة علوم للصف 5",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:20:45Z"
+   "changed_at": "2026-12-10T19:27:19Z"
   },
   {
    "agent_id": "agent-01M9FSTY6YB5KEKPCE3AGH3MFF",
@@ -147,13 +156,13 @@
    "changed_at": "2026-12-10T11:04:21Z"
   },
   {
-   "agent_id": "agent-01M9GP8H2C7AC6WT108HT1SGGC",
-   "name": "تجربة Wally: وحدة علوم للصف 5",
-   "grade": "5",
-   "subject": "علوم",
-   "task": "يجرب Wally في وحدة علوم للصف 5",
+   "agent_id": "agent-01M9GPNA0NDMTQS02ZCGXWANVC",
+   "name": "Test page: figures, written answers, marks",
+   "grade": null,
+   "subject": null,
+   "task": "Test page can carry a figure, a written answer and a mark per item",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:20:10Z"
+   "changed_at": "2026-12-10T19:27:02Z"
   },
   {
    "agent_id": "agent-01M97CZY7K657G0RGC72AEARMP",

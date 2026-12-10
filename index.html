@@ -54,6 +54,7 @@ footer{text-align:center;font-size:12px;color:#8e98c8;padding:0 14px 24px;line-h
 #logincard{max-width:430px;margin:18px auto}
 #chatcard{max-width:760px;margin:10px auto 16px}
 #paneChat #chatlog{min-height:240px;max-height:58vh}
+#agents{max-width:1000px;margin:10px auto 16px;padding:0 8px}#agents h2{font-size:16px;color:#ffd166;margin:0 0 6px}#agentmeta{font-size:11px;color:#98a3d6;margin:0 0 8px}.agentgrid{display:flex;flex-wrap:wrap;gap:8px}.agentrow{flex:1 1 300px;min-width:0;background:#141b36;border:1px solid #26305a;border-radius:12px;padding:9px 11px;line-height:1.5}.agentrow b{font-size:14px}.agentrow p{margin:3px 0;font-size:12px;overflow-wrap:anywhere}.agentrow .label{color:#98a3d6}.agentrow .changed{font-size:11px;color:#98a3d6}.agenterror{color:#ffbd85;font-size:12px}
 #team{max-width:1000px;margin:6px auto 0;padding:0 8px}
 #teamhead{display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;-webkit-align-items:baseline;align-items:baseline;color:#98a3d6;font-size:12.5px;padding:0 2px 6px}
 #teamhead .hint{font-size:11.5px;color:#7d88b8}
@@ -79,6 +80,7 @@ footer{text-align:center;font-size:12px;color:#8e98c8;padding:0 14px 24px;line-h
 <div class="pills"><a class="pill chat" href="chat.html">الشات</a><span class="pill live"><i></i>مباشر</span><span class="pill" id="fresh">جارٍ التحميل…</span></div>
 <div id="wrap"><div id="stage"><img id="bgi" alt="مكتب Beehive"><div class="rl" style="left:60px;top:390px">مكتب الفريق</div><div class="rl" style="left:1050px;top:132px">مكتب المدير</div><div id="bub"></div></div></div>
 <div id="team"><div id="teamhead"><span>الزملاء <span id="tn"></span></span><span class="hint">اضغط على أي زميل للمحادثة</span></div><div id="teamgrid"></div></div>
+<div id="agents"><h2>حالة الوكلاء الحالية</h2><p id="agentmeta">جارٍ تحميل حالة المهام…</p><div id="agentgrid" class="agentgrid"></div></div>
 </section>
 <section id="paneChat" style="display:none">
 <div class="card" id="chatcard"><button type="button" id="chatback">رجوع إلى المكاتب</button><h2 id="chatTitle">المحادثة</h2>
@@ -148,6 +150,19 @@ function teamGrid(d){
  for(i=0;i<cs.length;i++){if(cs[i].className=="tc")cs[i].onclick=function(){openTab(this.getAttribute("data-c"));window.scrollTo(0,0)}}
  if($("tn"))$("tn").textContent="("+arr.length+")";
 }
+function showAgentValue(v,fallback){return (v===null||v===undefined||String(v).trim()==="")?fallback:String(v)}
+function agentTime(v){if(!v)return "غير مسجل";var d=new Date(v);if(isNaN(d.getTime()))return "غير مسجل";return d.toLocaleString("ar-OM")}
+function agentGrid(d){var g=$("agentgrid"),m=$("agentmeta");if(!g||!m)return;
+ if(!d||!d.ok||!Array.isArray(d.agents)){g.textContent="";m.textContent="تعذّر تحميل الحالة المباشرة.";return}
+ var rows=d.agents;g.textContent="";if(!rows.length){m.textContent="لا توجد وكلاء نشطون مسجلون.";return}m.textContent="آخر مزامنة: "+agentTime(d.updated_at)+" · "+rows.length+" وكيل";
+ for(var i=0;i<rows.length;i++){var a=rows[i]||{},card=el("div","agentrow");
+  var title=el("b");title.textContent=showAgentValue(a.name,a.agent_id||"وكيل غير معرّف");card.appendChild(title);
+  var fields=[["الصف",showAgentValue(a.grade,"غير محدد في الحالة الحية")],["المادة",showAgentValue(a.subject,"غير محددة في الحالة الحية")],["المهمة الآن",showAgentValue(a.task,"غير مسجلة")],["ينتظر",showAgentValue(a.waiting_on,"لا يوجد انتظار مسجل")]];
+  for(var j=0;j<fields.length;j++){var row=el("p"),label=el("span","label");label.textContent=fields[j][0]+": ";row.appendChild(label);row.appendChild(document.createTextNode(fields[j][1]));card.appendChild(row)}
+  var changed=el("p","changed");changed.textContent="آخر تغيير: "+agentTime(a.changed_at);card.appendChild(changed);g.appendChild(card)
+ }
+}
+function agentLoad(){var b=sumBody();if(!b)return;cfetch("/agents",b,function(st,d){if(st==200&&d&&d.ok)agentGrid(d);else if(st==401){clearTok();showLogin("انتهت الجلسة، أدخل الرمز من جديد")}else agentGrid(null)})}
 function sel(id){var o=chars[id];if(!o)return;for(var k in chars)chars[k].el.className="ch";o.el.className="ch sel";var b=$("bub");b.style.display="block";b.textContent=o.s.name+": "+o.s.task;var x=o.x-b.offsetWidth/2;if(x<4)x=4;if(x+b.offsetWidth>1425)x=1425-b.offsetWidth;b.style.left=x+"px";b.style.top=(o.y-150)+"px"}
 var last=0;
 function rnd(a,b){return a+Math.random()*(b-a)}
@@ -181,7 +196,7 @@ function parse(s){var m=/(\d+)-(\d+)-(\d+)T(\d+):(\d+):(\d+)([+-])(\d+):(\d+)/.e
 function fresh(){if(!data)return;var mins=Math.round((new Date().getTime()-parse(data.updated))/60000);var f=$("fresh");f.textContent="آخر تحديث مؤكد: "+(mins<1?"قبل أقل من دقيقة":"قبل "+mins+" دقيقة")+(mins>60?" (قد تكون الحالات قديمة)":"");f.className="pill"+(mins>60?" stale":"")}
 function size(){var w=$("wrap").clientWidth;if(!w)return;SC=w/1429;var s=$("stage");s.style.webkitTransform=s.style.transform="scale("+SC+")";$("wrap").style.height=(804*SC)+"px"}
 function load(first){var x=new XMLHttpRequest();x.open("GET","status.json?"+new Date().getTime(),true);x.onreadystatechange=function(){if(x.readyState==4&&x.status==200){try{var d=JSON.parse(x.responseText);data=d;apply(d,first);fresh()}catch(e){}}};x.send()}
-$("bgi").src=window.IMG_BG||"";window.onresize=size;size();load(true);setInterval(function(){load(false)},30000);setInterval(fresh,30000);setInterval(sumLoad,45000);
+$("bgi").src=window.IMG_BG||"";window.onresize=size;size();load(true);setInterval(function(){load(false)},30000);setInterval(fresh,30000);setInterval(sumLoad,45000);setInterval(agentLoad,45000);
 
 // ---- private app: session, tabs, chat ----
 var CHAT_API="https://beehive-chat.jahezsupportnoor.workers.dev";
@@ -192,7 +207,7 @@ function authBody(id){var b={id:id};if(TOK)b.token=TOK;else b.code=LEGACY;return
 function esc(t){var d=el("div");d.textContent=t;return d.innerHTML}
 function cerr(m){var e=$("chaterr");if(e)e.textContent=m||""}
 function nameOf(id){if(data)for(var i=0;i<data.staff.length;i++)if(data.staff[i].id==id)return data.staff[i].name;return id}
-function showApp(){var l=$("login");if(l)l.style.display="none";$("app").style.display="block";openTab(CUR);if(!LOADED){LOADED=true;load(true)}sumLoad();size()}
+function showApp(){var l=$("login");if(l)l.style.display="none";$("app").style.display="block";openTab(CUR);if(!LOADED){LOADED=true;load(true)}sumLoad();agentLoad();size()}
 function showLogin(m){$("app").style.display="none";$("login").style.display="block";cerr(m||"")}
 function saveTok(t){TOK=t;try{localStorage.setItem("bh_tok",t)}catch(e){}}
 function clearTok(){TOK="";try{localStorage.removeItem("bh_tok")}catch(e){}}

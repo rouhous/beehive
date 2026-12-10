@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T01:57:51+04:00",
+ "updated_at": "2026-12-11T02:08:30+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9F7PVPQAAQF6AMX5ZHAHS60",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-10T21:48:53Z"
+   "changed_at": "2026-12-10T22:02:34Z"
   },
   {
    "agent_id": "agent-01M9F7PY420JT8APM8E8X6NN30",
@@ -84,6 +84,15 @@
    "changed_at": "2026-12-10T20:46:51Z"
   },
   {
+   "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
+   "name": "المساعد المحلي بدون إنترنت",
+   "grade": null,
+   "subject": null,
+   "task": "يبني مساعد الهاتف الذي يخدم بدون إنترنت",
+   "waiting_on": null,
+   "changed_at": "2026-12-10T22:02:45Z"
+  },
+  {
    "agent_id": "agent-01M9GQ56MQHYV2GZPENBM8XGRX",
    "name": "الصف 7: مراجعة رياضيات",
    "grade": "7",
@@ -100,15 +109,6 @@
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-10T21:35:09Z"
-  },
-  {
-   "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
-   "name": "المساعد المحلي بدون إنترنت",
-   "grade": null,
-   "subject": null,
-   "task": "يبني مساعد الهاتف الذي يخدم بدون إنترنت",
-   "waiting_on": null,
-   "changed_at": "2026-12-10T21:03:47Z"
   },
   {
    "agent_id": "agent-01M9GQ57S7MWJSGHW9D3R86HAA",

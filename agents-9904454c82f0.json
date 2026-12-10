@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T01:03:59+04:00",
+ "updated_at": "2026-12-11T01:04:49+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -40,10 +40,10 @@
   },
   {
    "agent_id": "agent-01M9GV7FT617J10SSSZ91M4A46",
-   "name": "Ziggy promo video",
+   "name": "فيديو ترويجي بـ Ziggy",
    "grade": null,
    "subject": null,
-   "task": "Promo video for the extension and Daftar made with his Ziggy avatar",
+   "task": "يعمل فيديو ترويجي للإضافة والدفتر بأفاتارك في Ziggy",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-10T21:03:51Z"
   },

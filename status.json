@@ -1,106 +1,106 @@
 {
-  "updated": "2026-12-10T23:18:58+04:00",
-  "note": "المكتب مفتوح",
-  "staff": [
-    {
-      "id": "siraj",
-      "name": "CEO",
-      "en": "الإدارة",
-      "color": "#f4b942",
-      "state": "sup",
-      "task": "متابعة سير العمل"
-    },
-    {
-      "id": "wally",
-      "name": "Wally",
-      "en": "Wally · Muse",
-      "color": "#7c5cff",
-      "state": "work",
-      "task": "مراجعة دفعات الامتحانات"
-    },
-    {
-      "id": "layan",
-      "name": "المراجعة",
-      "en": "مراجعة المحتوى",
-      "color": "#ef6f6c",
-      "state": "work",
-      "task": "مراجعة محتوى الاختبارات"
-    },
-    {
-      "id": "nabil",
-      "name": "الإضافة",
-      "en": "إضافة نور",
-      "color": "#2bb3a3",
-      "state": "work",
-      "task": "بناء دفتر نور"
-    },
-    {
-      "id": "huda",
-      "name": "الدفتر",
-      "en": "تطبيق الدفتر",
-      "color": "#4a90e2",
-      "state": "work",
-      "task": "بناء نسخة الويب للدفتر"
-    },
-    {
-      "id": "rana",
-      "name": "المكتبة",
-      "en": "مكتبة الاختبارات",
-      "color": "#e07bb8",
-      "state": "work",
-      "task": "مراجعة صفحات الاختبارات",
-      "kind": "research"
-    },
-    {
-      "id": "salem",
-      "name": "ملخصات",
-      "en": "الملخصات",
-      "color": "#8d6e63",
-      "state": "work",
-      "task": "هيكلة ملخصات الكتب",
-      "kind": "research"
-    },
-    {
-      "id": "maha",
-      "name": "الاختبارات",
-      "en": "تطبيق الاختبارات",
-      "color": "#6aa84f",
-      "state": "work",
-      "task": "بناء تطبيق الاختبارات"
-    },
-    {
-      "id": "zaki",
-      "name": "المصادر",
-      "en": "مصادر الوزارة",
-      "color": "#5c6bc0",
-      "state": "work",
-      "task": "فهرسة مصادر المراجعات",
-      "kind": "research"
-    },
-    {
-      "id": "fares",
-      "name": "التدقيق",
-      "en": "تدقيق المحتوى",
-      "color": "#26a69a",
-      "state": "work",
-      "task": "تدقيق المحتوى حسب الصفوف"
-    },
-    {
-      "id": "dina",
-      "name": "التسويق",
-      "en": "التسويق والإعلانات",
-      "color": "#ff8a65",
-      "state": "work",
-      "task": "فحص إعدادات الإعلانات"
-    },
-    {
-      "id": "chatgpt",
-      "name": "ChatGPT",
-      "en": "مساعد ذكي",
-      "color": "#10a37f",
-      "state": "work",
-      "task": "مساعدة في مصادر المراجعات",
-      "kind": "research"
-    }
-  ]
+ "updated": "2026-12-10T23:21:27+04:00",
+ "note": "المكتب مفتوح",
+ "staff": [
+  {
+   "id": "siraj",
+   "name": "CEO",
+   "en": "الإدارة",
+   "color": "#f4b942",
+   "state": "sup",
+   "task": "متابعة سير العمل"
+  },
+  {
+   "id": "wally",
+   "name": "Wally",
+   "en": "Wally · Muse",
+   "color": "#7c5cff",
+   "state": "work",
+   "task": "مراجعة دفعات الامتحانات"
+  },
+  {
+   "id": "layan",
+   "name": "المراجعة",
+   "en": "مراجعة المحتوى",
+   "color": "#ef6f6c",
+   "state": "work",
+   "task": "مراجعة محتوى الاختبارات"
+  },
+  {
+   "id": "nabil",
+   "name": "الإضافة",
+   "en": "إضافة نور",
+   "color": "#2bb3a3",
+   "state": "work",
+   "task": "بناء دفتر نور"
+  },
+  {
+   "id": "huda",
+   "name": "الدفتر",
+   "en": "تطبيق الدفتر",
+   "color": "#4a90e2",
+   "state": "work",
+   "task": "بناء نسخة الويب للدفتر"
+  },
+  {
+   "id": "rana",
+   "name": "المكتبة",
+   "en": "مكتبة الاختبارات",
+   "color": "#e07bb8",
+   "state": "work",
+   "task": "مراجعة صفحات الاختبارات",
+   "kind": "research"
+  },
+  {
+   "id": "salem",
+   "name": "ملخصات",
+   "en": "الملخصات",
+   "color": "#8d6e63",
+   "state": "work",
+   "task": "هيكلة ملخصات الكتب",
+   "kind": "research"
+  },
+  {
+   "id": "maha",
+   "name": "الاختبارات",
+   "en": "تطبيق الاختبارات",
+   "color": "#6aa84f",
+   "state": "work",
+   "task": "بناء تطبيق الاختبارات"
+  },
+  {
+   "id": "zaki",
+   "name": "المصادر",
+   "en": "مصادر الوزارة",
+   "color": "#5c6bc0",
+   "state": "work",
+   "task": "فهرسة مصادر المراجعات",
+   "kind": "research"
+  },
+  {
+   "id": "fares",
+   "name": "التدقيق",
+   "en": "تدقيق المحتوى",
+   "color": "#26a69a",
+   "state": "work",
+   "task": "تدقيق المحتوى حسب الصفوف"
+  },
+  {
+   "id": "dina",
+   "name": "التسويق",
+   "en": "التسويق والإعلانات",
+   "color": "#ff8a65",
+   "state": "work",
+   "task": "فحص إعدادات الإعلانات"
+  },
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "en": "مساعد ذكي",
+   "color": "#10a37f",
+   "state": "work",
+   "task": "مساعدة في مصادر المراجعات",
+   "kind": "research"
+  }
+ ]
 }

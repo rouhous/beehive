@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-10T23:38:57+04:00",
+ "updated_at": "2026-12-10T23:39:45+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -130,10 +130,10 @@
   },
   {
    "agent_id": "agent-01M9GQ56MQHYV2GZPENBM8XGRX",
-   "name": "الصف 7: مراجعة maths",
+   "name": "الصف 7: مراجعة رياضيات",
    "grade": "7",
    "subject": "رياضيات",
-   "task": "يبني مراجعة maths للصف 7",
+   "task": "يبني مراجعة رياضيات للصف 7",
    "waiting_on": null,
    "changed_at": "2026-12-10T19:38:04Z"
   },

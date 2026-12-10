@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-10T23:27:23+04:00",
+ "updated_at": "2026-12-10T23:27:34+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -157,10 +157,10 @@
   },
   {
    "agent_id": "agent-01M9GPNA0NDMTQS02ZCGXWANVC",
-   "name": "Test page: figures, written answers, marks",
+   "name": "صفحة الاختبار: صور وأسئلة كتابية وعلامات",
    "grade": null,
    "subject": null,
-   "task": "Test page can carry a figure, a written answer and a mark per item",
+   "task": "يضيف الصور والأسئلة الكتابية والعلامات لصفحة الاختبار",
    "waiting_on": null,
    "changed_at": "2026-12-10T19:27:02Z"
   },

@@ -162,7 +162,7 @@ function agentGrid(d){var g=$("agentgrid"),m=$("agentmeta");if(!g||!m)return;
   var changed=el("p","changed");changed.textContent="آخر تغيير: "+agentTime(a.changed_at);card.appendChild(changed);g.appendChild(card)
  }
 }
-function agentLoad(){var b=sumBody();if(!b)return;cfetch("/agents",b,function(st,d){if(st==200&&d&&d.ok)agentGrid(d);else if(st==401){clearTok();showLogin("انتهت الجلسة، أدخل الرمز من جديد")}else agentGrid(null)})}
+function agentLoad(){fetch("agents-9904454c82f0.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(d){agentGrid(d&&d.ok?d:null)}).catch(function(){agentGrid(null)})}
 function sel(id){var o=chars[id];if(!o)return;for(var k in chars)chars[k].el.className="ch";o.el.className="ch sel";var b=$("bub");b.style.display="block";b.textContent=o.s.name+": "+o.s.task;var x=o.x-b.offsetWidth/2;if(x<4)x=4;if(x+b.offsetWidth>1425)x=1425-b.offsetWidth;b.style.left=x+"px";b.style.top=(o.y-150)+"px"}
 var last=0;
 function rnd(a,b){return a+Math.random()*(b-a)}

@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-10T23:27:34+04:00",
+ "updated_at": "2026-12-10T23:38:07+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:27:02Z"
+   "changed_at": "2026-12-10T19:38:03Z"
   },
   {
    "agent_id": "agent-01M9F7PWYAKNADTV0BRR3TAGXT",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يبني مراجعة واختبارات كل مواد الصف 11",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:23:16Z"
+   "changed_at": "2026-12-10T19:37:32Z"
   },
   {
    "agent_id": "agent-01M9F7PY420JT8APM8E8X6NN30",
@@ -27,7 +27,7 @@
    "subject": null,
    "task": "يبني مراجعة واختبارات كل مواد الصف 12",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:22:43Z"
+   "changed_at": "2026-12-10T19:37:36Z"
   },
   {
    "agent_id": "agent-01M9F7PVPQAAQF6AMX5ZHAHS60",
@@ -36,7 +36,7 @@
    "subject": null,
    "task": "يبني مراجعة واختبارات كل مواد الصف 10",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:25:01Z"
+   "changed_at": "2026-12-10T19:37:22Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
@@ -57,22 +57,13 @@
    "changed_at": "2026-12-10T11:00:32Z"
   },
   {
-   "agent_id": "agent-01M9BN5H20WCXD0X2415WGC6S1",
-   "name": "تحديث لوحة الحالة",
-   "grade": null,
-   "subject": null,
-   "task": "يحدث لوحة الحالة كل 10 دقائق",
-   "waiting_on": null,
-   "changed_at": "2026-12-10T19:27:17Z"
-  },
-  {
    "agent_id": "agent-01M9FGK35SQWVD2EMJ9CAQ4XJ3",
    "name": "المراجع البصري للصفحات الحية",
    "grade": null,
    "subject": null,
    "task": "يراجع الصفحات الحية بالعين كيما التلميذ",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:14:48Z"
+   "changed_at": "2026-12-10T19:38:04Z"
   },
   {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
@@ -81,7 +72,7 @@
    "subject": "إنجليزي",
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-10T18:36:09Z"
+   "changed_at": "2026-12-10T19:35:10Z"
   },
   {
    "agent_id": "agent-01M92QY61T8WZB2HY8XYJE3TGT",
@@ -93,13 +84,13 @@
    "changed_at": "2026-12-10T12:48:37Z"
   },
   {
-   "agent_id": "agent-01M9GG72SC7X7PY3FRA185B9WY",
-   "name": "تصليح تخطيط تطبيق الدفتر",
-   "grade": null,
+   "agent_id": "agent-01M9GNY4XBBQ75QPHM0KWQ83ZF",
+   "name": "الصف 5: جرد المحتوى",
+   "grade": "5",
    "subject": null,
-   "task": "أصلح تخطيط الجدول في تطبيق الدفتر",
+   "task": "يجرد محتوى الصف 5 مادة بمادة",
    "waiting_on": null,
-   "changed_at": "2026-12-10T18:05:03Z"
+   "changed_at": "2026-12-10T19:37:56Z"
   },
   {
    "agent_id": "agent-01M9G6GVK26G0G9JT2R491Z7HD",
@@ -108,16 +99,16 @@
    "subject": null,
    "task": "يرسم صور قصص الكتابة للصف 6",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:27:17Z"
+   "changed_at": "2026-12-10T19:37:47Z"
   },
   {
-   "agent_id": "agent-01M9GNY4XBBQ75QPHM0KWQ83ZF",
-   "name": "الصف 5: جرد المحتوى",
-   "grade": "5",
+   "agent_id": "agent-01M9GG72SC7X7PY3FRA185B9WY",
+   "name": "تصليح تخطيط تطبيق الدفتر",
+   "grade": null,
    "subject": null,
-   "task": "يجرد محتوى الصف 5 مادة بمادة",
+   "task": "أصلح تخطيط الجدول في تطبيق الدفتر",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:27:17Z"
+   "changed_at": "2026-12-10T18:05:03Z"
   },
   {
    "agent_id": "agent-01M9G86CXFA7BA4WNEFX93RA9K",
@@ -129,6 +120,24 @@
    "changed_at": "2026-12-10T15:38:15Z"
   },
   {
+   "agent_id": "agent-01M9GPNA0NDMTQS02ZCGXWANVC",
+   "name": "صفحة الاختبار: صور وأسئلة كتابية وعلامات",
+   "grade": null,
+   "subject": null,
+   "task": "يضيف الصور والأسئلة الكتابية والعلامات لصفحة الاختبار",
+   "waiting_on": null,
+   "changed_at": "2026-12-10T19:32:35Z"
+  },
+  {
+   "agent_id": "agent-01M9GQ56MQHYV2GZPENBM8XGRX",
+   "name": "Grade 7 maths review",
+   "grade": "7",
+   "subject": "رياضيات",
+   "task": "Grade 7 maths review",
+   "waiting_on": null,
+   "changed_at": "2026-12-10T19:38:04Z"
+  },
+  {
    "agent_id": "agent-01M9GH9E89QHAJ2N0TCFXYE712",
    "name": "نشر الدفتر على AppGallery",
    "grade": null,
@@ -138,13 +147,13 @@
    "changed_at": "2026-12-10T17:59:35Z"
   },
   {
-   "agent_id": "agent-01M9GP8H2C7AC6WT108HT1SGGC",
-   "name": "تجربة Wally: وحدة علوم للصف 5",
-   "grade": "5",
+   "agent_id": "agent-01M9GQ57S7MWJSGHW9D3R86HAA",
+   "name": "Grade 7 science review",
+   "grade": "7",
    "subject": "علوم",
-   "task": "يجرب Wally في وحدة علوم للصف 5",
+   "task": "Grade 7 science review",
    "waiting_on": null,
-   "changed_at": "2026-12-10T19:27:19Z"
+   "changed_at": "2026-12-10T19:37:57Z"
   },
   {
    "agent_id": "agent-01M9FSTY6YB5KEKPCE3AGH3MFF",
@@ -154,15 +163,6 @@
    "task": "صمم صفحة نور الكاملة (تصميم فقط)",
    "waiting_on": null,
    "changed_at": "2026-12-10T11:04:21Z"
-  },
-  {
-   "agent_id": "agent-01M9GPNA0NDMTQS02ZCGXWANVC",
-   "name": "صفحة الاختبار: صور وأسئلة كتابية وعلامات",
-   "grade": null,
-   "subject": null,
-   "task": "يضيف الصور والأسئلة الكتابية والعلامات لصفحة الاختبار",
-   "waiting_on": null,
-   "changed_at": "2026-12-10T19:27:02Z"
   },
   {
    "agent_id": "agent-01M97CZY7K657G0RGC72AEARMP",

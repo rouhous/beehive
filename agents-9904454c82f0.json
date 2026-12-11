@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T08:56:48+04:00",
+ "updated_at": "2026-12-11T08:57:33+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9F7PY420JT8APM8E8X6NN30",
@@ -85,10 +85,10 @@
   },
   {
    "agent_id": "agent-01M9HQ1HZGR6BGB3EGA2S2YNG3",
-   "name": "Term 1 completeness inventory",
+   "name": "جرد الفصل الأول: شنوة باقي",
    "grade": null,
    "subject": null,
-   "task": "Term 1 inventory: what is still missing per grade",
+   "task": "يعمل جرد للفصل الأول: شنوة باقي في كل صف ومادة",
    "waiting_on": null,
    "changed_at": "2026-12-11T04:56:13Z"
   },

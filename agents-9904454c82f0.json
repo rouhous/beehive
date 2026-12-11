@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T10:33:34+04:00",
+ "updated_at": "2026-12-11T10:34:44+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -148,19 +148,19 @@
   },
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
-   "name": "Image batch 00:05",
+   "name": "دفعة الصور: 210 في اليوم",
    "grade": null,
    "subject": null,
-   "task": "Grade 6 term 1 illustrated across the six subjects",
+   "task": "يعمل صور الموقع، بسقف 210 صورة في اليوم",
    "waiting_on": null,
    "changed_at": "2026-12-11T06:24:18Z"
   },
   {
    "agent_id": "agent-01M9HWDZDWGH1CK3E6JE1JP5VP",
-   "name": "Grade 5 Islamic structure audit",
+   "name": "الصف 5 إسلامية: مراجعة التركيبة",
    "grade": "5",
    "subject": "إسلامية",
-   "task": "Pupil journey restructured: one clear path, no repeats",
+   "task": "يراجع تركيبة مادة الإسلاميات للصف 5 على الموقع الحي",
    "waiting_on": null,
    "changed_at": "2026-12-11T06:33:26Z"
   },

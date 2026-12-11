@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T22:48:32+04:00",
+ "updated_at": "2026-12-11T22:49:35+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -85,10 +85,10 @@
   },
   {
    "agent_id": "agent-01M9K65EVMJ0RD4GXQB46H0F4B",
-   "name": "Canva sign-in and first video",
+   "name": "Canva: الدخول وأول فيديو",
    "grade": null,
    "subject": null,
-   "task": "First YouTube video built in Canva from the six scripts",
+   "task": "يدخل على Canva ويعمل أول فيديو",
    "waiting_on": null,
    "changed_at": "2026-12-11T18:48:18Z"
   },

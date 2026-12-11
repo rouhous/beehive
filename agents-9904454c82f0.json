@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T14:19:33+04:00",
+ "updated_at": "2026-12-11T14:20:36+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -94,10 +94,10 @@
   },
   {
    "agent_id": "agent-01M9J9FZ073NM2RFXZXHXA1244",
-   "name": "Noor tab interface build",
+   "name": "نور: بناء الصفحة الكاملة",
    "grade": null,
    "subject": null,
-   "task": "Noor extension: full tab page instead of the small popup",
+   "task": "يبني صفحة نور الكاملة بدل الواجهة الصغيرة",
    "waiting_on": null,
    "changed_at": "2026-12-11T10:19:21Z"
   },
@@ -121,10 +121,10 @@
   },
   {
    "agent_id": "agent-01M9J9MSDY9RCN3SR453ENDTGS",
-   "name": "Redesign preview links",
+   "name": "روابط معاينة التصميم الجديد",
    "grade": null,
    "subject": null,
-   "task": "Site redesign by ChatGPT, reviewed and ready for his approval",
+   "task": "يجهز روابط المعاينة للتصميم الجديد",
    "waiting_on": "ينتظر جهة خارجية",
    "changed_at": "2026-12-11T10:19:27Z"
   },

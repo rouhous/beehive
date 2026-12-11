@@ -1,16 +1,7 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T08:46:08+04:00",
+ "updated_at": "2026-12-11T08:56:48+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01M9F7PVPQAAQF6AMX5ZHAHS60",
-   "name": "الصف 10: مراجعة واختبارات",
-   "grade": "10",
-   "subject": null,
-   "task": "يبني مراجعة واختبارات كل مواد الصف 10",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T00:32:32Z"
-  },
   {
    "agent_id": "agent-01M9F7PY420JT8APM8E8X6NN30",
    "name": "الصف 12: مراجعة واختبارات",
@@ -72,7 +63,7 @@
    "subject": null,
    "task": "يبني مساعد الهاتف الذي يخدم بدون إنترنت",
    "waiting_on": null,
-   "changed_at": "2026-12-11T03:56:51Z"
+   "changed_at": "2026-12-11T04:55:54Z"
   },
   {
    "agent_id": "agent-01M9G6GVK26G0G9JT2R491Z7HD",
@@ -93,13 +84,13 @@
    "changed_at": "2026-12-11T04:36:25Z"
   },
   {
-   "agent_id": "agent-01M9GQ56MQHYV2GZPENBM8XGRX",
-   "name": "الصف 7: مراجعة رياضيات",
-   "grade": "7",
-   "subject": "رياضيات",
-   "task": "يبني مراجعة رياضيات للصف 7",
+   "agent_id": "agent-01M9HQ1HZGR6BGB3EGA2S2YNG3",
+   "name": "Term 1 completeness inventory",
+   "grade": null,
+   "subject": null,
+   "task": "Term 1 inventory: what is still missing per grade",
    "waiting_on": null,
-   "changed_at": "2026-12-11T04:22:11Z"
+   "changed_at": "2026-12-11T04:56:13Z"
   },
   {
    "agent_id": "agent-01M9GG72SC7X7PY3FRA185B9WY",
@@ -109,24 +100,6 @@
    "task": "أصلح تخطيط الجدول في تطبيق الدفتر",
    "waiting_on": null,
    "changed_at": "2026-12-10T20:46:51Z"
-  },
-  {
-   "agent_id": "agent-01M9GQ57S7MWJSGHW9D3R86HAA",
-   "name": "الصف 7: مراجعة علوم",
-   "grade": "7",
-   "subject": "علوم",
-   "task": "يبني مراجعة علوم للصف 7",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01M9GNY4XBBQ75QPHM0KWQ83ZF",
-   "name": "الصف 5: جرد المحتوى",
-   "grade": "5",
-   "subject": null,
-   "task": "يجرد محتوى الصف 5 مادة بمادة",
-   "waiting_on": null,
-   "changed_at": null
   },
   {
    "agent_id": "agent-01M9GH9E89QHAJ2N0TCFXYE712",

@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T15:15:50+04:00",
+ "updated_at": "2026-12-11T15:27:16+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -18,7 +18,16 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-11T11:15:05Z"
+   "changed_at": "2026-12-11T11:21:40Z"
+  },
+  {
+   "agent_id": "agent-01M9JA6XQV3JGAK91W2SJ148K0",
+   "name": "رأي ChatGPT في التصميم",
+   "grade": null,
+   "subject": null,
+   "task": "يجمع رأي ChatGPT في التصميم الجديد",
+   "waiting_on": "ينتظر جهة خارجية",
+   "changed_at": "2026-12-11T11:26:34Z"
   },
   {
    "agent_id": "agent-01M9J9FZ073NM2RFXZXHXA1244",
@@ -73,15 +82,6 @@
    "task": "يكمل علوم للصف 8 بحزمة كاملة",
    "waiting_on": null,
    "changed_at": "2026-12-11T10:05:38Z"
-  },
-  {
-   "agent_id": "agent-01M9JA6XQV3JGAK91W2SJ148K0",
-   "name": "رأي ChatGPT في التصميم",
-   "grade": null,
-   "subject": null,
-   "task": "يجمع رأي ChatGPT في التصميم الجديد",
-   "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-11T11:15:32Z"
   },
   {
    "agent_id": "agent-01M9J7TTHJG7EBSKBVW87BZYM5",

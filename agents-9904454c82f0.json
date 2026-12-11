@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T06:28:24+04:00",
+ "updated_at": "2026-12-11T06:48:00+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9F7PVPQAAQF6AMX5ZHAHS60",
@@ -36,7 +36,7 @@
    "subject": null,
    "task": "يعمل فيديو ترويجي للإضافة والدفتر بأفاتارك في Ziggy",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-10T21:35:48Z"
+   "changed_at": "2026-12-11T02:28:53Z"
   },
   {
    "agent_id": "agent-01M9F7PWYAKNADTV0BRR3TAGXT",
@@ -63,7 +63,7 @@
    "subject": null,
    "task": "يشوف شنوة ينجم Muse يعمل في فيديو الدروس القصيرة",
    "waiting_on": null,
-   "changed_at": "2026-12-10T21:12:04Z"
+   "changed_at": "2026-12-11T02:29:17Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
@@ -90,7 +90,7 @@
    "subject": "إنجليزي",
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-11T00:36:32Z"
+   "changed_at": "2026-12-11T02:36:12Z"
   },
   {
    "agent_id": "agent-01M9GQ56MQHYV2GZPENBM8XGRX",

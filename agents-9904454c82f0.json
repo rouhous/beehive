@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T09:29:05+04:00",
+ "updated_at": "2026-12-11T09:29:54+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -121,10 +121,10 @@
   },
   {
    "agent_id": "agent-01M9HS2AQPMEBX32G6DVD4VF2N",
-   "name": "G5 English units 3-4",
+   "name": "الصف 5: إنجليزي وحدات 3-4",
    "grade": "5",
    "subject": "إنجليزي",
-   "task": "Grade 5 English: term 1 complete and illustrated",
+   "task": "يكمل وحدات 3-4 في إنجليزي للصف 5",
    "waiting_on": null,
    "changed_at": "2026-12-11T05:28:59Z"
   },
@@ -139,19 +139,19 @@
   },
   {
    "agent_id": "agent-01M9HS284WSY7MQDPRY0BTDFY1",
-   "name": "G5 Islamic units 3-4",
+   "name": "الصف 5: إسلامية وحدات 3-4",
    "grade": "5",
    "subject": "إسلامية",
-   "task": "Grade 5 Islamic studies: term 1 complete and illustrated",
+   "task": "يكمل وحدات 3-4 في إسلامية للصف 5",
    "waiting_on": null,
    "changed_at": "2026-12-11T05:29:02Z"
   },
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
-   "name": "Beehive",
+   "name": "Beehive: الوكيل الدائم",
    "grade": null,
    "subject": null,
-   "task": "Beehive",
+   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
    "changed_at": "2026-12-11T05:28:54Z"
   },

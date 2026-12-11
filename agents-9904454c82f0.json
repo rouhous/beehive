@@ -1,22 +1,22 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T09:18:20+04:00",
+ "updated_at": "2026-12-11T09:19:08+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9HR8VYMJJ0W8X58PT0YW0XD",
-   "name": "G5 Arabic",
-   "grade": null,
+   "name": "الصف 5: عربي",
+   "grade": "5",
    "subject": "عربي",
-   "task": "Grade 5 Arabic: term 1 complete and illustrated",
+   "task": "يكمل عربي للصف 5 بحزمة كاملة",
    "waiting_on": null,
    "changed_at": "2026-12-11T05:18:15Z"
   },
   {
    "agent_id": "agent-01M9HR8ZQVR7CAA6MAV5R7Z1XS",
-   "name": "G5 Science",
-   "grade": null,
+   "name": "الصف 5: علوم",
+   "grade": "5",
    "subject": "علوم",
-   "task": "Grade 5 Science: term 1 complete and illustrated",
+   "task": "يكمل علوم للصف 5 بحزمة كاملة",
    "waiting_on": null,
    "changed_at": "2026-12-11T05:17:56Z"
   },
@@ -49,10 +49,10 @@
   },
   {
    "agent_id": "agent-01M9HR90YMAHBKM62RJ4DXSM9A",
-   "name": "G5 Social",
-   "grade": null,
-   "subject": null,
-   "task": "Grade 5 Social studies: term 1 complete and illustrated",
+   "name": "الصف 5: اجتماعيات",
+   "grade": "5",
+   "subject": "اجتماعيات",
+   "task": "يكمل اجتماعيات للصف 5 بحزمة كاملة",
    "waiting_on": null,
    "changed_at": "2026-12-11T05:18:17Z"
   },
@@ -85,10 +85,10 @@
   },
   {
    "agent_id": "agent-01M9HR8YH69FFF8D120MP81SWQ",
-   "name": "G5 Maths",
-   "grade": null,
+   "name": "الصف 5: رياضيات",
+   "grade": "5",
    "subject": "رياضيات",
-   "task": "Grade 5 Mathematics: term 1 complete and illustrated",
+   "task": "يكمل رياضيات للصف 5 بحزمة كاملة",
    "waiting_on": null,
    "changed_at": "2026-12-11T05:17:45Z"
   },
@@ -112,19 +112,19 @@
   },
   {
    "agent_id": "agent-01M9HR8X4HE87PGFN9HVHAGH82",
-   "name": "G5 Islamic",
-   "grade": null,
-   "subject": null,
-   "task": "Grade 5 Islamic studies: term 1 complete and illustrated",
+   "name": "الصف 5: إسلامية",
+   "grade": "5",
+   "subject": "إسلامية",
+   "task": "يكمل إسلامية للصف 5 بحزمة كاملة",
    "waiting_on": null,
    "changed_at": "2026-12-11T05:18:14Z"
   },
   {
    "agent_id": "agent-01M9HR3SZSSFD95NW3XJGNNAKT",
-   "name": "My Exams page speed",
+   "name": "سرعة صفحات My Exams",
    "grade": null,
    "subject": null,
-   "task": "My Exams pages open fast instead of taking 60-70 seconds",
+   "task": "يصلح بطء ظهور التعديلات في My Exams",
    "waiting_on": null,
    "changed_at": "2026-12-11T05:18:03Z"
   },

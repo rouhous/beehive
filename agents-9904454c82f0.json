@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T22:06:01+04:00",
+ "updated_at": "2026-12-11T22:07:03+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -166,10 +166,10 @@
   },
   {
    "agent_id": "agent-01M9K4CY3CDCAFTM2JNG3HDDDP",
-   "name": "Read ChatGPT YouTube plan",
+   "name": "قراءة خطة يوتيوب من ChatGPT",
    "grade": null,
    "subject": null,
-   "task": "YouTube channel project: review ChatGPT plan, propose what I run",
+   "task": "يقرا خطة يوتيوب ويشوف شنوة ناخذو منها",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-11T18:05:23Z"
   },

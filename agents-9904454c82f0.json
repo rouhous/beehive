@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T11:38:00+04:00",
+ "updated_at": "2026-12-11T11:39:01+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -67,10 +67,10 @@
   },
   {
    "agent_id": "agent-01M9J061ZP3KMZX2DTPQEQD2PP",
-   "name": "Restructure g5-g6",
+   "name": "إعادة تركيبة الصفين 5 و6",
    "grade": null,
    "subject": null,
-   "task": "Site restructured for grades 5 and 6: one ladder, no repeats",
+   "task": "يعاود يركب صفحات الصفين 5 و6 على التركيبة الجديدة",
    "waiting_on": null,
    "changed_at": "2026-12-11T07:37:30Z"
   },
@@ -130,10 +130,10 @@
   },
   {
    "agent_id": "agent-01M9J0JE78ASBWS3FND50PHV7W",
-   "name": "Extension 2.9.3 Chrome-Edge",
+   "name": "الإضافة 2.9.3 لكروم وإيدج",
    "grade": null,
    "subject": null,
-   "task": "Noor extension 2.9.3 for Chrome and Edge",
+   "task": "يجهز نسخة الإضافة 2.9.3 لكروم وإيدج",
    "waiting_on": null,
    "changed_at": "2026-12-11T07:37:39Z"
   },

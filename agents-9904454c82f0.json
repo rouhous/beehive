@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T06:48:00+04:00",
+ "updated_at": "2026-12-11T07:20:11+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9F7PVPQAAQF6AMX5ZHAHS60",
@@ -72,7 +72,7 @@
    "subject": null,
    "task": "يبني مساعد الهاتف الذي يخدم بدون إنترنت",
    "waiting_on": null,
-   "changed_at": "2026-12-11T01:58:50Z"
+   "changed_at": "2026-12-11T02:57:54Z"
   },
   {
    "agent_id": "agent-01M9G6GVK26G0G9JT2R491Z7HD",
@@ -99,7 +99,7 @@
    "subject": "رياضيات",
    "task": "يبني مراجعة رياضيات للصف 7",
    "waiting_on": null,
-   "changed_at": "2026-12-11T02:19:38Z"
+   "changed_at": "2026-12-11T02:50:21Z"
   },
   {
    "agent_id": "agent-01M9GG72SC7X7PY3FRA185B9WY",

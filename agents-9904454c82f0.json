@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T11:59:28+04:00",
+ "updated_at": "2026-12-11T12:00:29+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -139,10 +139,10 @@
   },
   {
    "agent_id": "agent-01M9J1JSP9N0BC9QKVF602AZGS",
-   "name": "G7 merge push",
+   "name": "الصف 7: دمج ودفع",
    "grade": "7",
    "subject": null,
-   "task": "Grade 7 term 1 built across the six subjects",
+   "task": "يدمج شغل الصف 7 ويطلقه",
    "waiting_on": null,
    "changed_at": "2026-12-11T07:59:18Z"
   },

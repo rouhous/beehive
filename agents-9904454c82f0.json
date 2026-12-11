@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T18:56:07+04:00",
+ "updated_at": "2026-12-11T18:57:12+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -40,10 +40,10 @@
   },
   {
    "agent_id": "agent-01M9JRYDFYEPNYFQ1KMTWBHGVK",
-   "name": "My Exams ministry conformance pass",
+   "name": "My Exams: مطابقة نموذج الوزارة",
    "grade": null,
    "subject": null,
-   "task": "My Exams papers conformed to the official ministry assessment documents",
+   "task": "يعدي على الموقع ويطابقو مع نموذج الوزارة",
    "waiting_on": null,
    "changed_at": "2026-12-11T14:55:55Z"
   },

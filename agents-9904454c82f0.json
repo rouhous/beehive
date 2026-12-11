@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T10:56:09+04:00",
+ "updated_at": "2026-12-11T11:16:30+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T06:55:01Z"
+   "changed_at": "2026-12-11T07:15:21Z"
   },
   {
    "agent_id": "agent-01M9HR8YH69FFF8D120MP81SWQ",
@@ -18,7 +18,7 @@
    "subject": "رياضيات",
    "task": "يكمل رياضيات للصف 5 بحزمة كاملة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T06:53:31Z"
+   "changed_at": "2026-12-11T07:14:45Z"
   },
   {
    "agent_id": "agent-01M9HR8X4HE87PGFN9HVHAGH82",
@@ -27,7 +27,7 @@
    "subject": "إسلامية",
    "task": "يكمل إسلامية للصف 5 بحزمة كاملة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T06:52:41Z"
+   "changed_at": "2026-12-11T07:14:33Z"
   },
   {
    "agent_id": "agent-01M9HR8VYMJJ0W8X58PT0YW0XD",
@@ -36,7 +36,7 @@
    "subject": "عربي",
    "task": "يكمل عربي للصف 5 بحزمة كاملة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T06:54:24Z"
+   "changed_at": "2026-12-11T07:14:52Z"
   },
   {
    "agent_id": "agent-01M9HR8ZQVR7CAA6MAV5R7Z1XS",
@@ -45,7 +45,7 @@
    "subject": "علوم",
    "task": "يكمل علوم للصف 5 بحزمة كاملة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T06:51:16Z"
+   "changed_at": "2026-12-11T07:14:31Z"
   },
   {
    "agent_id": "agent-01M9HR90YMAHBKM62RJ4DXSM9A",
@@ -54,7 +54,7 @@
    "subject": "اجتماعيات",
    "task": "يكمل اجتماعيات للصف 5 بحزمة كاملة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T06:53:08Z"
+   "changed_at": "2026-12-11T07:16:02Z"
   },
   {
    "agent_id": "agent-01M9F7PY420JT8APM8E8X6NN30",
@@ -72,7 +72,16 @@
    "subject": "إنجليزي",
    "task": "يكمل وحدات 3-4 في إنجليزي للصف 5",
    "waiting_on": null,
-   "changed_at": "2026-12-11T06:54:06Z"
+   "changed_at": "2026-12-11T07:14:33Z"
+  },
+  {
+   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
+   "name": "Beehive: الوكيل الدائم",
+   "grade": null,
+   "subject": null,
+   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T07:11:44Z"
   },
   {
    "agent_id": "agent-01M9FGK35SQWVD2EMJ9CAQ4XJ3",
@@ -84,13 +93,13 @@
    "changed_at": "2026-12-11T06:39:32Z"
   },
   {
-   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
-   "name": "Beehive: الوكيل الدائم",
+   "agent_id": "agent-01M9HY8X0Q818Q7BHS5WMTW3FD",
+   "name": "Structure mockup",
    "grade": null,
    "subject": null,
-   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
+   "task": "Separate HTML mockup of the new site structure",
    "waiting_on": null,
-   "changed_at": "2026-12-11T06:54:41Z"
+   "changed_at": "2026-12-11T07:14:58Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",

@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T11:39:01+04:00",
+ "updated_at": "2026-12-11T11:59:28+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,16 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T07:15:21Z"
-  },
-  {
-   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
-   "name": "Beehive: الوكيل الدائم",
-   "grade": null,
-   "subject": null,
-   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T07:34:32Z"
+   "changed_at": "2026-12-11T07:53:01Z"
   },
   {
    "agent_id": "agent-01M9HY8X0Q818Q7BHS5WMTW3FD",
@@ -27,7 +18,25 @@
    "subject": null,
    "task": "يعمل تصميم لتركيبة الموقع الجديدة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T07:37:43Z"
+   "changed_at": "2026-12-11T07:56:08Z"
+  },
+  {
+   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
+   "name": "Beehive: الوكيل الدائم",
+   "grade": null,
+   "subject": null,
+   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T07:57:16Z"
+  },
+  {
+   "agent_id": "agent-01M9J061ZP3KMZX2DTPQEQD2PP",
+   "name": "إعادة تركيبة الصفين 5 و6",
+   "grade": null,
+   "subject": null,
+   "task": "يعاود يركب صفحات الصفين 5 و6 على التركيبة الجديدة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T07:59:08Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
@@ -48,13 +57,40 @@
    "changed_at": "2026-12-11T06:10:14Z"
   },
   {
-   "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
-   "name": "متابعة تطبيق الإنجليزي",
-   "grade": null,
-   "subject": "إنجليزي",
-   "task": "يتابع تطبيق الإنجليزي",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-11T06:36:17Z"
+   "agent_id": "agent-01M9J04NDBSFCRRVYJSA35SCVY",
+   "name": "الصف 7: علوم",
+   "grade": "7",
+   "subject": "علوم",
+   "task": "يكمل علوم للصف 7 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T07:47:54Z"
+  },
+  {
+   "agent_id": "agent-01M9J0457X4XT1GQG7116WKGX5",
+   "name": "الصف 7: عربي",
+   "grade": "7",
+   "subject": "عربي",
+   "task": "يكمل عربي للصف 7 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T07:44:40Z"
+  },
+  {
+   "agent_id": "agent-01M9J04MDVEEFJ2KRGZWR7N3MV",
+   "name": "الصف 7: إسلامية",
+   "grade": "7",
+   "subject": "إسلامية",
+   "task": "يكمل إسلامية للصف 7 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T07:57:18Z"
+  },
+  {
+   "agent_id": "agent-01M9J04PFBVBDGJ3S5BQ53B5RX",
+   "name": "الصف 7: رياضيات",
+   "grade": "7",
+   "subject": "رياضيات",
+   "task": "يكمل رياضيات للصف 7 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T07:44:44Z"
   },
   {
    "agent_id": "agent-01M9J04QN33RFN9PZM0YW293RD",
@@ -63,16 +99,34 @@
    "subject": "اجتماعيات",
    "task": "يكمل اجتماعيات للصف 7 بحزمة كاملة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T07:37:41Z"
+   "changed_at": "2026-12-11T07:44:36Z"
   },
   {
-   "agent_id": "agent-01M9J061ZP3KMZX2DTPQEQD2PP",
-   "name": "إعادة تركيبة الصفين 5 و6",
+   "agent_id": "agent-01M9J0JE78ASBWS3FND50PHV7W",
+   "name": "الإضافة 2.9.3 لكروم وإيدج",
    "grade": null,
    "subject": null,
-   "task": "يعاود يركب صفحات الصفين 5 و6 على التركيبة الجديدة",
+   "task": "يجهز نسخة الإضافة 2.9.3 لكروم وإيدج",
    "waiting_on": null,
-   "changed_at": "2026-12-11T07:37:30Z"
+   "changed_at": "2026-12-11T07:47:27Z"
+  },
+  {
+   "agent_id": "agent-01M9J04RX993MNJTSJ0P4GQ200",
+   "name": "الصف 7: إنجليزي",
+   "grade": "7",
+   "subject": "إنجليزي",
+   "task": "يكمل إنجليزي للصف 7 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T07:54:41Z"
+  },
+  {
+   "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
+   "name": "متابعة تطبيق الإنجليزي",
+   "grade": null,
+   "subject": "إنجليزي",
+   "task": "يتابع تطبيق الإنجليزي",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-11T06:36:17Z"
   },
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
@@ -84,58 +138,13 @@
    "changed_at": "2026-12-11T07:21:36Z"
   },
   {
-   "agent_id": "agent-01M9J04PFBVBDGJ3S5BQ53B5RX",
-   "name": "الصف 7: رياضيات",
+   "agent_id": "agent-01M9J1JSP9N0BC9QKVF602AZGS",
+   "name": "G7 merge push",
    "grade": "7",
-   "subject": "رياضيات",
-   "task": "يكمل رياضيات للصف 7 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T07:37:41Z"
-  },
-  {
-   "agent_id": "agent-01M9J0457X4XT1GQG7116WKGX5",
-   "name": "الصف 7: عربي",
-   "grade": "7",
-   "subject": "عربي",
-   "task": "يكمل عربي للصف 7 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T07:37:54Z"
-  },
-  {
-   "agent_id": "agent-01M9J04MDVEEFJ2KRGZWR7N3MV",
-   "name": "الصف 7: إسلامية",
-   "grade": "7",
-   "subject": "إسلامية",
-   "task": "يكمل إسلامية للصف 7 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T07:37:48Z"
-  },
-  {
-   "agent_id": "agent-01M9J04RX993MNJTSJ0P4GQ200",
-   "name": "الصف 7: إنجليزي",
-   "grade": "7",
-   "subject": "إنجليزي",
-   "task": "يكمل إنجليزي للصف 7 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T07:37:55Z"
-  },
-  {
-   "agent_id": "agent-01M9J04NDBSFCRRVYJSA35SCVY",
-   "name": "الصف 7: علوم",
-   "grade": "7",
-   "subject": "علوم",
-   "task": "يكمل علوم للصف 7 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T07:37:48Z"
-  },
-  {
-   "agent_id": "agent-01M9J0JE78ASBWS3FND50PHV7W",
-   "name": "الإضافة 2.9.3 لكروم وإيدج",
-   "grade": null,
    "subject": null,
-   "task": "يجهز نسخة الإضافة 2.9.3 لكروم وإيدج",
+   "task": "Grade 7 term 1 built across the six subjects",
    "waiting_on": null,
-   "changed_at": "2026-12-11T07:37:39Z"
+   "changed_at": "2026-12-11T07:59:18Z"
   },
   {
    "agent_id": "agent-01M9GH9E89QHAJ2N0TCFXYE712",

@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T11:16:30+04:00",
+ "updated_at": "2026-12-11T11:17:32+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -94,10 +94,10 @@
   },
   {
    "agent_id": "agent-01M9HY8X0Q818Q7BHS5WMTW3FD",
-   "name": "Structure mockup",
+   "name": "تصميم تركيبة الموقع",
    "grade": null,
    "subject": null,
-   "task": "Separate HTML mockup of the new site structure",
+   "task": "يعمل تصميم لتركيبة الموقع الجديدة",
    "waiting_on": null,
    "changed_at": "2026-12-11T07:14:58Z"
   },

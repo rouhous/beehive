@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T09:39:48+04:00",
+ "updated_at": "2026-12-11T10:01:43+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T05:39:44Z"
+   "changed_at": "2026-12-11T06:01:40Z"
   },
   {
    "agent_id": "agent-01M9G86CXFA7BA4WNEFX93RA9K",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يصلح نص الخصوصية ووصف My Exams",
    "waiting_on": null,
-   "changed_at": "2026-12-11T05:39:41Z"
+   "changed_at": "2026-12-11T05:53:12Z"
   },
   {
    "agent_id": "agent-01M9HR8YH69FFF8D120MP81SWQ",
@@ -27,25 +27,7 @@
    "subject": "رياضيات",
    "task": "يكمل رياضيات للصف 5 بحزمة كاملة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T05:39:16Z"
-  },
-  {
-   "agent_id": "agent-01M9HR8X4HE87PGFN9HVHAGH82",
-   "name": "الصف 5: إسلامية",
-   "grade": "5",
-   "subject": "إسلامية",
-   "task": "يكمل إسلامية للصف 5 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T05:38:16Z"
-  },
-  {
-   "agent_id": "agent-01M9HR8VYMJJ0W8X58PT0YW0XD",
-   "name": "الصف 5: عربي",
-   "grade": "5",
-   "subject": "عربي",
-   "task": "يكمل عربي للصف 5 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T05:39:35Z"
+   "changed_at": "2026-12-11T06:00:50Z"
   },
   {
    "agent_id": "agent-01M9HR8ZQVR7CAA6MAV5R7Z1XS",
@@ -54,7 +36,25 @@
    "subject": "علوم",
    "task": "يكمل علوم للصف 5 بحزمة كاملة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T05:39:43Z"
+   "changed_at": "2026-12-11T05:55:41Z"
+  },
+  {
+   "agent_id": "agent-01M9HR8VYMJJ0W8X58PT0YW0XD",
+   "name": "الصف 5: عربي",
+   "grade": "5",
+   "subject": "عربي",
+   "task": "يكمل عربي للصف 5 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T05:59:08Z"
+  },
+  {
+   "agent_id": "agent-01M9HR8X4HE87PGFN9HVHAGH82",
+   "name": "الصف 5: إسلامية",
+   "grade": "5",
+   "subject": "إسلامية",
+   "task": "يكمل إسلامية للصف 5 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T06:01:33Z"
   },
   {
    "agent_id": "agent-01M9F7PY420JT8APM8E8X6NN30",
@@ -63,7 +63,7 @@
    "subject": null,
    "task": "يبني مراجعة واختبارات كل مواد الصف 12",
    "waiting_on": null,
-   "changed_at": "2026-12-11T05:28:25Z"
+   "changed_at": "2026-12-11T05:45:49Z"
   },
   {
    "agent_id": "agent-01M9HR90YMAHBKM62RJ4DXSM9A",
@@ -72,7 +72,7 @@
    "subject": "اجتماعيات",
    "task": "يكمل اجتماعيات للصف 5 بحزمة كاملة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T05:39:34Z"
+   "changed_at": "2026-12-11T06:00:23Z"
   },
   {
    "agent_id": "agent-01M9GV7FT617J10SSSZ91M4A46",
@@ -84,22 +84,40 @@
    "changed_at": "2026-12-11T02:28:53Z"
   },
   {
-   "agent_id": "agent-01M9GTZJJ138C05SKN8BNQBW04",
-   "name": "Muse: فيديو الدروس القصيرة",
-   "grade": null,
-   "subject": null,
-   "task": "يشوف شنوة ينجم Muse يعمل في فيديو الدروس القصيرة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T02:29:17Z"
-  },
-  {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
    "name": "Beehive: الوكيل الدائم",
    "grade": null,
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-11T05:39:34Z"
+   "changed_at": "2026-12-11T06:01:40Z"
+  },
+  {
+   "agent_id": "agent-01M9FGK35SQWVD2EMJ9CAQ4XJ3",
+   "name": "المراجع البصري للصفحات الحية",
+   "grade": null,
+   "subject": null,
+   "task": "يراجع الصفحات الحية بالعين كيما التلميذ",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T06:01:40Z"
+  },
+  {
+   "agent_id": "agent-01M9GTZJJ138C05SKN8BNQBW04",
+   "name": "Muse: فيديو الدروس القصيرة",
+   "grade": null,
+   "subject": null,
+   "task": "يشوف شنوة ينجم Muse يعمل في فيديو الدروس القصيرة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T05:47:21Z"
+  },
+  {
+   "agent_id": "agent-01M9HS2AQPMEBX32G6DVD4VF2N",
+   "name": "الصف 5: إنجليزي وحدات 3-4",
+   "grade": "5",
+   "subject": "إنجليزي",
+   "task": "يكمل وحدات 3-4 في إنجليزي للصف 5",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T05:55:02Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
@@ -111,15 +129,6 @@
    "changed_at": "2026-12-11T04:55:54Z"
   },
   {
-   "agent_id": "agent-01M9HS2AQPMEBX32G6DVD4VF2N",
-   "name": "الصف 5: إنجليزي وحدات 3-4",
-   "grade": "5",
-   "subject": "إنجليزي",
-   "task": "يكمل وحدات 3-4 في إنجليزي للصف 5",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T05:38:26Z"
-  },
-  {
    "agent_id": "agent-01M9HR3SZSSFD95NW3XJGNNAKT",
    "name": "سرعة صفحات My Exams",
    "grade": null,
@@ -127,15 +136,6 @@
    "task": "يصلح بطء ظهور التعديلات في My Exams",
    "waiting_on": null,
    "changed_at": "2026-12-11T05:39:04Z"
-  },
-  {
-   "agent_id": "agent-01M9FGK35SQWVD2EMJ9CAQ4XJ3",
-   "name": "المراجع البصري للصفحات الحية",
-   "grade": null,
-   "subject": null,
-   "task": "يراجع الصفحات الحية بالعين كيما التلميذ",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T05:39:45Z"
   },
   {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
@@ -147,13 +147,13 @@
    "changed_at": "2026-12-11T04:36:25Z"
   },
   {
-   "agent_id": "agent-01M9HS284WSY7MQDPRY0BTDFY1",
-   "name": "الصف 5: إسلامية وحدات 3-4",
-   "grade": "5",
-   "subject": "إسلامية",
-   "task": "يكمل وحدات 3-4 في إسلامية للصف 5",
+   "agent_id": "agent-01M9FSTY6YB5KEKPCE3AGH3MFF",
+   "name": "تصميم صفحة نور الكاملة",
+   "grade": null,
+   "subject": null,
+   "task": "صمم صفحة نور الكاملة (تصميم فقط)",
    "waiting_on": null,
-   "changed_at": "2026-12-11T05:39:39Z"
+   "changed_at": "2026-12-11T06:01:30Z"
   },
   {
    "agent_id": "agent-01M9GH9E89QHAJ2N0TCFXYE712",
@@ -161,15 +161,6 @@
    "grade": null,
    "subject": null,
    "task": "يجهز نشر الدفتر على AppGallery",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01M9FSTY6YB5KEKPCE3AGH3MFF",
-   "name": "تصميم صفحة نور الكاملة",
-   "grade": null,
-   "subject": null,
-   "task": "صمم صفحة نور الكاملة (تصميم فقط)",
    "waiting_on": null,
    "changed_at": null
   },

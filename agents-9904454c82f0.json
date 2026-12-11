@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T18:04:13+04:00",
+ "updated_at": "2026-12-11T18:17:58+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T13:55:24Z"
+   "changed_at": "2026-12-11T14:17:29Z"
   },
   {
    "agent_id": "agent-01M9JA6XQV3JGAK91W2SJ148K0",
@@ -27,7 +27,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-11T13:58:31Z"
+   "changed_at": "2026-12-11T14:07:13Z"
   },
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
@@ -37,15 +37,6 @@
    "task": "يعمل صور الموقع، بسقف 210 صورة في اليوم",
    "waiting_on": null,
    "changed_at": "2026-12-11T12:53:10Z"
-  },
-  {
-   "agent_id": "agent-01M9JHQ1KMQZYR2ND4NDCA9WCJ",
-   "name": "الصف 10: رياضيات",
-   "grade": "10",
-   "subject": "رياضيات",
-   "task": "يكمل رياضيات للصف 10 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T12:47:37Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
@@ -82,6 +73,60 @@
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-11T12:39:05Z"
+  },
+  {
+   "agent_id": "agent-01M9JQE59VN6ETV86X77W69XWH",
+   "name": "G5-G6 science papers",
+   "grade": null,
+   "subject": "علوم",
+   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T14:17:39Z"
+  },
+  {
+   "agent_id": "agent-01M9JQEA63EH2BGEHDP8BMGFRA",
+   "name": "G11 batch B",
+   "grade": "11",
+   "subject": null,
+   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T14:17:25Z"
+  },
+  {
+   "agent_id": "agent-01M9JQED9GK53BHRFQAKBPW1NF",
+   "name": "G11 chemistry and Arabic",
+   "grade": "11",
+   "subject": "عربي",
+   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T14:17:27Z"
+  },
+  {
+   "agent_id": "agent-01M9JQE8J9QYW9DNXY4CD0DJXS",
+   "name": "G11 batch A",
+   "grade": "11",
+   "subject": null,
+   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T14:17:21Z"
+  },
+  {
+   "agent_id": "agent-01M9JQEBN6ARB1JF4Y3VKTKN64",
+   "name": "G11 batch C",
+   "grade": "11",
+   "subject": null,
+   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T14:17:34Z"
+  },
+  {
+   "agent_id": "agent-01M9JQE6Y0VR1D2G1MRHN9JV4C",
+   "name": "G8 Islamic studies",
+   "grade": "8",
+   "subject": "إسلامية",
+   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T14:17:29Z"
   },
   {
    "agent_id": "agent-01M9GH9E89QHAJ2N0TCFXYE712",

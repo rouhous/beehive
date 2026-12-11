@@ -1,15 +1,24 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T08:57:33+04:00",
+ "updated_at": "2026-12-11T09:18:20+04:00",
  "agents": [
   {
-   "agent_id": "agent-01M9F7PY420JT8APM8E8X6NN30",
-   "name": "الصف 12: مراجعة واختبارات",
-   "grade": "12",
-   "subject": null,
-   "task": "يبني مراجعة واختبارات كل مواد الصف 12",
+   "agent_id": "agent-01M9HR8VYMJJ0W8X58PT0YW0XD",
+   "name": "G5 Arabic",
+   "grade": null,
+   "subject": "عربي",
+   "task": "Grade 5 Arabic: term 1 complete and illustrated",
    "waiting_on": null,
-   "changed_at": "2026-12-10T23:59:26Z"
+   "changed_at": "2026-12-11T05:18:15Z"
+  },
+  {
+   "agent_id": "agent-01M9HR8ZQVR7CAA6MAV5R7Z1XS",
+   "name": "G5 Science",
+   "grade": null,
+   "subject": "علوم",
+   "task": "Grade 5 Science: term 1 complete and illustrated",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T05:17:56Z"
   },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -18,7 +27,16 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-10T22:28:00Z"
+   "changed_at": "2026-12-11T05:16:47Z"
+  },
+  {
+   "agent_id": "agent-01M9F7PY420JT8APM8E8X6NN30",
+   "name": "الصف 12: مراجعة واختبارات",
+   "grade": "12",
+   "subject": null,
+   "task": "يبني مراجعة واختبارات كل مواد الصف 12",
+   "waiting_on": null,
+   "changed_at": "2026-12-10T23:59:26Z"
   },
   {
    "agent_id": "agent-01M9GV7FT617J10SSSZ91M4A46",
@@ -30,13 +48,13 @@
    "changed_at": "2026-12-11T02:28:53Z"
   },
   {
-   "agent_id": "agent-01M9F7PWYAKNADTV0BRR3TAGXT",
-   "name": "الصف 11: مراجعة واختبارات",
-   "grade": "11",
+   "agent_id": "agent-01M9HR90YMAHBKM62RJ4DXSM9A",
+   "name": "G5 Social",
+   "grade": null,
    "subject": null,
-   "task": "يبني مراجعة واختبارات كل مواد الصف 11",
+   "task": "Grade 5 Social studies: term 1 complete and illustrated",
    "waiting_on": null,
-   "changed_at": "2026-12-10T21:14:16Z"
+   "changed_at": "2026-12-11T05:18:17Z"
   },
   {
    "agent_id": "agent-01M9GPNA0NDMTQS02ZCGXWANVC",
@@ -66,13 +84,13 @@
    "changed_at": "2026-12-11T04:55:54Z"
   },
   {
-   "agent_id": "agent-01M9G6GVK26G0G9JT2R491Z7HD",
-   "name": "رسوم قصص الصور (الصف 6)",
+   "agent_id": "agent-01M9HR8YH69FFF8D120MP81SWQ",
+   "name": "G5 Maths",
    "grade": null,
-   "subject": null,
-   "task": "يرسم صور قصص الكتابة للصف 6",
+   "subject": "رياضيات",
+   "task": "Grade 5 Mathematics: term 1 complete and illustrated",
    "waiting_on": null,
-   "changed_at": "2026-12-10T20:54:42Z"
+   "changed_at": "2026-12-11T05:17:45Z"
   },
   {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
@@ -84,15 +102,6 @@
    "changed_at": "2026-12-11T04:36:25Z"
   },
   {
-   "agent_id": "agent-01M9HQ1HZGR6BGB3EGA2S2YNG3",
-   "name": "جرد الفصل الأول: شنوة باقي",
-   "grade": null,
-   "subject": null,
-   "task": "يعمل جرد للفصل الأول: شنوة باقي في كل صف ومادة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T04:56:13Z"
-  },
-  {
    "agent_id": "agent-01M9GG72SC7X7PY3FRA185B9WY",
    "name": "تصليح تخطيط تطبيق الدفتر",
    "grade": null,
@@ -100,6 +109,24 @@
    "task": "أصلح تخطيط الجدول في تطبيق الدفتر",
    "waiting_on": null,
    "changed_at": "2026-12-10T20:46:51Z"
+  },
+  {
+   "agent_id": "agent-01M9HR8X4HE87PGFN9HVHAGH82",
+   "name": "G5 Islamic",
+   "grade": null,
+   "subject": null,
+   "task": "Grade 5 Islamic studies: term 1 complete and illustrated",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T05:18:14Z"
+  },
+  {
+   "agent_id": "agent-01M9HR3SZSSFD95NW3XJGNNAKT",
+   "name": "My Exams page speed",
+   "grade": null,
+   "subject": null,
+   "task": "My Exams pages open fast instead of taking 60-70 seconds",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T05:18:03Z"
   },
   {
    "agent_id": "agent-01M9GH9E89QHAJ2N0TCFXYE712",

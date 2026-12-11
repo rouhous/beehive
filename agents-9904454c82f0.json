@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T12:42:33+04:00",
+ "updated_at": "2026-12-11T13:03:54+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-11T08:37:11Z"
+   "changed_at": "2026-12-11T08:59:58Z"
   },
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
@@ -27,7 +27,7 @@
    "subject": null,
    "task": "يعمل صور الموقع، بسقف 210 صورة في اليوم",
    "waiting_on": null,
-   "changed_at": "2026-12-11T08:10:53Z"
+   "changed_at": "2026-12-11T09:03:38Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
@@ -37,6 +37,15 @@
    "task": "يبني مساعد الهاتف الذي يخدم بدون إنترنت",
    "waiting_on": null,
    "changed_at": "2026-12-11T04:55:54Z"
+  },
+  {
+   "agent_id": "agent-01M9J1JSP9N0BC9QKVF602AZGS",
+   "name": "الصف 7: دمج ودفع",
+   "grade": "7",
+   "subject": null,
+   "task": "يدمج شغل الصف 7 ويطلقه",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T09:03:48Z"
   },
   {
    "agent_id": "agent-01M9FSTY6YB5KEKPCE3AGH3MFF",
@@ -55,15 +64,6 @@
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-11T08:36:18Z"
-  },
-  {
-   "agent_id": "agent-01M9J1JSP9N0BC9QKVF602AZGS",
-   "name": "الصف 7: دمج ودفع",
-   "grade": "7",
-   "subject": null,
-   "task": "يدمج شغل الصف 7 ويطلقه",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T08:17:25Z"
   },
   {
    "agent_id": "agent-01M9GH9E89QHAJ2N0TCFXYE712",

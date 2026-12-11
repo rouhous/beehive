@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T07:52:20+04:00",
+ "updated_at": "2026-12-11T08:03:05+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9F7PVPQAAQF6AMX5ZHAHS60",
@@ -72,7 +72,7 @@
    "subject": null,
    "task": "يبني مساعد الهاتف الذي يخدم بدون إنترنت",
    "waiting_on": null,
-   "changed_at": "2026-12-11T02:57:54Z"
+   "changed_at": "2026-12-11T03:56:51Z"
   },
   {
    "agent_id": "agent-01M9G6GVK26G0G9JT2R491Z7HD",

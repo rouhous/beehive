@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T13:47:16+04:00",
+ "updated_at": "2026-12-11T13:57:56+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-11T09:45:32Z"
+   "changed_at": "2026-12-11T09:51:15Z"
   },
   {
    "agent_id": "agent-01M9J1JSP9N0BC9QKVF602AZGS",
@@ -66,22 +66,13 @@
    "changed_at": "2026-12-11T08:36:18Z"
   },
   {
-   "agent_id": "agent-01M9J7TRRKAQTBAKPSTVJSKNYP",
-   "name": "الصف 8: رياضيات",
+   "agent_id": "agent-01M9J7TPFZJWAJWR3W9NN3XHB4",
+   "name": "الصف 8: عربي",
    "grade": "8",
-   "subject": "رياضيات",
-   "task": "يكمل رياضيات للصف 8 بحزمة كاملة",
+   "subject": "عربي",
+   "task": "يكمل عربي للصف 8 بحزمة كاملة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T09:46:27Z"
-  },
-  {
-   "agent_id": "agent-01M9J7TSJSMBCBVCRNH5Y6YDG3",
-   "name": "الصف 8: علوم",
-   "grade": "8",
-   "subject": "علوم",
-   "task": "يكمل علوم للصف 8 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T09:47:09Z"
+   "changed_at": "2026-12-11T09:57:43Z"
   },
   {
    "agent_id": "agent-01M9J7TW2JA547W64376VCBX1Q",
@@ -90,25 +81,16 @@
    "subject": "إنجليزي",
    "task": "يكمل إنجليزي للصف 8 بحزمة كاملة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T09:47:07Z"
+   "changed_at": "2026-12-11T09:55:33Z"
   },
   {
-   "agent_id": "agent-01M9J7TTHJG7EBSKBVW87BZYM5",
-   "name": "الصف 8: اجتماعيات",
+   "agent_id": "agent-01M9J7TSJSMBCBVCRNH5Y6YDG3",
+   "name": "الصف 8: علوم",
    "grade": "8",
-   "subject": "اجتماعيات",
-   "task": "يكمل اجتماعيات للصف 8 بحزمة كاملة",
+   "subject": "علوم",
+   "task": "يكمل علوم للصف 8 بحزمة كاملة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T09:46:19Z"
-  },
-  {
-   "agent_id": "agent-01M9J7TPFZJWAJWR3W9NN3XHB4",
-   "name": "الصف 8: عربي",
-   "grade": "8",
-   "subject": "عربي",
-   "task": "يكمل عربي للصف 8 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T09:45:57Z"
+   "changed_at": "2026-12-11T09:57:13Z"
   },
   {
    "agent_id": "agent-01M9J7TQV4CYT07Y617T5YEB02",
@@ -117,7 +99,34 @@
    "subject": "إسلامية",
    "task": "يكمل إسلامية للصف 8 بحزمة كاملة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T09:47:12Z"
+   "changed_at": "2026-12-11T09:57:50Z"
+  },
+  {
+   "agent_id": "agent-01M9J7TRRKAQTBAKPSTVJSKNYP",
+   "name": "الصف 8: رياضيات",
+   "grade": "8",
+   "subject": "رياضيات",
+   "task": "يكمل رياضيات للصف 8 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T09:56:21Z"
+  },
+  {
+   "agent_id": "agent-01M9J7TTHJG7EBSKBVW87BZYM5",
+   "name": "الصف 8: اجتماعيات",
+   "grade": "8",
+   "subject": "اجتماعيات",
+   "task": "يكمل اجتماعيات للصف 8 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T09:57:24Z"
+  },
+  {
+   "agent_id": "agent-01M9J8FHDENX426583EK3SHB27",
+   "name": "Redesign PR review",
+   "grade": null,
+   "subject": null,
+   "task": "Site redesign by ChatGPT, reviewed and ready for his approval",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T09:57:28Z"
   },
   {
    "agent_id": "agent-01M9GH9E89QHAJ2N0TCFXYE712",

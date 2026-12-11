@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T18:19:34+04:00",
+ "updated_at": "2026-12-11T18:43:08+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T14:17:29Z"
+   "changed_at": "2026-12-11T14:42:59Z"
   },
   {
    "agent_id": "agent-01M9JA6XQV3JGAK91W2SJ148K0",
@@ -27,7 +27,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-11T14:07:13Z"
+   "changed_at": "2026-12-11T14:40:17Z"
   },
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
@@ -36,7 +36,7 @@
    "subject": null,
    "task": "يعمل صور الموقع، بسقف 210 صورة في اليوم",
    "waiting_on": null,
-   "changed_at": "2026-12-11T12:53:10Z"
+   "changed_at": "2026-12-11T14:21:39Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
@@ -46,6 +46,15 @@
    "task": "يبني مساعد الهاتف الذي يخدم بدون إنترنت",
    "waiting_on": null,
    "changed_at": "2026-12-11T04:55:54Z"
+  },
+  {
+   "agent_id": "agent-01M9JQHKHCWS3M3YSXEFBBB56Z",
+   "name": "Assessment documents fetch",
+   "grade": null,
+   "subject": null,
+   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T14:42:59Z"
   },
   {
    "agent_id": "agent-01M9J7TSJSMBCBVCRNH5Y6YDG3",
@@ -72,61 +81,16 @@
    "subject": "إنجليزي",
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-11T12:39:05Z"
+   "changed_at": "2026-12-11T14:41:37Z"
   },
   {
-   "agent_id": "agent-01M9JQE59VN6ETV86X77W69XWH",
-   "name": "الصفان 5-6: أوراق العلوم",
-   "grade": "5-6",
-   "subject": "علوم",
-   "task": "يعمل أوراق العلوم للصفين 5 و6",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T14:17:39Z"
-  },
-  {
-   "agent_id": "agent-01M9JQEA63EH2BGEHDP8BMGFRA",
-   "name": "الصف 11: دفعة B",
-   "grade": "11",
+   "agent_id": "agent-01M9JRQS290GZEPGWY0730ENWD",
+   "name": "Noor extension: original UI in a full tab",
+   "grade": null,
    "subject": null,
-   "task": "يشتغل دفعة B في الصف 11",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T14:17:25Z"
-  },
-  {
-   "agent_id": "agent-01M9JQED9GK53BHRFQAKBPW1NF",
-   "name": "الصف 11: كيمياء وعربي",
-   "grade": "11",
-   "subject": "عربي",
-   "task": "يكمل الكيمياء والعربي للصف 11",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T14:17:27Z"
-  },
-  {
-   "agent_id": "agent-01M9JQE8J9QYW9DNXY4CD0DJXS",
-   "name": "الصف 11: دفعة A",
-   "grade": "11",
-   "subject": null,
-   "task": "يشتغل دفعة A في الصف 11",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T14:17:21Z"
-  },
-  {
-   "agent_id": "agent-01M9JQEBN6ARB1JF4Y3VKTKN64",
-   "name": "الصف 11: دفعة C",
-   "grade": "11",
-   "subject": null,
-   "task": "يشتغل دفعة C في الصف 11",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T14:17:34Z"
-  },
-  {
-   "agent_id": "agent-01M9JQE6Y0VR1D2G1MRHN9JV4C",
-   "name": "الصف 8: إسلامية",
-   "grade": "8",
-   "subject": "إسلامية",
-   "task": "يكمل مادة الإسلاميات للصف 8",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T14:17:29Z"
+   "task": "Noor extension: full tab page instead of the small popup",
+   "waiting_on": "ينتظر جهة خارجية",
+   "changed_at": "2026-12-11T14:43:02Z"
   },
   {
    "agent_id": "agent-01M9GH9E89QHAJ2N0TCFXYE712",

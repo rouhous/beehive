@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T17:37:21+04:00",
+ "updated_at": "2026-12-11T17:50:51+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T13:36:48Z"
+   "changed_at": "2026-12-11T13:46:19Z"
   },
   {
    "agent_id": "agent-01M9JA6XQV3JGAK91W2SJ148K0",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يجمع رأي ChatGPT في التصميم الجديد",
    "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-11T13:30:40Z"
+   "changed_at": "2026-12-11T13:49:53Z"
   },
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -27,7 +27,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-11T13:34:17Z"
+   "changed_at": "2026-12-11T13:50:21Z"
   },
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
@@ -82,33 +82,6 @@
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-11T12:39:05Z"
-  },
-  {
-   "agent_id": "agent-01M9JKZK0STXQN166RAJWD3SCR",
-   "name": "الصف 10: إنجليزي",
-   "grade": "10",
-   "subject": "إنجليزي",
-   "task": "يكمل إنجليزي للصف 10 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T13:37:06Z"
-  },
-  {
-   "agent_id": "agent-01M9JKZEE8C3TMRQ1DVDGAVB8Z",
-   "name": "الصف 10: chemistry",
-   "grade": "10",
-   "subject": null,
-   "task": "يكمل chemistry للصف 10 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T13:36:47Z"
-  },
-  {
-   "agent_id": "agent-01M9JJMEGTJMS0CMQ8SW3HRN2J",
-   "name": "الصف 8: تحميل كتاب الإنجليزي",
-   "grade": "8",
-   "subject": "إنجليزي",
-   "task": "ينزل كتاب الإنجليزي للصف 8 ويبدا فيه",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T13:05:44Z"
   },
   {
    "agent_id": "agent-01M9GH9E89QHAJ2N0TCFXYE712",

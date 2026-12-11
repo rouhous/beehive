@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T11:27:15+04:00",
+ "updated_at": "2026-12-11T11:38:00+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -12,85 +12,13 @@
    "changed_at": "2026-12-11T07:15:21Z"
   },
   {
-   "agent_id": "agent-01M9HR8YH69FFF8D120MP81SWQ",
-   "name": "الصف 5: رياضيات",
-   "grade": "5",
-   "subject": "رياضيات",
-   "task": "يكمل رياضيات للصف 5 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T07:14:45Z"
-  },
-  {
-   "agent_id": "agent-01M9HR8X4HE87PGFN9HVHAGH82",
-   "name": "الصف 5: إسلامية",
-   "grade": "5",
-   "subject": "إسلامية",
-   "task": "يكمل إسلامية للصف 5 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T07:14:33Z"
-  },
-  {
-   "agent_id": "agent-01M9HR8VYMJJ0W8X58PT0YW0XD",
-   "name": "الصف 5: عربي",
-   "grade": "5",
-   "subject": "عربي",
-   "task": "يكمل عربي للصف 5 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T07:27:05Z"
-  },
-  {
-   "agent_id": "agent-01M9HR8ZQVR7CAA6MAV5R7Z1XS",
-   "name": "الصف 5: علوم",
-   "grade": "5",
-   "subject": "علوم",
-   "task": "يكمل علوم للصف 5 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T07:14:31Z"
-  },
-  {
-   "agent_id": "agent-01M9HR90YMAHBKM62RJ4DXSM9A",
-   "name": "الصف 5: اجتماعيات",
-   "grade": "5",
-   "subject": "اجتماعيات",
-   "task": "يكمل اجتماعيات للصف 5 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T07:16:02Z"
-  },
-  {
-   "agent_id": "agent-01M9F7PY420JT8APM8E8X6NN30",
-   "name": "الصف 12: مراجعة واختبارات",
-   "grade": "12",
-   "subject": null,
-   "task": "يبني مراجعة واختبارات كل مواد الصف 12",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T05:45:49Z"
-  },
-  {
-   "agent_id": "agent-01M9HS2AQPMEBX32G6DVD4VF2N",
-   "name": "الصف 5: إنجليزي وحدات 3-4",
-   "grade": "5",
-   "subject": "إنجليزي",
-   "task": "يكمل وحدات 3-4 في إنجليزي للصف 5",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T07:14:33Z"
-  },
-  {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
    "name": "Beehive: الوكيل الدائم",
    "grade": null,
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-11T07:23:05Z"
-  },
-  {
-   "agent_id": "agent-01M9FGK35SQWVD2EMJ9CAQ4XJ3",
-   "name": "المراجع البصري للصفحات الحية",
-   "grade": null,
-   "subject": null,
-   "task": "يراجع الصفحات الحية بالعين كيما التلميذ",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T06:39:32Z"
+   "changed_at": "2026-12-11T07:34:32Z"
   },
   {
    "agent_id": "agent-01M9HY8X0Q818Q7BHS5WMTW3FD",
@@ -99,7 +27,7 @@
    "subject": null,
    "task": "يعمل تصميم لتركيبة الموقع الجديدة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T07:14:58Z"
+   "changed_at": "2026-12-11T07:37:43Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
@@ -129,6 +57,24 @@
    "changed_at": "2026-12-11T06:36:17Z"
   },
   {
+   "agent_id": "agent-01M9J04QN33RFN9PZM0YW293RD",
+   "name": "الصف 7: اجتماعيات",
+   "grade": "7",
+   "subject": "اجتماعيات",
+   "task": "يكمل اجتماعيات للصف 7 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T07:37:41Z"
+  },
+  {
+   "agent_id": "agent-01M9J061ZP3KMZX2DTPQEQD2PP",
+   "name": "Restructure g5-g6",
+   "grade": null,
+   "subject": null,
+   "task": "Site restructured for grades 5 and 6: one ladder, no repeats",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T07:37:30Z"
+  },
+  {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
    "name": "دفعة الصور: 210 في اليوم",
    "grade": null,
@@ -138,22 +84,58 @@
    "changed_at": "2026-12-11T07:21:36Z"
   },
   {
-   "agent_id": "agent-01M9HWDZDWGH1CK3E6JE1JP5VP",
-   "name": "الصف 5 إسلامية: مراجعة التركيبة",
-   "grade": "5",
-   "subject": "إسلامية",
-   "task": "يراجع تركيبة مادة الإسلاميات للصف 5 على الموقع الحي",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-11T06:38:38Z"
+   "agent_id": "agent-01M9J04PFBVBDGJ3S5BQ53B5RX",
+   "name": "الصف 7: رياضيات",
+   "grade": "7",
+   "subject": "رياضيات",
+   "task": "يكمل رياضيات للصف 7 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T07:37:41Z"
   },
   {
-   "agent_id": "agent-01M9HX34ZWK1FVRBCZCCD57F8D",
-   "name": "قراءة خطة ChatGPT لتطبيق الاختبارات",
+   "agent_id": "agent-01M9J0457X4XT1GQG7116WKGX5",
+   "name": "الصف 7: عربي",
+   "grade": "7",
+   "subject": "عربي",
+   "task": "يكمل عربي للصف 7 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T07:37:54Z"
+  },
+  {
+   "agent_id": "agent-01M9J04MDVEEFJ2KRGZWR7N3MV",
+   "name": "الصف 7: إسلامية",
+   "grade": "7",
+   "subject": "إسلامية",
+   "task": "يكمل إسلامية للصف 7 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T07:37:48Z"
+  },
+  {
+   "agent_id": "agent-01M9J04RX993MNJTSJ0P4GQ200",
+   "name": "الصف 7: إنجليزي",
+   "grade": "7",
+   "subject": "إنجليزي",
+   "task": "يكمل إنجليزي للصف 7 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T07:37:55Z"
+  },
+  {
+   "agent_id": "agent-01M9J04NDBSFCRRVYJSA35SCVY",
+   "name": "الصف 7: علوم",
+   "grade": "7",
+   "subject": "علوم",
+   "task": "يكمل علوم للصف 7 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T07:37:48Z"
+  },
+  {
+   "agent_id": "agent-01M9J0JE78ASBWS3FND50PHV7W",
+   "name": "Extension 2.9.3 Chrome-Edge",
    "grade": null,
    "subject": null,
-   "task": "يقرا خطة ChatGPT لتطبيق الاختبارات ويشوف شنوة ناخذو منها",
+   "task": "Noor extension 2.9.3 for Chrome and Edge",
    "waiting_on": null,
-   "changed_at": "2026-12-11T06:54:11Z"
+   "changed_at": "2026-12-11T07:37:39Z"
   },
   {
    "agent_id": "agent-01M9GH9E89QHAJ2N0TCFXYE712",
@@ -170,15 +152,6 @@
    "grade": null,
    "subject": null,
    "task": "ملف تعريف ورسالة للوزارة جاهزين لمراجعتك",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01M93KHCBWH05QQTKMQCF8SRMX",
-   "name": "خطأ تصحيح الكتابة في تطبيق الإنجليزي",
-   "grade": null,
-   "subject": "إنجليزي",
-   "task": "تصليح تصحيح الكتابة بالذكاء الاصطناعي",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
   },

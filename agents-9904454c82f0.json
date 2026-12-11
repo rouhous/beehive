@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T16:58:32+04:00",
+ "updated_at": "2026-12-11T17:23:53+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-11T12:53:10Z"
+   "changed_at": "2026-12-11T13:18:35Z"
   },
   {
    "agent_id": "agent-01M9JA6XQV3JGAK91W2SJ148K0",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يجمع رأي ChatGPT في التصميم الجديد",
    "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-11T12:56:02Z"
+   "changed_at": "2026-12-11T13:22:13Z"
   },
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -27,7 +27,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-11T12:53:21Z"
+   "changed_at": "2026-12-11T13:17:48Z"
   },
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
@@ -84,40 +84,58 @@
    "changed_at": "2026-12-11T12:39:05Z"
   },
   {
-   "agent_id": "agent-01M9JHP8YHRAHW3SSZ1PF9ETKR",
-   "name": "الصف 9: إنجليزي",
-   "grade": "9",
-   "subject": "إنجليزي",
-   "task": "يكمل إنجليزي للصف 9 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T12:56:54Z"
-  },
-  {
-   "agent_id": "agent-01M9JJAKBJ1JN7DC3W5MBBX0RT",
-   "name": "الصف 10: إسلامية",
-   "grade": "10",
-   "subject": "إسلامية",
-   "task": "يكمل إسلامية للصف 10 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T12:57:11Z"
-  },
-  {
-   "agent_id": "agent-01M9JJ9PT2YZCZQA1YKAHJXPRT",
-   "name": "الصف 10: عربي",
-   "grade": "10",
-   "subject": "عربي",
-   "task": "يكمل عربي للصف 10 بحزمة كاملة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T12:57:05Z"
-  },
-  {
    "agent_id": "agent-01M9JJMEGTJMS0CMQ8SW3HRN2J",
    "name": "الصف 8: تحميل كتاب الإنجليزي",
    "grade": "8",
    "subject": "إنجليزي",
    "task": "ينزل كتاب الإنجليزي للصف 8 ويبدا فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-11T12:56:31Z"
+   "changed_at": "2026-12-11T13:05:44Z"
+  },
+  {
+   "agent_id": "agent-01M9JKZK0STXQN166RAJWD3SCR",
+   "name": "الصف 10: إنجليزي",
+   "grade": "10",
+   "subject": "إنجليزي",
+   "task": "يكمل إنجليزي للصف 10 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T13:23:01Z"
+  },
+  {
+   "agent_id": "agent-01M9JKZEE8C3TMRQ1DVDGAVB8Z",
+   "name": "الصف 10: chemistry",
+   "grade": "10",
+   "subject": null,
+   "task": "يكمل chemistry للصف 10 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T13:23:37Z"
+  },
+  {
+   "agent_id": "agent-01M9JKZA5T3E0R8B2EP93A7EE1",
+   "name": "الصف 10: أحياء",
+   "grade": "10",
+   "subject": "أحياء",
+   "task": "يكمل أحياء للصف 10 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T13:23:24Z"
+  },
+  {
+   "agent_id": "agent-01M9JKZC937BFDG2B43C3K2XDQ",
+   "name": "الصف 10: فيزياء",
+   "grade": "10",
+   "subject": "فيزياء",
+   "task": "يكمل فيزياء للصف 10 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T13:22:55Z"
+  },
+  {
+   "agent_id": "agent-01M9JKZGCFTWNAXQSX4PBW9FMH",
+   "name": "الصف 10: اجتماعيات",
+   "grade": "10",
+   "subject": "اجتماعيات",
+   "task": "يكمل اجتماعيات للصف 10 بحزمة كاملة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T13:23:33Z"
   },
   {
    "agent_id": "agent-01M9GH9E89QHAJ2N0TCFXYE712",

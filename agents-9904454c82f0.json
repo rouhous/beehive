@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T19:50:56+04:00",
+ "updated_at": "2026-12-11T19:51:59+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -103,10 +103,10 @@
   },
   {
    "agent_id": "agent-01M9JWM5TAA94Q37B8H17C8DHY",
-   "name": "Main site foundations",
+   "name": "أساسات الموقع الجديد",
    "grade": null,
    "subject": null,
-   "task": "Website foundations for AdSense and search (his main site)",
+   "task": "يبني أساسات الموقع الجديد",
    "waiting_on": null,
    "changed_at": "2026-12-11T15:50:51Z"
   },

@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T16:57:23+04:00",
+ "updated_at": "2026-12-11T16:58:32+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -112,10 +112,10 @@
   },
   {
    "agent_id": "agent-01M9JJMEGTJMS0CMQ8SW3HRN2J",
-   "name": "G8 English book fetch",
+   "name": "الصف 8: تحميل كتاب الإنجليزي",
    "grade": "8",
    "subject": "إنجليزي",
-   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "task": "ينزل كتاب الإنجليزي للصف 8 ويبدا فيه",
    "waiting_on": null,
    "changed_at": "2026-12-11T12:56:31Z"
   },

@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T20:21:17+04:00",
+ "updated_at": "2026-12-11T20:22:20+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -58,19 +58,19 @@
   },
   {
    "agent_id": "agent-01M9JX3ERY74D9HJRHZDKRX8H7",
-   "name": "My Exams conformance grades 5-7",
+   "name": "مطابقة الوزارة: الصفوف 5-7",
    "grade": null,
    "subject": null,
-   "task": "My Exams papers conformed to the official ministry assessment documents",
+   "task": "يطابق الصفوف 5-7 مع وثيقة التقويم",
    "waiting_on": null,
    "changed_at": "2026-12-11T16:21:09Z"
   },
   {
    "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",
-   "name": "My Exams conformance grades 8-10",
+   "name": "مطابقة الوزارة: الصفوف 8-10",
    "grade": null,
    "subject": null,
-   "task": "My Exams papers conformed to the official ministry assessment documents",
+   "task": "يطابق الصفوف 8-10 مع وثيقة التقويم",
    "waiting_on": null,
    "changed_at": "2026-12-11T16:07:42Z"
   },
@@ -121,10 +121,10 @@
   },
   {
    "agent_id": "agent-01M9JWXWQYB691QWK413PFS903",
-   "name": "My Exams status image",
+   "name": "صورة حالة My Exams",
    "grade": null,
    "subject": null,
-   "task": "My Exams papers conformed to the official ministry assessment documents",
+   "task": "يعمل صورة حالة الموقع",
    "waiting_on": null,
    "changed_at": "2026-12-11T15:56:56Z"
   },

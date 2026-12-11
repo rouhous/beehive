@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T13:57:56+04:00",
+ "updated_at": "2026-12-11T13:58:57+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -121,10 +121,10 @@
   },
   {
    "agent_id": "agent-01M9J8FHDENX426583EK3SHB27",
-   "name": "Redesign PR review",
+   "name": "مراجعة التصميم الجديد",
    "grade": null,
    "subject": null,
-   "task": "Site redesign by ChatGPT, reviewed and ready for his approval",
+   "task": "يراجع تغييرات التصميم الجديد قبل ما تنشر",
    "waiting_on": null,
    "changed_at": "2026-12-11T09:57:28Z"
   },

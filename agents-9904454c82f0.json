@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T12:21:01+04:00",
+ "updated_at": "2026-12-11T12:31:43+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-11T08:20:44Z"
+   "changed_at": "2026-12-11T08:31:35Z"
   },
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
@@ -64,6 +64,15 @@
    "task": "يدمج شغل الصف 7 ويطلقه",
    "waiting_on": null,
    "changed_at": "2026-12-11T08:17:25Z"
+  },
+  {
+   "agent_id": "agent-01M9J3CZCNTVJ2JRQ16QK4WTRM",
+   "name": "Visual review ladder",
+   "grade": null,
+   "subject": null,
+   "task": "Live revision pages reviewed by eye",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T08:31:39Z"
   },
   {
    "agent_id": "agent-01M9GH9E89QHAJ2N0TCFXYE712",

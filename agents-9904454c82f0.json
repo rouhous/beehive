@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T05:54:19+04:00",
+ "updated_at": "2026-12-11T06:05:04+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9F7PVPQAAQF6AMX5ZHAHS60",
@@ -66,6 +66,15 @@
    "changed_at": "2026-12-10T21:12:04Z"
   },
   {
+   "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
+   "name": "المساعد المحلي بدون إنترنت",
+   "grade": null,
+   "subject": null,
+   "task": "يبني مساعد الهاتف الذي يخدم بدون إنترنت",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T01:58:50Z"
+  },
+  {
    "agent_id": "agent-01M9G6GVK26G0G9JT2R491Z7HD",
    "name": "رسوم قصص الصور (الصف 6)",
    "grade": null,
@@ -82,15 +91,6 @@
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-11T00:36:32Z"
-  },
-  {
-   "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
-   "name": "المساعد المحلي بدون إنترنت",
-   "grade": null,
-   "subject": null,
-   "task": "يبني مساعد الهاتف الذي يخدم بدون إنترنت",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T00:59:51Z"
   },
   {
    "agent_id": "agent-01M9GQ56MQHYV2GZPENBM8XGRX",

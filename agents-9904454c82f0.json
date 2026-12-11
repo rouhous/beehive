@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T18:17:58+04:00",
+ "updated_at": "2026-12-11T18:19:34+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -49,19 +49,19 @@
   },
   {
    "agent_id": "agent-01M9J7TSJSMBCBVCRNH5Y6YDG3",
-   "name": "الصف 8: علوم",
+   "name": "الصف 8: Science",
    "grade": "8",
    "subject": "علوم",
-   "task": "يكمل علوم للصف 8 بحزمة كاملة",
+   "task": "يشتغل Science للصف 8",
    "waiting_on": null,
    "changed_at": "2026-12-11T10:05:38Z"
   },
   {
    "agent_id": "agent-01M9J7TQV4CYT07Y617T5YEB02",
-   "name": "الصف 8: إسلامية",
+   "name": "الصف 8: Islamic",
    "grade": "8",
    "subject": "إسلامية",
-   "task": "يكمل إسلامية للصف 8 بحزمة كاملة",
+   "task": "يشتغل Islamic للصف 8",
    "waiting_on": null,
    "changed_at": "2026-12-11T10:07:17Z"
   },
@@ -76,55 +76,55 @@
   },
   {
    "agent_id": "agent-01M9JQE59VN6ETV86X77W69XWH",
-   "name": "G5-G6 science papers",
-   "grade": null,
+   "name": "الصفان 5-6: أوراق العلوم",
+   "grade": "5-6",
    "subject": "علوم",
-   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "task": "يعمل أوراق العلوم للصفين 5 و6",
    "waiting_on": null,
    "changed_at": "2026-12-11T14:17:39Z"
   },
   {
    "agent_id": "agent-01M9JQEA63EH2BGEHDP8BMGFRA",
-   "name": "G11 batch B",
+   "name": "الصف 11: دفعة B",
    "grade": "11",
    "subject": null,
-   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "task": "يشتغل دفعة B في الصف 11",
    "waiting_on": null,
    "changed_at": "2026-12-11T14:17:25Z"
   },
   {
    "agent_id": "agent-01M9JQED9GK53BHRFQAKBPW1NF",
-   "name": "G11 chemistry and Arabic",
+   "name": "الصف 11: كيمياء وعربي",
    "grade": "11",
    "subject": "عربي",
-   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "task": "يكمل الكيمياء والعربي للصف 11",
    "waiting_on": null,
    "changed_at": "2026-12-11T14:17:27Z"
   },
   {
    "agent_id": "agent-01M9JQE8J9QYW9DNXY4CD0DJXS",
-   "name": "G11 batch A",
+   "name": "الصف 11: دفعة A",
    "grade": "11",
    "subject": null,
-   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "task": "يشتغل دفعة A في الصف 11",
    "waiting_on": null,
    "changed_at": "2026-12-11T14:17:21Z"
   },
   {
    "agent_id": "agent-01M9JQEBN6ARB1JF4Y3VKTKN64",
-   "name": "G11 batch C",
+   "name": "الصف 11: دفعة C",
    "grade": "11",
    "subject": null,
-   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "task": "يشتغل دفعة C في الصف 11",
    "waiting_on": null,
    "changed_at": "2026-12-11T14:17:34Z"
   },
   {
    "agent_id": "agent-01M9JQE6Y0VR1D2G1MRHN9JV4C",
-   "name": "G8 Islamic studies",
+   "name": "الصف 8: إسلامية",
    "grade": "8",
    "subject": "إسلامية",
-   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "task": "يكمل مادة الإسلاميات للصف 8",
    "waiting_on": null,
    "changed_at": "2026-12-11T14:17:29Z"
   },

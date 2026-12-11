@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T21:15:08+04:00",
+ "updated_at": "2026-12-11T21:27:48+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -18,25 +18,7 @@
    "subject": null,
    "task": "يجمع رأي ChatGPT في التصميم الجديد",
    "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-11T17:14:28Z"
-  },
-  {
-   "agent_id": "agent-01M9JRYDFYEPNYFQ1KMTWBHGVK",
-   "name": "My Exams: مطابقة نموذج الوزارة",
-   "grade": null,
-   "subject": null,
-   "task": "يعدي على الموقع ويطابقو مع نموذج الوزارة",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T16:54:00Z"
-  },
-  {
-   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
-   "name": "Beehive: الوكيل الدائم",
-   "grade": null,
-   "subject": null,
-   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T17:09:38Z"
+   "changed_at": "2026-12-11T17:27:07Z"
   },
   {
    "agent_id": "agent-01M9JRQS290GZEPGWY0730ENWD",
@@ -45,7 +27,25 @@
    "subject": null,
    "task": "يحط واجهة نور الأصلية في صفحة كاملة",
    "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-11T17:14:45Z"
+   "changed_at": "2026-12-11T17:24:18Z"
+  },
+  {
+   "agent_id": "agent-01M9JRYDFYEPNYFQ1KMTWBHGVK",
+   "name": "My Exams: مطابقة نموذج الوزارة",
+   "grade": null,
+   "subject": null,
+   "task": "يعدي على الموقع ويطابقو مع نموذج الوزارة",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T17:27:41Z"
+  },
+  {
+   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
+   "name": "Beehive: الوكيل الدائم",
+   "grade": null,
+   "subject": null,
+   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T17:26:05Z"
   },
   {
    "agent_id": "agent-01M9JX3ERY74D9HJRHZDKRX8H7",
@@ -54,7 +54,7 @@
    "subject": null,
    "task": "يطابق الصفوف 5-7 مع وثيقة التقويم",
    "waiting_on": null,
-   "changed_at": "2026-12-11T17:14:58Z"
+   "changed_at": "2026-12-11T17:24:43Z"
   },
   {
    "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",
@@ -63,7 +63,7 @@
    "subject": null,
    "task": "يطابق الصفوف 8-10 مع وثيقة التقويم",
    "waiting_on": null,
-   "changed_at": "2026-12-11T17:05:59Z"
+   "changed_at": "2026-12-11T17:21:05Z"
   },
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
@@ -75,6 +75,24 @@
    "changed_at": "2026-12-11T14:21:39Z"
   },
   {
+   "agent_id": "agent-01M9K1WE49YHFKSRRYYMHFR16V",
+   "name": "G8-10 science conformance",
+   "grade": null,
+   "subject": "علوم",
+   "task": "My Exams papers conformed to the official ministry assessment documents",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T17:27:33Z"
+  },
+  {
+   "agent_id": "agent-01M9J7TSJSMBCBVCRNH5Y6YDG3",
+   "name": "الصف 8: Science",
+   "grade": "8",
+   "subject": "علوم",
+   "task": "يشتغل Science للصف 8",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T17:27:26Z"
+  },
+  {
    "agent_id": "agent-01M9JQHKHCWS3M3YSXEFBBB56Z",
    "name": "تحميل وثائق التقويم",
    "grade": null,
@@ -84,6 +102,15 @@
    "changed_at": "2026-12-11T14:43:27Z"
   },
   {
+   "agent_id": "agent-01M9K1W9N46XHZ0FRG60B3NM1N",
+   "name": "G8-9 maths conformance",
+   "grade": null,
+   "subject": "رياضيات",
+   "task": "My Exams papers conformed to the official ministry assessment documents",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T17:27:40Z"
+  },
+  {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
    "name": "المساعد المحلي بدون إنترنت",
    "grade": null,
@@ -91,15 +118,6 @@
    "task": "يبني مساعد الهاتف الذي يخدم بدون إنترنت",
    "waiting_on": null,
    "changed_at": "2026-12-11T04:55:54Z"
-  },
-  {
-   "agent_id": "agent-01M9J7TSJSMBCBVCRNH5Y6YDG3",
-   "name": "الصف 8: Science",
-   "grade": "8",
-   "subject": "علوم",
-   "task": "يشتغل Science للصف 8",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T10:05:38Z"
   },
   {
    "agent_id": "agent-01M9J7TQV4CYT07Y617T5YEB02",
@@ -118,6 +136,24 @@
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-11T16:44:16Z"
+  },
+  {
+   "agent_id": "agent-01M9K1WW44YAQF6BBDK1SE6J0B",
+   "name": "G5-7 unit papers",
+   "grade": null,
+   "subject": null,
+   "task": "My Exams papers conformed to the official ministry assessment documents",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T17:27:39Z"
+  },
+  {
+   "agent_id": "agent-01M9K1WQ89YAPEB1KRY929NYX9",
+   "name": "G8-10 Arabic conformance",
+   "grade": null,
+   "subject": "عربي",
+   "task": "My Exams papers conformed to the official ministry assessment documents",
+   "waiting_on": null,
+   "changed_at": "2026-12-11T17:27:44Z"
   },
   {
    "agent_id": "agent-01M9JWXWQYB691QWK413PFS903",

@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-11T12:31:43+04:00",
+ "updated_at": "2026-12-11T12:32:45+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -67,10 +67,10 @@
   },
   {
    "agent_id": "agent-01M9J3CZCNTVJ2JRQ16QK4WTRM",
-   "name": "Visual review ladder",
+   "name": "مراجعة التركيبة بالعين",
    "grade": null,
    "subject": null,
-   "task": "Live revision pages reviewed by eye",
+   "task": "يعدي على صفحات الصفوف 5-7 بالعين بعد التركيبة الجديدة",
    "waiting_on": null,
    "changed_at": "2026-12-11T08:31:39Z"
   },

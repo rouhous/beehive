@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T09:07:21+04:00",
+ "updated_at": "2026-12-12T09:18:12+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-12T05:05:58Z"
+   "changed_at": "2026-12-12T05:17:43Z"
   },
   {
    "agent_id": "agent-01M9K65EVMJ0RD4GXQB46H0F4B",
@@ -30,6 +30,15 @@
    "changed_at": "2026-12-11T20:46:22Z"
   },
   {
+   "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",
+   "name": "جاهز avatar video test",
+   "grade": null,
+   "subject": null,
+   "task": "جاهز avatar video: Muse vs Flow, winner picked before the channel",
+   "waiting_on": null,
+   "changed_at": "2026-12-12T05:18:09Z"
+  },
+  {
    "agent_id": "agent-01M9JRQS290GZEPGWY0730ENWD",
    "name": "نور: الواجهة الأصلية في صفحة كاملة",
    "grade": null,
@@ -37,6 +46,24 @@
    "task": "يحط واجهة نور الأصلية في صفحة كاملة",
    "waiting_on": "ينتظر جهة خارجية",
    "changed_at": "2026-12-11T21:07:44Z"
+  },
+  {
+   "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
+   "name": "My Exams: متابعة البناء",
+   "grade": null,
+   "subject": null,
+   "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
+   "waiting_on": null,
+   "changed_at": "2026-12-12T05:13:40Z"
+  },
+  {
+   "agent_id": "agent-01M9MAGDZRMX5EM62YYRKGAXKJ",
+   "name": "Image distribution packs",
+   "grade": null,
+   "subject": null,
+   "task": "Grade 6 term 1 illustrated across the six subjects",
+   "waiting_on": null,
+   "changed_at": "2026-12-12T05:17:44Z"
   },
   {
    "agent_id": "agent-01M9KDWF5QPH67FBHA6FG9D4VE",
@@ -54,16 +81,7 @@
    "subject": null,
    "task": "يطابق الصفوف 8-10 مع وثيقة التقويم",
    "waiting_on": null,
-   "changed_at": "2026-12-12T04:08:18Z"
-  },
-  {
-   "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
-   "name": "My Exams: متابعة البناء",
-   "grade": null,
-   "subject": null,
-   "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
-   "waiting_on": null,
-   "changed_at": "2026-12-12T05:06:59Z"
+   "changed_at": "2026-12-12T05:09:01Z"
   },
   {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",

@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T22:27:39+04:00",
+ "updated_at": "2026-12-12T22:38:35+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -27,7 +27,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-12T18:21:15Z"
+   "changed_at": "2026-12-12T18:38:21Z"
   },
   {
    "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",
@@ -37,15 +37,6 @@
    "task": "يجرب الأفاتار للفيديو ويقارن Muse وFlow",
    "waiting_on": null,
    "changed_at": "2026-12-12T06:46:18Z"
-  },
-  {
-   "agent_id": "agent-01M9K65EVMJ0RD4GXQB46H0F4B",
-   "name": "Canva: الدخول وأول فيديو",
-   "grade": null,
-   "subject": null,
-   "task": "يدخل على Canva ويعمل أول فيديو",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T20:46:22Z"
   },
   {
    "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",

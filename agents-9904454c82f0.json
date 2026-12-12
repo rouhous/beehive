@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T19:42:03+04:00",
+ "updated_at": "2026-12-12T20:04:33+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-12T15:39:32Z"
+   "changed_at": "2026-12-12T15:58:55Z"
   },
   {
    "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",
@@ -45,7 +45,7 @@
    "subject": null,
    "task": "يخطط تصليحات النسخة 2.9.19 من الإضافة",
    "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-12T15:24:32Z"
+   "changed_at": "2026-12-12T16:04:22Z"
   },
   {
    "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",

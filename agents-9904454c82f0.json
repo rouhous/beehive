@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T16:24:54+04:00",
+ "updated_at": "2026-12-12T17:01:03+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-12T12:20:48Z"
+   "changed_at": "2026-12-12T12:55:12Z"
   },
   {
    "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",
@@ -45,7 +45,7 @@
    "subject": null,
    "task": "يحط واجهة نور الأصلية في صفحة كاملة",
    "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-12T12:07:55Z"
+   "changed_at": "2026-12-12T13:00:25Z"
   },
   {
    "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",
@@ -57,22 +57,13 @@
    "changed_at": "2026-12-12T12:15:24Z"
   },
   {
-   "agent_id": "agent-01M9N2EZWQ2TT36VPVRVH4AGER",
-   "name": "نور: توقيع نسخة فايرفوكس",
-   "grade": null,
-   "subject": null,
-   "task": "يوقّع نسخة نور لفايرفوكس من مسار المشروع",
-   "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-12T12:24:20Z"
-  },
-  {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
    "name": "متابعة تطبيق الإنجليزي",
    "grade": null,
    "subject": "إنجليزي",
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-12T10:50:15Z"
+   "changed_at": "2026-12-12T12:51:47Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",

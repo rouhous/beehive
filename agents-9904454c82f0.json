@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T21:00:48+04:00",
+ "updated_at": "2026-12-12T21:11:51+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -27,7 +27,7 @@
    "subject": null,
    "task": "يخطط تصليحات النسخة 2.9.19 من الإضافة",
    "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-12T17:00:42Z"
+   "changed_at": "2026-12-12T17:09:51Z"
   },
   {
    "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",

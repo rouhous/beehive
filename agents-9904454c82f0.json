@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T10:12:25+04:00",
+ "updated_at": "2026-12-12T10:23:14+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
@@ -18,16 +18,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-12T06:12:09Z"
-  },
-  {
-   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
-   "name": "Beehive: الوكيل الدائم",
-   "grade": null,
-   "subject": null,
-   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
-   "waiting_on": null,
-   "changed_at": "2026-12-12T06:09:57Z"
+   "changed_at": "2026-12-12T06:19:01Z"
   },
   {
    "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",
@@ -36,7 +27,16 @@
    "subject": null,
    "task": "جاهز avatar video: Muse vs Flow, winner picked before the channel",
    "waiting_on": null,
-   "changed_at": "2026-12-12T06:12:16Z"
+   "changed_at": "2026-12-12T06:21:56Z"
+  },
+  {
+   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
+   "name": "Beehive: الوكيل الدائم",
+   "grade": null,
+   "subject": null,
+   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
+   "waiting_on": null,
+   "changed_at": "2026-12-12T06:21:23Z"
   },
   {
    "agent_id": "agent-01M9K65EVMJ0RD4GXQB46H0F4B",
@@ -90,7 +90,7 @@
    "subject": null,
    "task": "يولد صور الدروس في حساباتك انت",
    "waiting_on": null,
-   "changed_at": "2026-12-12T06:12:22Z"
+   "changed_at": "2026-12-12T06:23:09Z"
   },
   {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
@@ -143,7 +143,7 @@
    "grade": null,
    "subject": null,
    "task": "يجمع رأي ChatGPT في التصميم الجديد",
-   "waiting_on": "ينتظر جهة خارجية",
+   "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
   },
   {

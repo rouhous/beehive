@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T13:05:42+04:00",
+ "updated_at": "2026-12-12T13:06:44+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -76,19 +76,19 @@
   },
   {
    "agent_id": "agent-01M9MQSS9PDH8CDW9JV565A077",
-   "name": "term 1 content coverage audit",
+   "name": "جرد تغطية الفصل الأول",
    "grade": null,
    "subject": null,
-   "task": "term 1 content coverage audit",
+   "task": "يجرد تغطية الفصل الأول صف بصف ومادة بمادة",
    "waiting_on": null,
    "changed_at": "2026-12-12T09:05:32Z"
   },
   {
    "agent_id": "agent-01M9MQR0CMBF0GD9KX2TZW1E55",
-   "name": "term 1 image gap queue",
+   "name": "طابور الصور الناقصة",
    "grade": null,
    "subject": null,
-   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "task": "يجهز طابور الصور الناقصة للفصل الأول",
    "waiting_on": null,
    "changed_at": "2026-12-12T09:05:35Z"
   },

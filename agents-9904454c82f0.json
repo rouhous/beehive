@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T18:15:27+04:00",
+ "updated_at": "2026-12-12T18:33:26+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-12T14:14:29Z"
+   "changed_at": "2026-12-12T14:27:14Z"
   },
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-12T14:08:19Z"
+   "changed_at": "2026-12-12T14:27:56Z"
   },
   {
    "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",
@@ -36,7 +36,7 @@
    "subject": null,
    "task": "يحط واجهة نور الأصلية في صفحة كاملة",
    "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-12T14:02:52Z"
+   "changed_at": "2026-12-12T14:33:17Z"
   },
   {
    "agent_id": "agent-01M9K65EVMJ0RD4GXQB46H0F4B",
@@ -54,16 +54,7 @@
    "subject": null,
    "task": "يطابق الصفوف 8-10 مع وثيقة التقويم",
    "waiting_on": null,
-   "changed_at": "2026-12-12T13:17:14Z"
-  },
-  {
-   "agent_id": "agent-01M9N986B75PBT8HKS69B5NSGE",
-   "name": "قاعدة الزيارات: جدول إضافي",
-   "grade": null,
-   "subject": null,
-   "task": "يشتغل على جدول الزيارات الإضافي في Supabase",
-   "waiting_on": null,
-   "changed_at": "2026-12-12T14:14:26Z"
+   "changed_at": "2026-12-12T14:18:17Z"
   },
   {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",

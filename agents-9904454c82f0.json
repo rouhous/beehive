@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T14:20:06+04:00",
+ "updated_at": "2026-12-12T15:03:47+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-12T10:19:55Z"
+   "changed_at": "2026-12-12T11:03:02Z"
   },
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-12T10:15:30Z"
+   "changed_at": "2026-12-12T10:55:42Z"
   },
   {
    "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",
@@ -37,15 +37,6 @@
    "task": "يدخل على Canva ويعمل أول فيديو",
    "waiting_on": null,
    "changed_at": "2026-12-11T20:46:22Z"
-  },
-  {
-   "agent_id": "agent-01M9MTE3MQ6BBXVW27E7QMZPDE",
-   "name": "الدفتر: صفحة على الموقع",
-   "grade": null,
-   "subject": null,
-   "task": "يعمل صفحة تعريفية للدفتر على الموقع، والبطاقة تفتحها",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-12T10:20:01Z"
   },
   {
    "agent_id": "agent-01M9JRQS290GZEPGWY0730ENWD",
@@ -72,7 +63,7 @@
    "subject": "إنجليزي",
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-12T08:50:10Z"
+   "changed_at": "2026-12-12T10:50:15Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",

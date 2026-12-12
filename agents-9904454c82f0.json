@@ -1,15 +1,15 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T23:53:53+04:00",
+ "updated_at": "2026-12-13T00:04:22+04:00",
  "agents": [
   {
-   "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
-   "name": "My Exams: متابعة البناء",
+   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
+   "name": "Beehive: الوكيل الدائم",
    "grade": null,
    "subject": null,
-   "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
+   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-12T18:41:47Z"
+   "changed_at": "2026-12-12T20:04:11Z"
   },
   {
    "agent_id": "agent-01M9NCB8629GYY8FC4Y0JWSD4W",
@@ -18,16 +18,7 @@
    "subject": null,
    "task": "يخطط تصليحات النسخة 2.9.19 من الإضافة",
    "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-12T18:22:28Z"
-  },
-  {
-   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
-   "name": "Beehive: الوكيل الدائم",
-   "grade": null,
-   "subject": null,
-   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
-   "waiting_on": null,
-   "changed_at": "2026-12-12T19:52:54Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",
@@ -36,7 +27,7 @@
    "subject": null,
    "task": "يجرب الأفاتار للفيديو ويقارن Muse وFlow",
    "waiting_on": null,
-   "changed_at": "2026-12-12T06:46:18Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",
@@ -45,16 +36,7 @@
    "subject": null,
    "task": "يطابق الصفوف 8-10 مع وثيقة التقويم",
    "waiting_on": null,
-   "changed_at": "2026-12-12T19:23:04Z"
-  },
-  {
-   "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
-   "name": "متابعة تطبيق الإنجليزي",
-   "grade": null,
-   "subject": "إنجليزي",
-   "task": "يتابع تطبيق الإنجليزي",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-12T18:53:19Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
@@ -62,6 +44,15 @@
    "grade": null,
    "subject": null,
    "task": "يبني مساعد الهاتف الذي يخدم بدون إنترنت",
+   "waiting_on": null,
+   "changed_at": null
+  },
+  {
+   "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
+   "name": "My Exams: متابعة البناء",
+   "grade": null,
+   "subject": null,
+   "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
    "changed_at": null
   },
@@ -81,6 +72,15 @@
    "subject": null,
    "task": "يتابع خطة التسويق والأسعار لإضافة نور",
    "waiting_on": null,
+   "changed_at": null
+  },
+  {
+   "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
+   "name": "متابعة تطبيق الإنجليزي",
+   "grade": null,
+   "subject": "إنجليزي",
+   "task": "يتابع تطبيق الإنجليزي",
+   "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
   }
  ]

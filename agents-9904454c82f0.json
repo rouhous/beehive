@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T13:26:22+04:00",
+ "updated_at": "2026-12-12T13:27:26+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -76,19 +76,19 @@
   },
   {
    "agent_id": "agent-01M9MS35T8G6HQWJV5W2CTTCBS",
-   "name": "g12 arabic top-up",
-   "grade": null,
+   "name": "الصف 12: عربي تكميل",
+   "grade": "12",
    "subject": "عربي",
-   "task": "Grade 12 term 1: lesson tests for the six subjects and common-mistake boxes",
+   "task": "يشتغل عربي تكميل للصف 12",
    "waiting_on": null,
    "changed_at": "2026-12-12T09:26:14Z"
   },
   {
    "agent_id": "agent-01M9MS34V78YK2FDF6ND8KQ124",
-   "name": "g12 advanced maths tests",
-   "grade": null,
+   "name": "الصف 12: متقدم رياضيات اختبارات",
+   "grade": "12",
    "subject": "رياضيات",
-   "task": "Grade 12 term 1: lesson tests for the six subjects and common-mistake boxes",
+   "task": "يشتغل متقدم رياضيات اختبارات للصف 12",
    "waiting_on": null,
    "changed_at": "2026-12-12T09:25:49Z"
   },
@@ -112,46 +112,46 @@
   },
   {
    "agent_id": "agent-01M9MS2ZTFDKPP2TN7GTC37J88",
-   "name": "g12 islamic tests A",
-   "grade": null,
+   "name": "الصف 12: إسلامية اختبارات A",
+   "grade": "12",
    "subject": "إسلامية",
-   "task": "Grade 12 term 1: lesson tests for the six subjects and common-mistake boxes",
+   "task": "يشتغل إسلامية اختبارات A للصف 12",
    "waiting_on": null,
    "changed_at": "2026-12-12T09:26:17Z"
   },
   {
    "agent_id": "agent-01M9MS2YVW4GK05C0HEA6H87BM",
-   "name": "g12 physics tests B",
-   "grade": null,
+   "name": "الصف 12: فيزياء اختبارات B",
+   "grade": "12",
    "subject": "فيزياء",
-   "task": "Grade 12 term 1: lesson tests for the six subjects and common-mistake boxes",
+   "task": "يشتغل فيزياء اختبارات B للصف 12",
    "waiting_on": null,
    "changed_at": "2026-12-12T09:26:08Z"
   },
   {
    "agent_id": "agent-01M9MS33VBQMNR6TWC386FS7EF",
-   "name": "g12 biology tests",
-   "grade": null,
+   "name": "الصف 12: أحياء اختبارات",
+   "grade": "12",
    "subject": "أحياء",
-   "task": "Grade 12 term 1: lesson tests for the six subjects and common-mistake boxes",
+   "task": "يشتغل أحياء اختبارات للصف 12",
    "waiting_on": null,
    "changed_at": "2026-12-12T09:26:14Z"
   },
   {
    "agent_id": "agent-01M9MS2XW6N01YPF578DNRY6HC",
-   "name": "g12 physics tests A",
-   "grade": null,
+   "name": "الصف 12: فيزياء اختبارات A",
+   "grade": "12",
    "subject": "فيزياء",
-   "task": "Grade 12 term 1: lesson tests for the six subjects and common-mistake boxes",
+   "task": "يشتغل فيزياء اختبارات A للصف 12",
    "waiting_on": null,
    "changed_at": "2026-12-12T09:26:17Z"
   },
   {
    "agent_id": "agent-01M9MS30R3SKCH6Q0V0H9PTH7M",
-   "name": "g12 islamic tests B",
-   "grade": null,
+   "name": "الصف 12: إسلامية اختبارات B",
+   "grade": "12",
    "subject": "إسلامية",
-   "task": "Grade 12 term 1: lesson tests for the six subjects and common-mistake boxes",
+   "task": "يشتغل إسلامية اختبارات B للصف 12",
    "waiting_on": null,
    "changed_at": "2026-12-12T09:26:18Z"
   },

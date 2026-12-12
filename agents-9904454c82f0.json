@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T08:34:22+04:00",
+ "updated_at": "2026-12-12T08:45:28+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
@@ -45,7 +45,7 @@
    "subject": null,
    "task": "جاهز name check",
    "waiting_on": null,
-   "changed_at": "2026-12-12T04:34:17Z"
+   "changed_at": "2026-12-12T04:36:22Z"
   },
   {
    "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",

@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T09:18:12+04:00",
+ "updated_at": "2026-12-12T09:19:13+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
@@ -58,10 +58,10 @@
   },
   {
    "agent_id": "agent-01M9MAGDZRMX5EM62YYRKGAXKJ",
-   "name": "Image distribution packs",
+   "name": "توزيع الصور على الوحدات",
    "grade": null,
    "subject": null,
-   "task": "Grade 6 term 1 illustrated across the six subjects",
+   "task": "يوزع الصور على الوحدات والدروس",
    "waiting_on": null,
    "changed_at": "2026-12-12T05:17:44Z"
   },

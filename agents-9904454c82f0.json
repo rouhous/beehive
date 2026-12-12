@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T10:01:42+04:00",
+ "updated_at": "2026-12-12T10:02:44+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
@@ -85,10 +85,10 @@
   },
   {
    "agent_id": "agent-01M9MD8S7G40AR23NFQZE796ZM",
-   "name": "Lesson images in his own accounts",
+   "name": "صور الدروس في حساباتك",
    "grade": null,
    "subject": null,
-   "task": "Lesson illustrations generated in his own tools, by us, no pasting for him",
+   "task": "يولد صور الدروس في حساباتك انت",
    "waiting_on": null,
    "changed_at": "2026-12-12T06:01:28Z"
   },

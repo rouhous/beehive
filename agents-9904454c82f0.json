@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T12:32:41+04:00",
+ "updated_at": "2026-12-12T12:33:47+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
@@ -94,10 +94,10 @@
   },
   {
    "agent_id": "agent-01M9MP00TN15GNWF0D8W5D5W4R",
-   "name": "My Exams promo video",
+   "name": "فيديو ترويجي لـ My Exams",
    "grade": null,
    "subject": null,
-   "task": "Promotional poster for جاهز للاختبار with link and QR",
+   "task": "يعمل فيديو ترويجي لـ My Exams",
    "waiting_on": null,
    "changed_at": "2026-12-12T08:32:27Z"
   },
@@ -112,10 +112,10 @@
   },
   {
    "agent_id": "agent-01M9MNQMGZH424BDEW06HRF8VB",
-   "name": "My Exams launch copy and poster",
+   "name": "نصوص وبوستر إطلاق My Exams",
    "grade": null,
    "subject": null,
-   "task": "Promotional poster for جاهز للاختبار with link and QR",
+   "task": "يكتب نصوص الإطلاق ويعمل البوستر",
    "waiting_on": null,
    "changed_at": "2026-12-12T08:29:02Z"
   },

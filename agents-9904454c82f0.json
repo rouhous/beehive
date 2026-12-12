@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T13:15:36+04:00",
+ "updated_at": "2026-12-12T13:16:40+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -67,10 +67,10 @@
   },
   {
    "agent_id": "agent-01M9MR4KWADPR3NQYKBT49YD7N",
-   "name": "grade 12 lesson tests + common mistake",
+   "name": "الصف 12: اختبارات الدروس والغلطة الشايعة",
    "grade": "12",
    "subject": null,
-   "task": "Grade 12 term 1: lesson tests for the six subjects and common-mistake boxes",
+   "task": "يضيف اختبار الدرس والغلطة الشايعة للصف 12",
    "waiting_on": null,
    "changed_at": "2026-12-12T09:15:02Z"
   },

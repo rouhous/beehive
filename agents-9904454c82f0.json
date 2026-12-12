@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T00:25:53+04:00",
+ "updated_at": "2026-12-13T00:26:44+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -22,10 +22,10 @@
   },
   {
    "agent_id": "agent-01M9NYJS1R477HB32J9NNRPDN7",
-   "name": "Grade 9 images via ChatGPT",
+   "name": "الصف 9: صور عبر ChatGPT",
    "grade": "9",
    "subject": null,
-   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "task": "يولد صور الصف 9 عبر ChatGPT",
    "waiting_on": null,
    "changed_at": "2026-12-12T20:25:28Z"
   },

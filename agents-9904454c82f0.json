@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T20:26:48+04:00",
+ "updated_at": "2026-12-12T20:49:34+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -18,7 +18,16 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-12T16:23:46Z"
+   "changed_at": "2026-12-12T16:48:46Z"
+  },
+  {
+   "agent_id": "agent-01M9NCB8629GYY8FC4Y0JWSD4W",
+   "name": "نور: تخطيط تصليحات 2.9.19",
+   "grade": null,
+   "subject": null,
+   "task": "يخطط تصليحات النسخة 2.9.19 من الإضافة",
+   "waiting_on": "ينتظر جهة خارجية",
+   "changed_at": "2026-12-12T16:49:17Z"
   },
   {
    "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",
@@ -28,15 +37,6 @@
    "task": "يجرب الأفاتار للفيديو ويقارن Muse وFlow",
    "waiting_on": null,
    "changed_at": "2026-12-12T06:46:18Z"
-  },
-  {
-   "agent_id": "agent-01M9NCB8629GYY8FC4Y0JWSD4W",
-   "name": "نور: تخطيط تصليحات 2.9.19",
-   "grade": null,
-   "subject": null,
-   "task": "يخطط تصليحات النسخة 2.9.19 من الإضافة",
-   "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-12T16:18:51Z"
   },
   {
    "agent_id": "agent-01M9K65EVMJ0RD4GXQB46H0F4B",

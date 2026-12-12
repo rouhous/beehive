@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T13:58:43+04:00",
+ "updated_at": "2026-12-12T13:59:46+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -22,10 +22,10 @@
   },
   {
    "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",
-   "name": "جاهز avatar video test",
+   "name": "فيديو الأفاتار: تجربة",
    "grade": null,
    "subject": null,
-   "task": "جاهز avatar video: Muse vs Flow, winner picked before the channel",
+   "task": "يجرب الأفاتار للفيديو ويقارن Muse وFlow",
    "waiting_on": null,
    "changed_at": "2026-12-12T06:46:18Z"
   },
@@ -58,10 +58,10 @@
   },
   {
    "agent_id": "agent-01M9MTE3MQ6BBXVW27E7QMZPDE",
-   "name": "Daftar page on the hub site",
+   "name": "الدفتر: صفحة على الموقع",
    "grade": null,
    "subject": null,
-   "task": "جاهز للدّفتر description page on the site, card opens it",
+   "task": "يعمل صفحة تعريفية للدفتر على الموقع، والبطاقة تفتحها",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-12T09:55:15Z"
   },

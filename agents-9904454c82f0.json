@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T13:59:46+04:00",
+ "updated_at": "2026-12-12T14:09:30+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-12T09:52:17Z"
+   "changed_at": "2026-12-12T10:09:01Z"
   },
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-12T09:58:26Z"
+   "changed_at": "2026-12-12T10:04:19Z"
   },
   {
    "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",
@@ -39,6 +39,15 @@
    "changed_at": "2026-12-11T20:46:22Z"
   },
   {
+   "agent_id": "agent-01M9MTE3MQ6BBXVW27E7QMZPDE",
+   "name": "الدفتر: صفحة على الموقع",
+   "grade": null,
+   "subject": null,
+   "task": "يعمل صفحة تعريفية للدفتر على الموقع، والبطاقة تفتحها",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-12T10:07:27Z"
+  },
+  {
    "agent_id": "agent-01M9JRQS290GZEPGWY0730ENWD",
    "name": "نور: الواجهة الأصلية في صفحة كاملة",
    "grade": null,
@@ -57,15 +66,6 @@
    "changed_at": "2026-12-12T09:11:47Z"
   },
   {
-   "agent_id": "agent-01M9MTE3MQ6BBXVW27E7QMZPDE",
-   "name": "الدفتر: صفحة على الموقع",
-   "grade": null,
-   "subject": null,
-   "task": "يعمل صفحة تعريفية للدفتر على الموقع، والبطاقة تفتحها",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-12T09:55:15Z"
-  },
-  {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
    "name": "متابعة تطبيق الإنجليزي",
    "grade": null,
@@ -73,15 +73,6 @@
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-12T08:50:10Z"
-  },
-  {
-   "agent_id": "agent-01M9MNQMGZH424BDEW06HRF8VB",
-   "name": "نصوص وبوستر إطلاق My Exams",
-   "grade": null,
-   "subject": null,
-   "task": "يكتب نصوص الإطلاق ويعمل البوستر",
-   "waiting_on": null,
-   "changed_at": "2026-12-12T09:01:30Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",

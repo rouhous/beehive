@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T15:51:30+04:00",
+ "updated_at": "2026-12-12T16:13:21+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-12T11:35:56Z"
+   "changed_at": "2026-12-12T12:13:03Z"
   },
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-12T11:46:05Z"
+   "changed_at": "2026-12-12T12:07:11Z"
   },
   {
    "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",
@@ -45,7 +45,7 @@
    "subject": null,
    "task": "يحط واجهة نور الأصلية في صفحة كاملة",
    "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-11T21:07:44Z"
+   "changed_at": "2026-12-12T12:07:55Z"
   },
   {
    "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",
@@ -57,13 +57,22 @@
    "changed_at": "2026-12-12T11:13:33Z"
   },
   {
-   "agent_id": "agent-01M9N0X1QDS0YYHQHVSTZEC4QP",
-   "name": "الصف 12: مصادر الكتب",
-   "grade": "12",
+   "agent_id": "agent-01M9N26B8QTVBCX659A9M2JRHX",
+   "name": "Groq vs Gemini prep test",
+   "grade": null,
    "subject": null,
-   "task": "ينزل كتب الصف 12 ويجمع مصادرها",
+   "task": "Groq tested for preps, activities and tests",
    "waiting_on": null,
-   "changed_at": "2026-12-12T11:49:16Z"
+   "changed_at": "2026-12-12T12:13:19Z"
+  },
+  {
+   "agent_id": "agent-01M9N2EZWQ2TT36VPVRVH4AGER",
+   "name": "Sign Firefox Noor build via repo workflow",
+   "grade": null,
+   "subject": null,
+   "task": "Noor extension: full tab page instead of the small popup",
+   "waiting_on": "ينتظر جهة خارجية",
+   "changed_at": "2026-12-12T12:13:02Z"
   },
   {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",

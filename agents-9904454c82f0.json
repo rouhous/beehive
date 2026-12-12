@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T16:13:21+04:00",
+ "updated_at": "2026-12-12T16:14:14+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -58,19 +58,19 @@
   },
   {
    "agent_id": "agent-01M9N26B8QTVBCX659A9M2JRHX",
-   "name": "Groq vs Gemini prep test",
+   "name": "تجربة Groq وGemini",
    "grade": null,
    "subject": null,
-   "task": "Groq tested for preps, activities and tests",
+   "task": "يقارن Groq وGemini في التحضير",
    "waiting_on": null,
    "changed_at": "2026-12-12T12:13:19Z"
   },
   {
    "agent_id": "agent-01M9N2EZWQ2TT36VPVRVH4AGER",
-   "name": "Sign Firefox Noor build via repo workflow",
+   "name": "نور: توقيع نسخة فايرفوكس",
    "grade": null,
    "subject": null,
-   "task": "Noor extension: full tab page instead of the small popup",
+   "task": "يوقّع نسخة نور لفايرفوكس من مسار المشروع",
    "waiting_on": "ينتظر جهة خارجية",
    "changed_at": "2026-12-12T12:13:02Z"
   },

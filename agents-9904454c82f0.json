@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T13:16:40+04:00",
+ "updated_at": "2026-12-12T13:26:22+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-12T09:05:02Z"
+   "changed_at": "2026-12-12T09:25:48Z"
   },
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-12T09:12:53Z"
+   "changed_at": "2026-12-12T09:24:18Z"
   },
   {
    "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",
@@ -30,13 +30,13 @@
    "changed_at": "2026-12-12T06:46:18Z"
   },
   {
-   "agent_id": "agent-01M9MAGDZRMX5EM62YYRKGAXKJ",
-   "name": "توزيع الصور على الوحدات",
+   "agent_id": "agent-01M9MQR0CMBF0GD9KX2TZW1E55",
+   "name": "طابور الصور الناقصة",
    "grade": null,
    "subject": null,
-   "task": "يوزع الصور على الوحدات والدروس",
+   "task": "يجهز طابور الصور الناقصة للفصل الأول",
    "waiting_on": null,
-   "changed_at": "2026-12-12T08:51:15Z"
+   "changed_at": "2026-12-12T09:26:16Z"
   },
   {
    "agent_id": "agent-01M9K65EVMJ0RD4GXQB46H0F4B",
@@ -48,40 +48,13 @@
    "changed_at": "2026-12-11T20:46:22Z"
   },
   {
-   "agent_id": "agent-01M9MQR0CMBF0GD9KX2TZW1E55",
-   "name": "طابور الصور الناقصة",
-   "grade": null,
-   "subject": null,
-   "task": "يجهز طابور الصور الناقصة للفصل الأول",
-   "waiting_on": null,
-   "changed_at": "2026-12-12T09:14:46Z"
-  },
-  {
-   "agent_id": "agent-01M9MQSS9PDH8CDW9JV565A077",
-   "name": "جرد تغطية الفصل الأول",
-   "grade": null,
-   "subject": null,
-   "task": "يجرد تغطية الفصل الأول صف بصف ومادة بمادة",
-   "waiting_on": null,
-   "changed_at": "2026-12-12T09:07:46Z"
-  },
-  {
    "agent_id": "agent-01M9MR4KWADPR3NQYKBT49YD7N",
    "name": "الصف 12: اختبارات الدروس والغلطة الشايعة",
    "grade": "12",
    "subject": null,
    "task": "يضيف اختبار الدرس والغلطة الشايعة للصف 12",
    "waiting_on": null,
-   "changed_at": "2026-12-12T09:15:02Z"
-  },
-  {
-   "agent_id": "agent-01M9MP00TN15GNWF0D8W5D5W4R",
-   "name": "فيديو ترويجي لـ My Exams",
-   "grade": null,
-   "subject": null,
-   "task": "يعمل فيديو ترويجي لـ My Exams",
-   "waiting_on": null,
-   "changed_at": "2026-12-12T08:47:29Z"
+   "changed_at": "2026-12-12T09:26:09Z"
   },
   {
    "agent_id": "agent-01M9JRQS290GZEPGWY0730ENWD",
@@ -102,6 +75,24 @@
    "changed_at": "2026-12-12T09:11:47Z"
   },
   {
+   "agent_id": "agent-01M9MS35T8G6HQWJV5W2CTTCBS",
+   "name": "g12 arabic top-up",
+   "grade": null,
+   "subject": "عربي",
+   "task": "Grade 12 term 1: lesson tests for the six subjects and common-mistake boxes",
+   "waiting_on": null,
+   "changed_at": "2026-12-12T09:26:14Z"
+  },
+  {
+   "agent_id": "agent-01M9MS34V78YK2FDF6ND8KQ124",
+   "name": "g12 advanced maths tests",
+   "grade": null,
+   "subject": "رياضيات",
+   "task": "Grade 12 term 1: lesson tests for the six subjects and common-mistake boxes",
+   "waiting_on": null,
+   "changed_at": "2026-12-12T09:25:49Z"
+  },
+  {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
    "name": "متابعة تطبيق الإنجليزي",
    "grade": null,
@@ -120,22 +111,49 @@
    "changed_at": "2026-12-12T09:01:30Z"
   },
   {
-   "agent_id": "agent-01M9JQHKHCWS3M3YSXEFBBB56Z",
-   "name": "تحميل وثائق التقويم",
+   "agent_id": "agent-01M9MS2ZTFDKPP2TN7GTC37J88",
+   "name": "g12 islamic tests A",
    "grade": null,
-   "subject": null,
-   "task": "ينزل وثائق التقويم من الوزارة ويستعملها",
+   "subject": "إسلامية",
+   "task": "Grade 12 term 1: lesson tests for the six subjects and common-mistake boxes",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-12T09:26:17Z"
   },
   {
-   "agent_id": "agent-01M9JA6XQV3JGAK91W2SJ148K0",
-   "name": "رأي ChatGPT في التصميم",
+   "agent_id": "agent-01M9MS2YVW4GK05C0HEA6H87BM",
+   "name": "g12 physics tests B",
    "grade": null,
-   "subject": null,
-   "task": "يجمع رأي ChatGPT في التصميم الجديد",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
+   "subject": "فيزياء",
+   "task": "Grade 12 term 1: lesson tests for the six subjects and common-mistake boxes",
+   "waiting_on": null,
+   "changed_at": "2026-12-12T09:26:08Z"
+  },
+  {
+   "agent_id": "agent-01M9MS33VBQMNR6TWC386FS7EF",
+   "name": "g12 biology tests",
+   "grade": null,
+   "subject": "أحياء",
+   "task": "Grade 12 term 1: lesson tests for the six subjects and common-mistake boxes",
+   "waiting_on": null,
+   "changed_at": "2026-12-12T09:26:14Z"
+  },
+  {
+   "agent_id": "agent-01M9MS2XW6N01YPF578DNRY6HC",
+   "name": "g12 physics tests A",
+   "grade": null,
+   "subject": "فيزياء",
+   "task": "Grade 12 term 1: lesson tests for the six subjects and common-mistake boxes",
+   "waiting_on": null,
+   "changed_at": "2026-12-12T09:26:17Z"
+  },
+  {
+   "agent_id": "agent-01M9MS30R3SKCH6Q0V0H9PTH7M",
+   "name": "g12 islamic tests B",
+   "grade": null,
+   "subject": "إسلامية",
+   "task": "Grade 12 term 1: lesson tests for the six subjects and common-mistake boxes",
+   "waiting_on": null,
+   "changed_at": "2026-12-12T09:26:18Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",

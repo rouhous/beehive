@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T18:33:26+04:00",
+ "updated_at": "2026-12-12T19:08:13+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-12T14:27:56Z"
+   "changed_at": "2026-12-12T15:07:12Z"
   },
   {
    "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",
@@ -28,15 +28,6 @@
    "task": "يجرب الأفاتار للفيديو ويقارن Muse وFlow",
    "waiting_on": null,
    "changed_at": "2026-12-12T06:46:18Z"
-  },
-  {
-   "agent_id": "agent-01M9JRQS290GZEPGWY0730ENWD",
-   "name": "نور: الواجهة الأصلية في صفحة كاملة",
-   "grade": null,
-   "subject": null,
-   "task": "يحط واجهة نور الأصلية في صفحة كاملة",
-   "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-12T14:33:17Z"
   },
   {
    "agent_id": "agent-01M9K65EVMJ0RD4GXQB46H0F4B",
@@ -57,22 +48,22 @@
    "changed_at": "2026-12-12T14:18:17Z"
   },
   {
+   "agent_id": "agent-01M9NCB8629GYY8FC4Y0JWSD4W",
+   "name": "Noor extension: plan fixes 2.9.19",
+   "grade": null,
+   "subject": null,
+   "task": "Noor extension: full tab page instead of the small popup",
+   "waiting_on": "ينتظر جهة خارجية",
+   "changed_at": "2026-12-12T15:07:58Z"
+  },
+  {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
    "name": "متابعة تطبيق الإنجليزي",
    "grade": null,
    "subject": "إنجليزي",
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-12T12:51:47Z"
-  },
-  {
-   "agent_id": "agent-01M9N90Q8E0WW6NH4KBQB2AYJ8",
-   "name": "نور: توقيع 2.9.18 لفايرفوكس",
-   "grade": null,
-   "subject": null,
-   "task": "يوقّع نسخة 2.9.18 من نور لفايرفوكس",
-   "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-12T14:03:23Z"
+   "changed_at": "2026-12-12T14:52:44Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",

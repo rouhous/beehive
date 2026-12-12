@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T09:50:45+04:00",
+ "updated_at": "2026-12-12T10:01:42+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
@@ -18,7 +18,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-12T05:43:06Z"
+   "changed_at": "2026-12-12T06:01:36Z"
   },
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -27,7 +27,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-12T05:46:47Z"
+   "changed_at": "2026-12-12T05:58:19Z"
   },
   {
    "agent_id": "agent-01M9K65EVMJ0RD4GXQB46H0F4B",
@@ -54,7 +54,7 @@
    "subject": null,
    "task": "جاهز avatar video: Muse vs Flow, winner picked before the channel",
    "waiting_on": null,
-   "changed_at": "2026-12-12T05:23:08Z"
+   "changed_at": "2026-12-12T06:01:38Z"
   },
   {
    "agent_id": "agent-01M9JRQS290GZEPGWY0730ENWD",
@@ -82,6 +82,15 @@
    "task": "يطابق الصفوف 8-10 مع وثيقة التقويم",
    "waiting_on": null,
    "changed_at": "2026-12-12T05:09:01Z"
+  },
+  {
+   "agent_id": "agent-01M9MD8S7G40AR23NFQZE796ZM",
+   "name": "Lesson images in his own accounts",
+   "grade": null,
+   "subject": null,
+   "task": "Lesson illustrations generated in his own tools, by us, no pasting for him",
+   "waiting_on": null,
+   "changed_at": "2026-12-12T06:01:28Z"
   },
   {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",

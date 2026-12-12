@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T19:08:13+04:00",
+ "updated_at": "2026-12-12T19:09:07+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -49,10 +49,10 @@
   },
   {
    "agent_id": "agent-01M9NCB8629GYY8FC4Y0JWSD4W",
-   "name": "Noor extension: plan fixes 2.9.19",
+   "name": "نور: تخطيط تصليحات 2.9.19",
    "grade": null,
    "subject": null,
-   "task": "Noor extension: full tab page instead of the small popup",
+   "task": "يخطط تصليحات النسخة 2.9.19 من الإضافة",
    "waiting_on": "ينتظر جهة خارجية",
    "changed_at": "2026-12-12T15:07:58Z"
   },

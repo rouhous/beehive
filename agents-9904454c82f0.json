@@ -1,16 +1,7 @@
 {
  "ok": true,
- "updated_at": "2026-12-12T12:43:29+04:00",
+ "updated_at": "2026-12-12T13:05:42+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01M9HVTKREGN7DEJ5Y6RPNKMPZ",
-   "name": "دفعة الصور: 210 في اليوم",
-   "grade": null,
-   "subject": null,
-   "task": "يعمل صور الموقع، بسقف 210 صورة في اليوم",
-   "waiting_on": null,
-   "changed_at": "2026-12-11T20:44:51Z"
-  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -18,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-12T08:16:43Z"
+   "changed_at": "2026-12-12T09:05:02Z"
   },
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -27,7 +18,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-12T08:32:46Z"
+   "changed_at": "2026-12-12T09:01:37Z"
   },
   {
    "agent_id": "agent-01M9MAHNYZS19CH45NRXYRQZX6",
@@ -39,6 +30,15 @@
    "changed_at": "2026-12-12T06:46:18Z"
   },
   {
+   "agent_id": "agent-01M9MAGDZRMX5EM62YYRKGAXKJ",
+   "name": "توزيع الصور على الوحدات",
+   "grade": null,
+   "subject": null,
+   "task": "يوزع الصور على الوحدات والدروس",
+   "waiting_on": null,
+   "changed_at": "2026-12-12T08:51:15Z"
+  },
+  {
    "agent_id": "agent-01M9K65EVMJ0RD4GXQB46H0F4B",
    "name": "Canva: الدخول وأول فيديو",
    "grade": null,
@@ -48,22 +48,13 @@
    "changed_at": "2026-12-11T20:46:22Z"
   },
   {
-   "agent_id": "agent-01M9MAGDZRMX5EM62YYRKGAXKJ",
-   "name": "توزيع الصور على الوحدات",
+   "agent_id": "agent-01M9MP00TN15GNWF0D8W5D5W4R",
+   "name": "فيديو ترويجي لـ My Exams",
    "grade": null,
    "subject": null,
-   "task": "يوزع الصور على الوحدات والدروس",
+   "task": "يعمل فيديو ترويجي لـ My Exams",
    "waiting_on": null,
-   "changed_at": "2026-12-12T05:33:12Z"
-  },
-  {
-   "agent_id": "agent-01M9MD8S7G40AR23NFQZE796ZM",
-   "name": "صور الدروس في حساباتك",
-   "grade": null,
-   "subject": null,
-   "task": "يولد صور الدروس في حساباتك انت",
-   "waiting_on": null,
-   "changed_at": "2026-12-12T06:45:49Z"
+   "changed_at": "2026-12-12T08:47:29Z"
   },
   {
    "agent_id": "agent-01M9JRQS290GZEPGWY0730ENWD",
@@ -75,15 +66,6 @@
    "changed_at": "2026-12-11T21:07:44Z"
   },
   {
-   "agent_id": "agent-01M9KDWF5QPH67FBHA6FG9D4VE",
-   "name": "جاهز name check",
-   "grade": null,
-   "subject": null,
-   "task": "جاهز name check",
-   "waiting_on": null,
-   "changed_at": "2026-12-12T04:48:47Z"
-  },
-  {
    "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",
    "name": "مطابقة الوزارة: الصفوف 8-10",
    "grade": null,
@@ -93,13 +75,22 @@
    "changed_at": "2026-12-12T08:11:05Z"
   },
   {
-   "agent_id": "agent-01M9MP00TN15GNWF0D8W5D5W4R",
-   "name": "فيديو ترويجي لـ My Exams",
+   "agent_id": "agent-01M9MQSS9PDH8CDW9JV565A077",
+   "name": "term 1 content coverage audit",
    "grade": null,
    "subject": null,
-   "task": "يعمل فيديو ترويجي لـ My Exams",
+   "task": "term 1 content coverage audit",
    "waiting_on": null,
-   "changed_at": "2026-12-12T08:40:24Z"
+   "changed_at": "2026-12-12T09:05:32Z"
+  },
+  {
+   "agent_id": "agent-01M9MQR0CMBF0GD9KX2TZW1E55",
+   "name": "term 1 image gap queue",
+   "grade": null,
+   "subject": null,
+   "task": "My Exams: grade-by-grade build, term 1, starting with grade 5",
+   "waiting_on": null,
+   "changed_at": "2026-12-12T09:05:35Z"
   },
   {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
@@ -108,7 +99,7 @@
    "subject": "إنجليزي",
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-12T06:50:07Z"
+   "changed_at": "2026-12-12T08:50:10Z"
   },
   {
    "agent_id": "agent-01M9MNQMGZH424BDEW06HRF8VB",
@@ -117,34 +108,7 @@
    "subject": null,
    "task": "يكتب نصوص الإطلاق ويعمل البوستر",
    "waiting_on": null,
-   "changed_at": "2026-12-12T08:29:02Z"
-  },
-  {
-   "agent_id": "agent-01M9K1WE49YHFKSRRYYMHFR16V",
-   "name": "الصف 8-10: علوم مطابقة الوزارة",
-   "grade": "8-10",
-   "subject": "علوم",
-   "task": "يشتغل علوم مطابقة الوزارة للصفوف 8-10",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01M9JWXWQYB691QWK413PFS903",
-   "name": "صورة حالة My Exams",
-   "grade": null,
-   "subject": null,
-   "task": "يعمل صورة حالة الموقع",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01M9JRYDFYEPNYFQ1KMTWBHGVK",
-   "name": "My Exams: مطابقة نموذج الوزارة",
-   "grade": null,
-   "subject": null,
-   "task": "يعدي على الموقع ويطابقو مع نموذج الوزارة",
-   "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-12T09:01:30Z"
   },
   {
    "agent_id": "agent-01M9JQHKHCWS3M3YSXEFBBB56Z",
@@ -162,15 +126,6 @@
    "subject": null,
    "task": "يجمع رأي ChatGPT في التصميم الجديد",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01M9J7TQV4CYT07Y617T5YEB02",
-   "name": "الصف 8: إسلامية",
-   "grade": "8",
-   "subject": "إسلامية",
-   "task": "يشتغل إسلامية للصف 8",
-   "waiting_on": null,
    "changed_at": null
   },
   {

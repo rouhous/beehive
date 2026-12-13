@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T15:13:51+04:00",
+ "updated_at": "2026-12-13T15:14:42+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -94,10 +94,10 @@
   },
   {
    "agent_id": "agent-01M9QG7X1C5Q27RKK533GPTB5T",
-   "name": "Grade 5 trial exams",
+   "name": "امتحانات الصف 5 التجريبية",
    "grade": "5",
    "subject": null,
-   "task": "Grade 5 trial exams built across subjects",
+   "task": "يبني امتحانات الصف 5 التجريبية",
    "waiting_on": null,
    "changed_at": "2026-12-13T10:58:34Z"
   },

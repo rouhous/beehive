@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T14:03:02+04:00",
+ "updated_at": "2026-12-13T14:04:48+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -76,10 +76,10 @@
   },
   {
    "agent_id": "agent-01M9QDBSWFE1NNPANYKDRB0K23",
-   "name": "Cloudflare setup for rouhous.com",
+   "name": "إعداد Cloudflare لموقع rouhous.com",
    "grade": null,
    "subject": null,
-   "task": "Cloudflare setup for rouhous.com",
+   "task": "يضبط Cloudflare لموقع rouhous.com",
    "waiting_on": null,
    "changed_at": "2026-12-13T10:02:42Z"
   },

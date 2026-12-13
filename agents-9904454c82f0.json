@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T14:38:53+04:00",
+ "updated_at": "2026-12-13T14:39:44+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -85,10 +85,10 @@
   },
   {
    "agent_id": "agent-01M9QFG5H64A3HH168P0PM9F72",
-   "name": "Trial exams builder",
+   "name": "بناء الامتحانات التجريبية",
    "grade": null,
    "subject": null,
-   "task": "Trial exams (اختبارات تجريبية) built across grades",
+   "task": "يبني امتحانات تجريبية جديدة على نموذج الوزارة",
    "waiting_on": null,
    "changed_at": "2026-12-13T10:38:39Z"
   },

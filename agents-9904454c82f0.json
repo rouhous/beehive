@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T21:31:45+04:00",
+ "updated_at": "2026-12-13T21:42:42+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-13T17:30:23Z"
+   "changed_at": "2026-12-13T17:42:30Z"
   },
   {
    "agent_id": "agent-01M9QPWPS2MMCN1EXTPC1KAR01",
@@ -90,7 +90,7 @@
    "subject": "عربي",
    "task": "يحول أوراق العربي القديمة لصفحات تفاعلية",
    "waiting_on": null,
-   "changed_at": "2026-12-13T17:31:36Z"
+   "changed_at": "2026-12-13T17:35:20Z"
   },
   {
    "agent_id": "agent-01M9QRT9XHMJZ8TP52HRWT1965",
@@ -99,7 +99,7 @@
    "subject": "علوم",
    "task": "يكمل مادة العلوم والبيئة للصف 12",
    "waiting_on": null,
-   "changed_at": "2026-12-13T17:31:35Z"
+   "changed_at": "2026-12-13T17:37:09Z"
   },
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -108,7 +108,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-13T17:31:36Z"
+   "changed_at": "2026-12-13T17:37:10Z"
   },
   {
    "agent_id": "agent-01M9QPXAEVDQ60AMYV0DETJKR5",
@@ -136,6 +136,15 @@
    "task": "يحضر إعلانات إنستغرام للمعلمين والتلاميذ",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-13T14:09:59Z"
+  },
+  {
+   "agent_id": "agent-01M9R7S758ASJQSXJ10FGZVMW3",
+   "name": "ChatGPT tree edit",
+   "grade": null,
+   "subject": null,
+   "task": "ChatGPT bigger-tree edit for the episode-1 demo",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T17:42:28Z"
   },
   {
    "agent_id": "agent-01M97CZY7K657G0RGC72AEARMP",

@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T20:48:54+04:00",
+ "updated_at": "2026-12-13T20:49:45+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -130,10 +130,10 @@
   },
   {
    "agent_id": "agent-01M9R3W7G70QD173PHRZT06ZXG",
-   "name": "Empty ChatGPT storage",
+   "name": "تفريغ تخزين ChatGPT",
    "grade": null,
    "subject": null,
-   "task": "ChatGPT storage emptied from the browser",
+   "task": "يفرغ تخزين ChatGPT باش يرجع تحت السقف",
    "waiting_on": null,
    "changed_at": "2026-12-13T16:48:32Z"
   },

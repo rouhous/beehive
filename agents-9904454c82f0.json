@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T21:42:42+04:00",
+ "updated_at": "2026-12-13T21:43:34+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -139,10 +139,10 @@
   },
   {
    "agent_id": "agent-01M9R7S758ASJQSXJ10FGZVMW3",
-   "name": "ChatGPT tree edit",
+   "name": "تعديل شجرة ChatGPT",
    "grade": null,
    "subject": null,
-   "task": "ChatGPT bigger-tree edit for the episode-1 demo",
+   "task": "يعدل شجرة محادثات ChatGPT",
    "waiting_on": null,
    "changed_at": "2026-12-13T17:42:28Z"
   },

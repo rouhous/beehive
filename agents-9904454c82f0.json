@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T17:11:59+04:00",
+ "updated_at": "2026-12-13T17:20:53+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,16 +9,16 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-13T13:09:36Z"
+   "changed_at": "2026-12-13T13:19:45Z"
   },
   {
-   "agent_id": "agent-01M9NCB8629GYY8FC4Y0JWSD4W",
-   "name": "نور: تخطيط تصليحات 2.9.19",
+   "agent_id": "agent-01M9QFG5H64A3HH168P0PM9F72",
+   "name": "بناء الامتحانات التجريبية",
    "grade": null,
    "subject": null,
-   "task": "يخطط تصليحات النسخة 2.9.19 من الإضافة",
-   "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-13T09:20:23Z"
+   "task": "يبني امتحانات تجريبية جديدة على نموذج الوزارة",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T13:19:00Z"
   },
   {
    "agent_id": "agent-01M9QPTYGHTZ1MSGNM7VVTN928",
@@ -39,22 +39,31 @@
    "changed_at": "2026-12-13T13:06:35Z"
   },
   {
-   "agent_id": "agent-01M9QFG5H64A3HH168P0PM9F72",
-   "name": "بناء الامتحانات التجريبية",
-   "grade": null,
-   "subject": null,
-   "task": "يبني امتحانات تجريبية جديدة على نموذج الوزارة",
-   "waiting_on": null,
-   "changed_at": "2026-12-13T13:09:21Z"
-  },
-  {
    "agent_id": "agent-01M9QFG4NS8Y603CTSV12CPQCN",
    "name": "الصف 6: إنجليزي interactive أوراق",
    "grade": "6",
    "subject": "إنجليزي",
    "task": "يشتغل إنجليزي interactive أوراق للصف 6",
    "waiting_on": null,
-   "changed_at": "2026-12-13T13:09:41Z"
+   "changed_at": "2026-12-13T13:20:49Z"
+  },
+  {
+   "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
+   "name": "الصف 6: عربي + إسلامية interactive أوراق",
+   "grade": "6",
+   "subject": "عربي",
+   "task": "يشتغل عربي + إسلامية interactive أوراق للصف 6",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T13:20:05Z"
+  },
+  {
+   "agent_id": "agent-01M9QPWPS2MMCN1EXTPC1KAR01",
+   "name": "أوراق العربي: الصفوف 8-10",
+   "grade": null,
+   "subject": "عربي",
+   "task": "يحول أوراق العربي القديمة لصفحات تفاعلية",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T13:16:46Z"
   },
   {
    "agent_id": "agent-01M9QFG3V9F6Y8VQ1ABSC91KC5",
@@ -64,24 +73,6 @@
    "task": "يشتغل رياضيات + علوم interactive أوراق للصف 6",
    "waiting_on": null,
    "changed_at": "2026-12-13T12:50:30Z"
-  },
-  {
-   "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
-   "name": "الصف 6: عربي + إسلامية interactive أوراق",
-   "grade": "6",
-   "subject": "عربي",
-   "task": "يشتغل عربي + إسلامية interactive أوراق للصف 6",
-   "waiting_on": null,
-   "changed_at": "2026-12-13T13:08:52Z"
-  },
-  {
-   "agent_id": "agent-01M9QPWPS2MMCN1EXTPC1KAR01",
-   "name": "أوراق العربي: الصفوف 8-10",
-   "grade": null,
-   "subject": "عربي",
-   "task": "يحول أوراق العربي القديمة لصفحات تفاعلية",
-   "waiting_on": null,
-   "changed_at": "2026-12-13T13:09:00Z"
   },
   {
    "agent_id": "agent-01M9QPV5NTW434DK1A5FNYPZR3",
@@ -108,7 +99,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-13T13:09:45Z"
+   "changed_at": "2026-12-13T13:10:10Z"
   },
   {
    "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",
@@ -126,7 +117,7 @@
    "subject": "علوم",
    "task": "يحول أوراق العلوم القديمة لصفحات تفاعلية",
    "waiting_on": null,
-   "changed_at": "2026-12-13T13:09:53Z"
+   "changed_at": "2026-12-13T13:20:45Z"
   },
   {
    "agent_id": "agent-01M9QPXCF6HKA3CFTWJNDFVZJF",
@@ -135,16 +126,7 @@
    "subject": "اجتماعيات",
    "task": "يحول أوراق الاجتماعيات القديمة لصفحات تفاعلية",
    "waiting_on": null,
-   "changed_at": "2026-12-13T13:09:50Z"
-  },
-  {
-   "agent_id": "agent-01M9QPWQQH5R77D0P9VK8K815X",
-   "name": "أوراق الإسلاميات: الصفوف 5-7",
-   "grade": null,
-   "subject": "إسلامية",
-   "task": "يحول أوراق الإسلاميات القديمة لصفحات تفاعلية",
-   "waiting_on": null,
-   "changed_at": "2026-12-13T13:09:03Z"
+   "changed_at": "2026-12-13T13:20:43Z"
   },
   {
    "agent_id": "agent-01M9QPV4MBR0MFDTV0Z2X21R0Z",
@@ -153,7 +135,16 @@
    "subject": "علوم",
    "task": "يبني امتحانات تجريبية للعلوم والاجتماعيات",
    "waiting_on": null,
-   "changed_at": "2026-12-13T12:56:26Z"
+   "changed_at": "2026-12-13T13:20:44Z"
+  },
+  {
+   "agent_id": "agent-01M9QPWQQH5R77D0P9VK8K815X",
+   "name": "أوراق الإسلاميات: الصفوف 5-7",
+   "grade": null,
+   "subject": "إسلامية",
+   "task": "يحول أوراق الإسلاميات القديمة لصفحات تفاعلية",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T13:20:44Z"
   },
   {
    "agent_id": "agent-01M9QPWNWATP82AA9VQ5MMCWN4",
@@ -165,6 +156,24 @@
    "changed_at": "2026-12-13T12:57:02Z"
   },
   {
+   "agent_id": "agent-01M9QRB8AV6J63A5G09RR955QR",
+   "name": "إعلانات إنستغرام: معلمين وتلاميذ",
+   "grade": null,
+   "subject": null,
+   "task": "يحضر إعلانات إنستغرام للمعلمين والتلاميذ",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T13:19:44Z"
+  },
+  {
+   "agent_id": "agent-01M9QRT9XHMJZ8TP52HRWT1965",
+   "name": "Grade 12 science and environment",
+   "grade": "12",
+   "subject": "علوم",
+   "task": "Grade 12 علوم وبيئة added: past papers + revision book",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T13:20:38Z"
+  },
+  {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
    "name": "متابعة تطبيق الإنجليزي",
    "grade": null,
@@ -172,15 +181,6 @@
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-13T12:56:57Z"
-  },
-  {
-   "agent_id": "agent-01M9QRB8AV6J63A5G09RR955QR",
-   "name": "إعلانات إنستغرام: معلمين وتلاميذ",
-   "grade": null,
-   "subject": null,
-   "task": "يحضر إعلانات إنستغرام للمعلمين والتلاميذ",
-   "waiting_on": null,
-   "changed_at": "2026-12-13T13:09:56Z"
   },
   {
    "agent_id": "agent-01M97CZY7K657G0RGC72AEARMP",

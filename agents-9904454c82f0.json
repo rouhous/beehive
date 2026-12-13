@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T14:39:44+04:00",
+ "updated_at": "2026-12-13T15:13:51+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-13T10:38:37Z"
+   "changed_at": "2026-12-13T11:12:59Z"
   },
   {
    "agent_id": "agent-01M9NCB8629GYY8FC4Y0JWSD4W",
@@ -21,13 +21,22 @@
    "changed_at": "2026-12-13T09:20:23Z"
   },
   {
+   "agent_id": "agent-01M9QFG5H64A3HH168P0PM9F72",
+   "name": "بناء الامتحانات التجريبية",
+   "grade": null,
+   "subject": null,
+   "task": "يبني امتحانات تجريبية جديدة على نموذج الوزارة",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T11:13:31Z"
+  },
+  {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
    "name": "Beehive: الوكيل الدائم",
    "grade": null,
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-13T10:30:10Z"
+   "changed_at": "2026-12-13T11:08:46Z"
   },
   {
    "agent_id": "agent-01M9Q915GQAP370SRRYES77F1F",
@@ -53,8 +62,44 @@
    "grade": null,
    "subject": null,
    "task": "يضبط Cloudflare لموقع rouhous.com",
-   "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-13T10:38:41Z"
+   "waiting_on": null,
+   "changed_at": "2026-12-13T10:39:00Z"
+  },
+  {
+   "agent_id": "agent-01M9QFG4NS8Y603CTSV12CPQCN",
+   "name": "الصف 6: إنجليزي interactive أوراق",
+   "grade": "6",
+   "subject": "إنجليزي",
+   "task": "يشتغل إنجليزي interactive أوراق للصف 6",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T11:10:47Z"
+  },
+  {
+   "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
+   "name": "الصف 6: عربي + إسلامية interactive أوراق",
+   "grade": "6",
+   "subject": "عربي",
+   "task": "يشتغل عربي + إسلامية interactive أوراق للصف 6",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T11:12:43Z"
+  },
+  {
+   "agent_id": "agent-01M9QFG3V9F6Y8VQ1ABSC91KC5",
+   "name": "الصف 6: رياضيات + علوم interactive أوراق",
+   "grade": "6",
+   "subject": "علوم",
+   "task": "يشتغل رياضيات + علوم interactive أوراق للصف 6",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T11:13:17Z"
+  },
+  {
+   "agent_id": "agent-01M9QG7X1C5Q27RKK533GPTB5T",
+   "name": "Grade 5 trial exams",
+   "grade": "5",
+   "subject": null,
+   "task": "Grade 5 trial exams built across subjects",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T10:58:34Z"
   },
   {
    "agent_id": "agent-01M9QAHYCKGRT5PFCGAY06479N",
@@ -84,49 +129,13 @@
    "changed_at": "2026-12-13T09:03:53Z"
   },
   {
-   "agent_id": "agent-01M9QFG5H64A3HH168P0PM9F72",
-   "name": "بناء الامتحانات التجريبية",
-   "grade": null,
-   "subject": null,
-   "task": "يبني امتحانات تجريبية جديدة على نموذج الوزارة",
-   "waiting_on": null,
-   "changed_at": "2026-12-13T10:38:39Z"
-  },
-  {
-   "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
-   "name": "الصف 6: عربي + إسلامية interactive أوراق",
-   "grade": "6",
-   "subject": "عربي",
-   "task": "يشتغل عربي + إسلامية interactive أوراق للصف 6",
-   "waiting_on": null,
-   "changed_at": "2026-12-13T10:38:37Z"
-  },
-  {
-   "agent_id": "agent-01M9QFG4NS8Y603CTSV12CPQCN",
-   "name": "الصف 6: إنجليزي interactive أوراق",
-   "grade": "6",
-   "subject": "إنجليزي",
-   "task": "يشتغل إنجليزي interactive أوراق للصف 6",
-   "waiting_on": null,
-   "changed_at": "2026-12-13T10:37:53Z"
-  },
-  {
-   "agent_id": "agent-01M9QFG3V9F6Y8VQ1ABSC91KC5",
-   "name": "الصف 6: رياضيات + علوم interactive أوراق",
-   "grade": "6",
-   "subject": "علوم",
-   "task": "يشتغل رياضيات + علوم interactive أوراق للصف 6",
-   "waiting_on": null,
-   "changed_at": "2026-12-13T10:38:40Z"
-  },
-  {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
    "name": "متابعة تطبيق الإنجليزي",
    "grade": null,
    "subject": "إنجليزي",
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-13T08:54:54Z"
+   "changed_at": "2026-12-13T10:56:04Z"
   },
   {
    "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",

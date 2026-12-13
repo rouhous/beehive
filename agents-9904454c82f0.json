@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T15:37:51+04:00",
+ "updated_at": "2026-12-13T15:38:42+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -130,10 +130,10 @@
   },
   {
    "agent_id": "agent-01M9QJV6QWAN1JB8N4AQKJ5GEY",
-   "name": "Writing models 9-12",
+   "name": "نماذج الكتابة للصفوف 9-12",
    "grade": null,
    "subject": null,
-   "task": "Writing models: openers/closers by level + informal and formal email (grades 9-12)",
+   "task": "يكتب نماذج الكتابة للصفوف 9-12",
    "waiting_on": null,
    "changed_at": "2026-12-13T11:37:07Z"
   },

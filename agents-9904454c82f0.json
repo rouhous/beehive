@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T15:14:42+04:00",
+ "updated_at": "2026-12-13T15:25:56+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-13T11:12:59Z"
+   "changed_at": "2026-12-13T11:25:44Z"
   },
   {
    "agent_id": "agent-01M9NCB8629GYY8FC4Y0JWSD4W",
@@ -27,7 +27,7 @@
    "subject": null,
    "task": "يبني امتحانات تجريبية جديدة على نموذج الوزارة",
    "waiting_on": null,
-   "changed_at": "2026-12-13T11:13:31Z"
+   "changed_at": "2026-12-13T11:21:56Z"
   },
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -36,7 +36,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-13T11:08:46Z"
+   "changed_at": "2026-12-13T11:21:57Z"
   },
   {
    "agent_id": "agent-01M9Q915GQAP370SRRYES77F1F",
@@ -72,7 +72,7 @@
    "subject": "إنجليزي",
    "task": "يشتغل إنجليزي interactive أوراق للصف 6",
    "waiting_on": null,
-   "changed_at": "2026-12-13T11:10:47Z"
+   "changed_at": "2026-12-13T11:25:34Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -81,7 +81,7 @@
    "subject": "عربي",
    "task": "يشتغل عربي + إسلامية interactive أوراق للصف 6",
    "waiting_on": null,
-   "changed_at": "2026-12-13T11:12:43Z"
+   "changed_at": "2026-12-13T11:24:59Z"
   },
   {
    "agent_id": "agent-01M9QFG3V9F6Y8VQ1ABSC91KC5",
@@ -90,7 +90,7 @@
    "subject": "علوم",
    "task": "يشتغل رياضيات + علوم interactive أوراق للصف 6",
    "waiting_on": null,
-   "changed_at": "2026-12-13T11:13:17Z"
+   "changed_at": "2026-12-13T11:25:10Z"
   },
   {
    "agent_id": "agent-01M9QG7X1C5Q27RKK533GPTB5T",

@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T14:15:11+04:00",
+ "updated_at": "2026-12-13T14:38:53+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-13T09:41:07Z"
+   "changed_at": "2026-12-13T10:38:37Z"
   },
   {
    "agent_id": "agent-01M9NCB8629GYY8FC4Y0JWSD4W",
@@ -27,7 +27,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-13T10:03:47Z"
+   "changed_at": "2026-12-13T10:30:10Z"
   },
   {
    "agent_id": "agent-01M9Q915GQAP370SRRYES77F1F",
@@ -54,7 +54,7 @@
    "subject": null,
    "task": "يضبط Cloudflare لموقع rouhous.com",
    "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-13T10:14:55Z"
+   "changed_at": "2026-12-13T10:38:41Z"
   },
   {
    "agent_id": "agent-01M9QAHYCKGRT5PFCGAY06479N",
@@ -72,7 +72,7 @@
    "subject": null,
    "task": "يطابق الصفوف 8-10 مع وثيقة التقويم",
    "waiting_on": null,
-   "changed_at": "2026-12-13T09:36:51Z"
+   "changed_at": "2026-12-13T10:38:09Z"
   },
   {
    "agent_id": "agent-01M9Q98VCRFSY4ZVY9VH8YDPZB",
@@ -82,6 +82,42 @@
    "task": "يجرب ثلاث ستايلات صور في Muse",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-13T09:03:53Z"
+  },
+  {
+   "agent_id": "agent-01M9QFG5H64A3HH168P0PM9F72",
+   "name": "Trial exams builder",
+   "grade": null,
+   "subject": null,
+   "task": "Trial exams (اختبارات تجريبية) built across grades",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T10:38:39Z"
+  },
+  {
+   "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
+   "name": "الصف 6: عربي + إسلامية interactive أوراق",
+   "grade": "6",
+   "subject": "عربي",
+   "task": "يشتغل عربي + إسلامية interactive أوراق للصف 6",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T10:38:37Z"
+  },
+  {
+   "agent_id": "agent-01M9QFG4NS8Y603CTSV12CPQCN",
+   "name": "الصف 6: إنجليزي interactive أوراق",
+   "grade": "6",
+   "subject": "إنجليزي",
+   "task": "يشتغل إنجليزي interactive أوراق للصف 6",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T10:37:53Z"
+  },
+  {
+   "agent_id": "agent-01M9QFG3V9F6Y8VQ1ABSC91KC5",
+   "name": "الصف 6: رياضيات + علوم interactive أوراق",
+   "grade": "6",
+   "subject": "علوم",
+   "task": "يشتغل رياضيات + علوم interactive أوراق للصف 6",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T10:38:40Z"
   },
   {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",

@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T15:25:56+04:00",
+ "updated_at": "2026-12-13T15:37:51+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-13T11:25:44Z"
+   "changed_at": "2026-12-13T11:37:26Z"
   },
   {
    "agent_id": "agent-01M9NCB8629GYY8FC4Y0JWSD4W",
@@ -36,7 +36,25 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-13T11:21:57Z"
+   "changed_at": "2026-12-13T11:27:57Z"
+  },
+  {
+   "agent_id": "agent-01M9QFG3V9F6Y8VQ1ABSC91KC5",
+   "name": "الصف 6: رياضيات + علوم interactive أوراق",
+   "grade": "6",
+   "subject": "علوم",
+   "task": "يشتغل رياضيات + علوم interactive أوراق للصف 6",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T11:37:38Z"
+  },
+  {
+   "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
+   "name": "الصف 6: عربي + إسلامية interactive أوراق",
+   "grade": "6",
+   "subject": "عربي",
+   "task": "يشتغل عربي + إسلامية interactive أوراق للصف 6",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T11:37:26Z"
   },
   {
    "agent_id": "agent-01M9Q915GQAP370SRRYES77F1F",
@@ -57,40 +75,22 @@
    "changed_at": "2026-12-12T20:56:37Z"
   },
   {
-   "agent_id": "agent-01M9QDBSWFE1NNPANYKDRB0K23",
-   "name": "إعداد Cloudflare لموقع rouhous.com",
-   "grade": null,
-   "subject": null,
-   "task": "يضبط Cloudflare لموقع rouhous.com",
-   "waiting_on": null,
-   "changed_at": "2026-12-13T10:39:00Z"
-  },
-  {
    "agent_id": "agent-01M9QFG4NS8Y603CTSV12CPQCN",
    "name": "الصف 6: إنجليزي interactive أوراق",
    "grade": "6",
    "subject": "إنجليزي",
    "task": "يشتغل إنجليزي interactive أوراق للصف 6",
    "waiting_on": null,
-   "changed_at": "2026-12-13T11:25:34Z"
+   "changed_at": "2026-12-13T11:37:19Z"
   },
   {
-   "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
-   "name": "الصف 6: عربي + إسلامية interactive أوراق",
-   "grade": "6",
-   "subject": "عربي",
-   "task": "يشتغل عربي + إسلامية interactive أوراق للصف 6",
+   "agent_id": "agent-01M9QDBSWFE1NNPANYKDRB0K23",
+   "name": "إعداد Cloudflare لموقع rouhous.com",
+   "grade": null,
+   "subject": null,
+   "task": "يضبط Cloudflare لموقع rouhous.com",
    "waiting_on": null,
-   "changed_at": "2026-12-13T11:24:59Z"
-  },
-  {
-   "agent_id": "agent-01M9QFG3V9F6Y8VQ1ABSC91KC5",
-   "name": "الصف 6: رياضيات + علوم interactive أوراق",
-   "grade": "6",
-   "subject": "علوم",
-   "task": "يشتغل رياضيات + علوم interactive أوراق للصف 6",
-   "waiting_on": null,
-   "changed_at": "2026-12-13T11:25:10Z"
+   "changed_at": "2026-12-13T11:37:00Z"
   },
   {
    "agent_id": "agent-01M9QG7X1C5Q27RKK533GPTB5T",
@@ -127,6 +127,15 @@
    "task": "يجرب ثلاث ستايلات صور في Muse",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-13T09:03:53Z"
+  },
+  {
+   "agent_id": "agent-01M9QJV6QWAN1JB8N4AQKJ5GEY",
+   "name": "Writing models 9-12",
+   "grade": null,
+   "subject": null,
+   "task": "Writing models: openers/closers by level + informal and formal email (grades 9-12)",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T11:37:07Z"
   },
   {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",

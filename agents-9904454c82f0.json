@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T17:20:53+04:00",
+ "updated_at": "2026-12-13T17:21:44+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -166,10 +166,10 @@
   },
   {
    "agent_id": "agent-01M9QRT9XHMJZ8TP52HRWT1965",
-   "name": "Grade 12 science and environment",
+   "name": "الصف 12: علوم وبيئة",
    "grade": "12",
    "subject": "علوم",
-   "task": "Grade 12 علوم وبيئة added: past papers + revision book",
+   "task": "يكمل مادة العلوم والبيئة للصف 12",
    "waiting_on": null,
    "changed_at": "2026-12-13T13:20:38Z"
   },

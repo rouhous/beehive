@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T17:32:27+04:00",
+ "updated_at": "2026-12-13T17:33:18+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -175,10 +175,10 @@
   },
   {
    "agent_id": "agent-01M9QSJM3Y3DKY1SH26E1VH8WT",
-   "name": "Cloudflare: stop the 1027 outage",
+   "name": "Cloudflare: وقف انقطاع 1027",
    "grade": null,
    "subject": null,
-   "task": "Cloudflare: stop the 1027 outage",
+   "task": "يوقف خطأ 1027 ويرجع الموقع يخدم",
    "waiting_on": null,
    "changed_at": "2026-12-13T13:32:21Z"
   },

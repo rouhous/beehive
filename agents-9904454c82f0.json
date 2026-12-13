@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T20:05:51+04:00",
+ "updated_at": "2026-12-13T20:06:44+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -139,19 +139,19 @@
   },
   {
    "agent_id": "agent-01M9R29RH00VK8MDVG0C5WTNGJ",
-   "name": "Cancel ChatGPT Go",
+   "name": "إلغاء ChatGPT Go",
    "grade": null,
    "subject": null,
-   "task": "ChatGPT Go cancelled, back to the free plan",
+   "task": "يلغي اشتراك ChatGPT Go",
    "waiting_on": null,
    "changed_at": "2026-12-13T16:05:44Z"
   },
   {
    "agent_id": "agent-01M9R29T90M1NAEVQPX25VE9K1",
-   "name": "Google One benefits and storage move",
+   "name": "Google One: المنافع ونقل التخزين",
    "grade": null,
    "subject": null,
-   "task": "Google One: what he loses, and where the 19.8 GB can move",
+   "task": "يشوف منافع Google One وينقل التخزين",
    "waiting_on": null,
    "changed_at": "2026-12-13T16:05:45Z"
   },

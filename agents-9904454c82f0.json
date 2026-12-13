@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T16:36:38+04:00",
+ "updated_at": "2026-12-13T16:58:34+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-13T12:35:09Z"
+   "changed_at": "2026-12-13T12:58:15Z"
   },
   {
    "agent_id": "agent-01M9NCB8629GYY8FC4Y0JWSD4W",
@@ -21,13 +21,13 @@
    "changed_at": "2026-12-13T09:20:23Z"
   },
   {
-   "agent_id": "agent-01M9QFG3V9F6Y8VQ1ABSC91KC5",
-   "name": "الصف 6: رياضيات + علوم interactive أوراق",
-   "grade": "6",
-   "subject": "علوم",
-   "task": "يشتغل رياضيات + علوم interactive أوراق للصف 6",
+   "agent_id": "agent-01M9QPX9DZ2Y1XPMGZKKMS3TYE",
+   "name": "English papers grades 8-12",
+   "grade": null,
+   "subject": "إنجليزي",
+   "task": "Ministry papers interactive across every grade and subject",
    "waiting_on": null,
-   "changed_at": "2026-12-13T12:36:25Z"
+   "changed_at": "2026-12-13T12:58:30Z"
   },
   {
    "agent_id": "agent-01M9QFG5H64A3HH168P0PM9F72",
@@ -36,7 +36,25 @@
    "subject": null,
    "task": "يبني امتحانات تجريبية جديدة على نموذج الوزارة",
    "waiting_on": null,
-   "changed_at": "2026-12-13T11:21:56Z"
+   "changed_at": "2026-12-13T12:58:27Z"
+  },
+  {
+   "agent_id": "agent-01M9QPTYGHTZ1MSGNM7VVTN928",
+   "name": "Maths trial exams in ministry format",
+   "grade": null,
+   "subject": "رياضيات",
+   "task": "Trial exams rebuilt to the ministry paper format, with figures",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T12:58:28Z"
+  },
+  {
+   "agent_id": "agent-01M9QFG3V9F6Y8VQ1ABSC91KC5",
+   "name": "الصف 6: رياضيات + علوم interactive أوراق",
+   "grade": "6",
+   "subject": "علوم",
+   "task": "يشتغل رياضيات + علوم interactive أوراق للصف 6",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T12:50:30Z"
   },
   {
    "agent_id": "agent-01M9QFG4NS8Y603CTSV12CPQCN",
@@ -45,7 +63,7 @@
    "subject": "إنجليزي",
    "task": "يشتغل إنجليزي interactive أوراق للصف 6",
    "waiting_on": null,
-   "changed_at": "2026-12-13T12:36:22Z"
+   "changed_at": "2026-12-13T12:58:11Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -54,7 +72,34 @@
    "subject": "عربي",
    "task": "يشتغل عربي + إسلامية interactive أوراق للصف 6",
    "waiting_on": null,
-   "changed_at": "2026-12-13T12:36:26Z"
+   "changed_at": "2026-12-13T12:58:29Z"
+  },
+  {
+   "agent_id": "agent-01M9QPV5NTW434DK1A5FNYPZR3",
+   "name": "Grade 9 trials in ministry format",
+   "grade": "9",
+   "subject": null,
+   "task": "Trial exams rebuilt to the ministry paper format, with figures",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T12:58:03Z"
+  },
+  {
+   "agent_id": "agent-01M9QPWPS2MMCN1EXTPC1KAR01",
+   "name": "Arabic papers grades 8-10",
+   "grade": null,
+   "subject": "عربي",
+   "task": "Ministry papers interactive across every grade and subject",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T12:58:31Z"
+  },
+  {
+   "agent_id": "agent-01M9QPXAEVDQ60AMYV0DETJKR5",
+   "name": "Maths papers grades 8-12",
+   "grade": null,
+   "subject": "رياضيات",
+   "task": "Ministry papers interactive across every grade and subject",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T12:58:30Z"
   },
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -63,43 +108,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-13T12:30:59Z"
-  },
-  {
-   "agent_id": "agent-01M9Q915GQAP370SRRYES77F1F",
-   "name": "الفيديو التعريفي: 60 ثانية",
-   "grade": null,
-   "subject": null,
-   "task": "يعمل الفيديو التعريفي 60 ثانية للإضافة",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-13T08:45:39Z"
-  },
-  {
-   "agent_id": "agent-01M9QJV6QWAN1JB8N4AQKJ5GEY",
-   "name": "نماذج الكتابة للصفوف 9-12",
-   "grade": null,
-   "subject": null,
-   "task": "يكتب نماذج الكتابة للصفوف 9-12",
-   "waiting_on": null,
-   "changed_at": "2026-12-13T12:22:14Z"
-  },
-  {
-   "agent_id": "agent-01M9NYJS1R477HB32J9NNRPDN7",
-   "name": "الصف 9: صور عبر ChatGPT",
-   "grade": "9",
-   "subject": null,
-   "task": "يولد صور الصف 9 عبر ChatGPT",
-   "waiting_on": null,
-   "changed_at": "2026-12-12T20:56:37Z"
-  },
-  {
-   "agent_id": "agent-01M9QG7X1C5Q27RKK533GPTB5T",
-   "name": "امتحانات الصف 5 التجريبية",
-   "grade": "5",
-   "subject": null,
-   "task": "يبني امتحانات الصف 5 التجريبية",
-   "waiting_on": null,
-   "changed_at": "2026-12-13T10:58:34Z"
+   "changed_at": "2026-12-13T12:56:42Z"
   },
   {
    "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",
@@ -108,16 +117,52 @@
    "subject": null,
    "task": "يطابق الصفوف 8-10 مع وثيقة التقويم",
    "waiting_on": null,
-   "changed_at": "2026-12-13T11:41:45Z"
+   "changed_at": "2026-12-13T12:58:30Z"
   },
   {
-   "agent_id": "agent-01M9QAHYCKGRT5PFCGAY06479N",
-   "name": "نشر مخزن المعلم على Supabase",
+   "agent_id": "agent-01M9QPXBE3SJQ0GHTETGST8ZE1",
+   "name": "Science papers grades 8-12",
    "grade": null,
-   "subject": null,
-   "task": "ينشر مخزن المعلم على Supabase",
+   "subject": "علوم",
+   "task": "Ministry papers interactive across every grade and subject",
    "waiting_on": null,
-   "changed_at": "2026-12-13T09:19:40Z"
+   "changed_at": "2026-12-13T12:58:30Z"
+  },
+  {
+   "agent_id": "agent-01M9QPV4MBR0MFDTV0Z2X21R0Z",
+   "name": "Science and social studies trials in ministry format",
+   "grade": null,
+   "subject": "علوم",
+   "task": "Trial exams rebuilt to the ministry paper format, with figures",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T12:56:26Z"
+  },
+  {
+   "agent_id": "agent-01M9QPXCF6HKA3CFTWJNDFVZJF",
+   "name": "Social studies papers grades 5-12",
+   "grade": null,
+   "subject": "اجتماعيات",
+   "task": "Ministry papers interactive across every grade and subject",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T12:58:27Z"
+  },
+  {
+   "agent_id": "agent-01M9QPWQQH5R77D0P9VK8K815X",
+   "name": "Islamic papers grades 5-7",
+   "grade": null,
+   "subject": "إسلامية",
+   "task": "Ministry papers interactive across every grade and subject",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T12:58:26Z"
+  },
+  {
+   "agent_id": "agent-01M9QPWNWATP82AA9VQ5MMCWN4",
+   "name": "Arabic papers grades 5-7",
+   "grade": null,
+   "subject": "عربي",
+   "task": "Ministry papers interactive across every grade and subject",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T12:57:02Z"
   },
   {
    "agent_id": "agent-01M9Q98VCRFSY4ZVY9VH8YDPZB",
@@ -126,7 +171,7 @@
    "subject": null,
    "task": "يجرب ثلاث ستايلات صور في Muse",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-13T09:03:53Z"
+   "changed_at": "2026-12-13T12:46:24Z"
   },
   {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",
@@ -135,16 +180,7 @@
    "subject": "إنجليزي",
    "task": "يتابع تطبيق الإنجليزي",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-13T10:56:04Z"
-  },
-  {
-   "agent_id": "agent-01M9FTD5CGWGJMEZVPPKJBGJNQ",
-   "name": "المساعد المحلي بدون إنترنت",
-   "grade": null,
-   "subject": null,
-   "task": "يبني مساعد الهاتف الذي يخدم بدون إنترنت",
-   "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-13T12:56:57Z"
   },
   {
    "agent_id": "agent-01M97CZY7K657G0RGC72AEARMP",

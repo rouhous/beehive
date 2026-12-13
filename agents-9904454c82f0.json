@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T17:10:13+04:00",
+ "updated_at": "2026-12-13T17:11:59+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -175,10 +175,10 @@
   },
   {
    "agent_id": "agent-01M9QRB8AV6J63A5G09RR955QR",
-   "name": "Instagram ads: teachers + students",
+   "name": "إعلانات إنستغرام: معلمين وتلاميذ",
    "grade": null,
    "subject": null,
-   "task": "Site-wide Instagram ad: extension + Daftar app + My Exams",
+   "task": "يحضر إعلانات إنستغرام للمعلمين والتلاميذ",
    "waiting_on": null,
    "changed_at": "2026-12-13T13:09:56Z"
   },

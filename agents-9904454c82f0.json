@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T13:03:41+04:00",
+ "updated_at": "2026-12-13T13:04:32+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -22,10 +22,10 @@
   },
   {
    "agent_id": "agent-01M9Q915GQAP370SRRYES77F1F",
-   "name": "Extension intro video 60s",
+   "name": "الفيديو التعريفي: 60 ثانية",
    "grade": null,
    "subject": null,
-   "task": "Extension intro video reviewed and edited",
+   "task": "يعمل الفيديو التعريفي 60 ثانية للإضافة",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-13T08:45:39Z"
   },
@@ -58,10 +58,10 @@
   },
   {
    "agent_id": "agent-01M9Q98VCRFSY4ZVY9VH8YDPZB",
-   "name": "Muse samples: three image styles",
+   "name": "Muse: ثلاث ستايلات صور",
    "grade": null,
    "subject": null,
-   "task": "Muse/Wally put to work: images and parallel activities for one grade-5 unit",
+   "task": "يجرب ثلاث ستايلات صور في Muse",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-13T09:03:36Z"
   },

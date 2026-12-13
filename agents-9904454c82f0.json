@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-13T13:04:32+04:00",
+ "updated_at": "2026-12-13T13:27:35+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -9,7 +9,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-13T09:00:24Z"
+   "changed_at": "2026-12-13T09:26:45Z"
   },
   {
    "agent_id": "agent-01M9NCB8629GYY8FC4Y0JWSD4W",
@@ -18,7 +18,16 @@
    "subject": null,
    "task": "يخطط تصليحات النسخة 2.9.19 من الإضافة",
    "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-13T08:42:35Z"
+   "changed_at": "2026-12-13T09:20:23Z"
+  },
+  {
+   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
+   "name": "Beehive: الوكيل الدائم",
+   "grade": null,
+   "subject": null,
+   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T09:23:37Z"
   },
   {
    "agent_id": "agent-01M9Q915GQAP370SRRYES77F1F",
@@ -30,15 +39,6 @@
    "changed_at": "2026-12-13T08:45:39Z"
   },
   {
-   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
-   "name": "Beehive: الوكيل الدائم",
-   "grade": null,
-   "subject": null,
-   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
-   "waiting_on": null,
-   "changed_at": "2026-12-13T08:54:51Z"
-  },
-  {
    "agent_id": "agent-01M9NYJS1R477HB32J9NNRPDN7",
    "name": "الصف 9: صور عبر ChatGPT",
    "grade": "9",
@@ -48,13 +48,13 @@
    "changed_at": "2026-12-12T20:56:37Z"
   },
   {
-   "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",
-   "name": "مطابقة الوزارة: الصفوف 8-10",
+   "agent_id": "agent-01M9QAHYCKGRT5PFCGAY06479N",
+   "name": "Deploy Supabase teacher-store",
    "grade": null,
    "subject": null,
-   "task": "يطابق الصفوف 8-10 مع وثيقة التقويم",
+   "task": "Deploy Supabase teacher-store",
    "waiting_on": null,
-   "changed_at": "2026-12-13T08:34:56Z"
+   "changed_at": "2026-12-13T09:19:40Z"
   },
   {
    "agent_id": "agent-01M9Q98VCRFSY4ZVY9VH8YDPZB",
@@ -63,7 +63,16 @@
    "subject": null,
    "task": "يجرب ثلاث ستايلات صور في Muse",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-13T09:03:36Z"
+   "changed_at": "2026-12-13T09:03:53Z"
+  },
+  {
+   "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",
+   "name": "مطابقة الوزارة: الصفوف 8-10",
+   "grade": null,
+   "subject": null,
+   "task": "يطابق الصفوف 8-10 مع وثيقة التقويم",
+   "waiting_on": null,
+   "changed_at": "2026-12-13T08:34:56Z"
   },
   {
    "agent_id": "agent-01M8GCRZ425C2WCJXTTPWGEV5C",

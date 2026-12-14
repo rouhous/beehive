@@ -30,6 +30,19 @@ for a in tasks.get("task_agents",[]):
     grade=b.get("grade"); subj=b.get("subject")
     if n in names:
         nm=names[n].get("name",nm); task=names[n].get("task",task)
+    if n not in names:
+        import re as _re
+        SUB={"English":"إنجليزي","Islamic":"إسلامية","maths":"رياضيات","science":"علوم","social studies":"اجتماعيات"}
+        m=_re.match(r"^G(\d+) (English|Islamic|maths|science|social studies) ministry papers$",n)
+        m2=_re.match(r"^G(\d+) (English )?training and unit exams$",n)
+        if m:
+            g=m.group(1); sub=SUB[m.group(2)]
+            nm="أوراق %s الوزارية: الصف %s"%(sub,g)
+            task="يحوّل أوراق %s الوزارية للصف %s لأوراق تفاعلية على اختباراتي."%(sub,g)
+        elif m2:
+            g=m2.group(1); eng="الإنجليزي " if m2.group(2) else ""
+            nm="%sالصف %s: تدريب واختبارات وحدات"%(eng,g)
+            task="يبني تدريب واختبارات وحدات ل%sالصف %s على الموقع."%(eng,g)
     if not nm or not task:
         nm=nm or n; task=task or "—"
     wait=None

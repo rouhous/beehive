@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T14:30:45+04:00",
+ "updated_at": "2026-12-14T15:01:39+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-14T10:30:21Z"
+   "changed_at": "2026-12-14T10:59:03Z"
   },
   {
    "agent_id": "agent-01M9SPG8TNZ4GJS2A8JR2QZMTQ",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "يقلّب على طريقة مجانية تحرّك فم الأفاتار مع الصوت المسجّل في فيديو الحلقة، بلا ما يتبدل الصوت.",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-14T10:16:29Z"
+   "changed_at": "2026-12-14T10:43:43Z"
   },
   {
    "agent_id": "agent-01M9QPX9DZ2Y1XPMGZKKMS3TYE",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "يفرّغ تخزين Actions في GitHub ويجاوبك على المقارنة بين GitHub وCloudflare.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T05:05:04Z"
+   "changed_at": "2026-12-14T10:42:11Z"
   },
   {
    "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",

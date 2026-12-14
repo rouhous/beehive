@@ -26,5 +26,21 @@
  "Grade 8 ministry papers interactive": {
   "name": "أوراق الوزارة: الصف 8",
   "task": "يحوّل أوراق الوزارة للصف 8 لأوراق تفاعلية على اختباراتي."
+ },
+ "Read his last ChatGPT conversation": {
+  "name": "قراءة آخر محادثة في ChatGPT",
+  "task": "يقرا آخر محادثة ليك في ChatGPT ويجيب شنوة فيها."
+ },
+ "G5 English papers and training": {
+  "name": "إنجليزي 5: أوراق وتدريب",
+  "task": "يبني أوراق الإنجليزي للصف 5 وتدريباتها على الموقع."
+ },
+ "G5 maths ministry papers": {
+  "name": "رياضيات 5: أوراق الوزارة",
+  "task": "يحوّل أوراق رياضيات الوزارة للصف 5 لأوراق تفاعلية."
+ },
+ "G5 science ministry papers": {
+  "name": "علوم 5: أوراق الوزارة",
+  "task": "يحوّل أوراق علوم الوزارة للصف 5 لأوراق تفاعلية."
  }
 }

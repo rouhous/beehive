@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-14T08:52:13+04:00",
+ "updated_at": "2026-12-14T08:54:07+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -31,10 +31,10 @@
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
-   "name": "Science ministry papers (continuation)",
+   "name": "أوراق العلوم الوزارية (متابعة)",
    "grade": null,
    "subject": "علوم",
-   "task": "Ministry papers interactive across every grade and subject",
+   "task": "يكمّل تحويل أوراق الأحياء والفيزياء والكيمياء الوزارية للصفوف 8-12 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
    "changed_at": "2026-12-14T04:52:08Z"
   },

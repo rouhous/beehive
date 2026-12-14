@@ -1,23 +1,32 @@
 {
- "updated_at": "2026-12-14T20:52:27+04:00",
+ "updated_at": "2026-12-14T21:25:43+04:00",
  "agents": [
   {
-   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
-   "name": "Beehive: الوكيل الدائم",
+   "agent_id": "agent-01M9TQSAKC42F711FYG1JA5RQ1",
+   "name": "G5 English papers and training",
    "grade": null,
    "subject": null,
-   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
+   "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-14T16:42:20Z"
+   "changed_at": "2026-12-14T17:21:25Z"
   },
   {
-   "agent_id": "agent-01M9SPG8TNZ4GJS2A8JR2QZMTQ",
-   "name": "Muse: وحدة الصف 5",
+   "agent_id": "agent-01M9TQS8K5VSYH940J5NK5FKK6",
+   "name": "G5 maths ministry papers",
    "grade": null,
    "subject": null,
-   "task": "يبني تجربة Muse على وحدة 5 للصف 5: صور شرح وأنشطة بنفس الشكل وبمحتوى مختلف.",
+   "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-14T09:40:22Z"
+   "changed_at": "2026-12-14T17:25:31Z"
+  },
+  {
+   "agent_id": "agent-01M9TQS9MMBQYK060QCGXBGNGM",
+   "name": "G5 science ministry papers",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:20:02Z"
   },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -26,25 +35,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-14T16:42:37Z"
-  },
-  {
-   "agent_id": "agent-01M9STYBDHM78FDDFWWY01FGGJ",
-   "name": "أفاتار ناطق بلا فلوس",
-   "grade": null,
-   "subject": null,
-   "task": "يقلّب على طريقة مجانية تحرّك فم الأفاتار مع الصوت المسجّل في فيديو الحلقة، بلا ما يتبدل الصوت.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T14:23:41Z"
-  },
-  {
-   "agent_id": "agent-01M9SBCQNWSXQTYVYRA03S3WZ1",
-   "name": "أوراق الرياضيات الوزارية 2024/2025",
-   "grade": null,
-   "subject": "رياضيات",
-   "task": "يحوّل أوراق الرياضيات الوزارية 2024/2025 للصفوف 8-12 لأوراق تفاعلية على اختباراتي.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T04:52:05Z"
+   "changed_at": "2026-12-14T17:24:43Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -53,7 +44,7 @@
    "subject": "عربي",
    "task": "Grade 6 Arabic + Islamic past papers interactive",
    "waiting_on": null,
-   "changed_at": "2026-12-14T16:48:32Z"
+   "changed_at": "2026-12-14T17:24:38Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -62,7 +53,7 @@
    "subject": "علوم",
    "task": "يكمّل تحويل أوراق الأحياء والفيزياء والكيمياء الوزارية للصفوف 8-12 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T08:21:23Z"
+   "changed_at": "2026-12-14T17:13:39Z"
   },
   {
    "agent_id": "agent-01M9TG4GNB6EAW15Z1FRSJ4XJM",
@@ -71,7 +62,7 @@
    "subject": null,
    "task": "يحوّل أوراق الوزارة للصف 5 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T15:46:48Z"
+   "changed_at": "2026-12-14T17:25:38Z"
   },
   {
    "agent_id": "agent-01M9TG4HRB1BHVMTRFWH8WM93C",
@@ -80,7 +71,7 @@
    "subject": null,
    "task": "يحوّل أوراق الوزارة للصف 8 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T16:42:24Z"
+   "changed_at": "2026-12-14T17:23:47Z"
   },
   {
    "agent_id": "agent-01M9STC5EBEP67N9NQDC31FZNK",
@@ -101,15 +92,6 @@
    "changed_at": "2026-12-14T11:49:55Z"
   },
   {
-   "agent_id": "agent-01M9QFG5H64A3HH168P0PM9F72",
-   "name": "بناء الامتحانات التجريبية",
-   "grade": null,
-   "subject": null,
-   "task": "يبني امتحانات تجريبية جديدة على نموذج الوزارة",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T09:42:22Z"
-  },
-  {
    "agent_id": "agent-01M9T7Z2P374JCZV77MR4NBD32",
    "name": "جدولي: تبويب جدول الامتحانات",
    "grade": null,
@@ -126,15 +108,6 @@
    "task": "يراجع أوراق عربي الصف 5 على الموقع ويبلغ بالعيوب، بلا ما يكتب ولا يصلح.",
    "waiting_on": null,
    "changed_at": "2026-12-14T15:52:25Z"
-  },
-  {
-   "agent_id": "agent-01M9TJAJY97MSYTCRJCPVKCRMQ",
-   "name": "قراءة آخر محادثة في ChatGPT",
-   "grade": null,
-   "subject": null,
-   "task": "يقرا آخر محادثة ليك في ChatGPT ويجيب شنوة فيها.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T15:23:03Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-14T11:26:01+04:00",
+ "updated_at": "2026-12-14T11:27:50+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -139,19 +139,19 @@
   },
   {
    "agent_id": "agent-01M9SPG8TNZ4GJS2A8JR2QZMTQ",
-   "name": "Muse grade-5 unit set",
+   "name": "Muse: وحدة الصف 5",
    "grade": null,
    "subject": null,
-   "task": "Muse/Wally put to work: images and parallel activities for one grade-5 unit",
+   "task": "يبني تجربة Muse على وحدة 5 للصف 5: صور شرح وأنشطة بنفس الشكل وبمحتوى مختلف.",
    "waiting_on": null,
    "changed_at": "2026-12-14T07:25:52Z"
   },
   {
    "agent_id": "agent-01M9SP3FJBYF9PGKD2D8GF5762",
-   "name": "Huawei developer name field",
+   "name": "Huawei: خانة اسم المطوّر",
    "grade": null,
    "subject": null,
-   "task": "جاهز للدفتر published on Huawei AppGallery with Petal Ads",
+   "task": "يشوف صفحة Huawei ويقول شنوة لازم في خانة اسم المطوّر.",
    "waiting_on": null,
    "changed_at": "2026-12-14T07:12:00Z"
   },

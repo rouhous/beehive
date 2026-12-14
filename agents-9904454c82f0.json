@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-14T06:48:51+04:00",
+ "updated_at": "2026-12-14T06:50:39+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -76,10 +76,10 @@
   },
   {
    "agent_id": "agent-01M9S63NGBTE2QWK8FV8VV5M3W",
-   "name": "English 7B 8B books into Drive",
+   "name": "كتب الإنجليزي 7 و8 في Drive",
    "grade": null,
    "subject": "إنجليزي",
-   "task": "English 7B 8B books into Drive",
+   "task": "يجيب كتب الإنجليزي للصفين 7 و8 (الفصل الثاني) من موقع Oman School ويحفظهم في Drive.",
    "waiting_on": null,
    "changed_at": "2026-12-14T02:36:32Z"
   },
@@ -94,19 +94,19 @@
   },
   {
    "agent_id": "agent-01M9S5TWM5QCBDXFN5K4FN3PE3",
-   "name": "Drive archive for build artifacts",
+   "name": "أرشيف Drive للملفات المبنية",
    "grade": null,
    "subject": null,
-   "task": "Drive archive for build artifacts",
+   "task": "يعمل أرشيف في Drive بفولدر لكل مشروع، وكل ملف مبني يتحفظ فيه حتى ما يضيعش كي يسالي الوكيل.",
    "waiting_on": null,
    "changed_at": "2026-12-14T02:27:31Z"
   },
   {
    "agent_id": "agent-01M9S63FKVM4S4MZ1YC88E1VPT",
-   "name": "Drive quota and book sizes",
+   "name": "مساحة Drive وحجم الكتب",
    "grade": null,
    "subject": null,
-   "task": "Drive quota and book sizes",
+   "task": "يقيس مساحة Drive متاعك: المجموع والمستعمل والباقي، وحجم كتب الوزارة كاملة.",
    "waiting_on": null,
    "changed_at": "2026-12-14T02:34:51Z"
   },

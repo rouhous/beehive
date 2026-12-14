@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-14T05:47:17+04:00",
+ "updated_at": "2026-12-14T06:18:11+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -30,6 +30,15 @@
    "changed_at": "2026-12-14T01:18:58Z"
   },
   {
+   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
+   "name": "Beehive: الوكيل الدائم",
+   "grade": null,
+   "subject": null,
+   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T02:16:45Z"
+  },
+  {
    "agent_id": "agent-01M9QPXCF6HKA3CFTWJNDFVZJF",
    "name": "أوراق الاجتماعيات: الصفوف 5-12",
    "grade": null,
@@ -39,13 +48,13 @@
    "changed_at": "2026-12-13T21:10:31Z"
   },
   {
-   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
-   "name": "Beehive: الوكيل الدائم",
+   "agent_id": "agent-01M9S46RA1P1WXJ6GS01MCRVRF",
+   "name": "تنظيف تخزين Actions في GitHub",
    "grade": null,
    "subject": null,
-   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
+   "task": "ينظّف تخزين Actions في حسابك اللي وصل 90%: يحيّد الملفات والمخابئ القديمة بلا ما يمس الكود ولا المنشور.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T01:42:19Z"
+   "changed_at": "2026-12-14T02:08:09Z"
   },
   {
    "agent_id": "agent-01M9QPXBE3SJQ0GHTETGST8ZE1",
@@ -90,7 +99,7 @@
    "subject": "علوم",
    "task": "يكمل مادة العلوم والبيئة للصف 12",
    "waiting_on": null,
-   "changed_at": "2026-12-14T01:17:27Z"
+   "changed_at": "2026-12-14T01:57:37Z"
   },
   {
    "agent_id": "agent-01M9QRB8AV6J63A5G09RR955QR",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T18:37:17+04:00",
+ "updated_at": "2026-12-14T19:07:59+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-14T14:32:40Z"
+   "changed_at": "2026-12-14T15:07:13Z"
   },
   {
    "agent_id": "agent-01M9SPG8TNZ4GJS2A8JR2QZMTQ",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-14T14:14:20Z"
+   "changed_at": "2026-12-14T15:05:18Z"
   },
   {
    "agent_id": "agent-01M9STYBDHM78FDDFWWY01FGGJ",
@@ -53,7 +53,7 @@
    "subject": "عربي",
    "task": "Grade 6 Arabic + Islamic past papers interactive",
    "waiting_on": null,
-   "changed_at": "2026-12-14T14:35:26Z"
+   "changed_at": "2026-12-14T15:06:46Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -63,6 +63,24 @@
    "task": "يكمّل تحويل أوراق الأحياء والفيزياء والكيمياء الوزارية للصفوف 8-12 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
    "changed_at": "2026-12-14T08:21:23Z"
+  },
+  {
+   "agent_id": "agent-01M9TG4GNB6EAW15Z1FRSJ4XJM",
+   "name": "أوراق الوزارة: الصف 5",
+   "grade": null,
+   "subject": null,
+   "task": "يحوّل أوراق الوزارة للصف 5 لأوراق تفاعلية على اختباراتي.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T15:06:34Z"
+  },
+  {
+   "agent_id": "agent-01M9TG4HRB1BHVMTRFWH8WM93C",
+   "name": "أوراق الوزارة: الصف 8",
+   "grade": null,
+   "subject": null,
+   "task": "يحوّل أوراق الوزارة للصف 8 لأوراق تفاعلية على اختباراتي.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T15:07:50Z"
   },
   {
    "agent_id": "agent-01M9STC5EBEP67N9NQDC31FZNK",
@@ -116,7 +134,7 @@
    "subject": null,
    "task": "يراجع أوراق عربي الصف 5 على الموقع ويبلغ بالعيوب، بلا ما يكتب ولا يصلح.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T14:37:01Z"
+   "changed_at": "2026-12-14T15:03:39Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -125,7 +143,7 @@
    "subject": null,
    "task": "يطابق أوراق العربي للصفوف 5-12 على وثيقة 2026، صف بصف، ويبلغك قبل ما يبدل كل صف.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T14:37:07Z"
+   "changed_at": "2026-12-14T15:07:53Z"
   },
   {
    "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",

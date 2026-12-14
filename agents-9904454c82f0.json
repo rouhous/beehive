@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T21:59:38+04:00",
+ "updated_at": "2026-12-14T22:29:29+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:50Z"
+   "changed_at": "2026-12-14T18:28:31Z"
   },
   {
    "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يحوّل أوراق إسلامية الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:55:57Z"
+   "changed_at": "2026-12-14T18:29:03Z"
   },
   {
    "agent_id": "agent-01M9TSR9NCB4J1H1MDMFPB7F6T",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق إسلامية الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:06Z"
+   "changed_at": "2026-12-14T18:29:25Z"
   },
   {
    "agent_id": "agent-01M9TSJEXXBC4332EEG3RAD03Z",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "يحوّل أوراق اجتماعيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:48Z"
+   "changed_at": "2026-12-14T18:22:51Z"
   },
   {
    "agent_id": "agent-01M9TSJQ39QAD3RMVQ43E20GHF",
@@ -44,7 +44,7 @@
    "subject": null,
    "task": "يحوّل أوراق اجتماعيات الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:52:45Z"
+   "changed_at": "2026-12-14T18:29:24Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -53,7 +53,7 @@
    "subject": "عربي",
    "task": "Grade 6 Arabic + Islamic past papers interactive",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:39Z"
+   "changed_at": "2026-12-14T18:05:52Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -62,7 +62,7 @@
    "subject": "علوم",
    "task": "يكمّل تحويل أوراق الأحياء والفيزياء والكيمياء الوزارية للصفوف 8-12 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:46Z"
+   "changed_at": "2026-12-14T18:11:59Z"
   },
   {
    "agent_id": "agent-01M9TG4GNB6EAW15Z1FRSJ4XJM",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "يحوّل أوراق الوزارة للصف 5 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:19Z"
+   "changed_at": "2026-12-14T18:29:13Z"
   },
   {
    "agent_id": "agent-01M9TG4HRB1BHVMTRFWH8WM93C",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "يحوّل أوراق الوزارة للصف 8 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:50Z"
+   "changed_at": "2026-12-14T18:26:28Z"
   },
   {
    "agent_id": "agent-01M9TSJ05ZMF1GMSJXDJJ3SVHX",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "يحوّل أوراق رياضيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:24Z"
+   "changed_at": "2026-12-14T18:28:54Z"
   },
   {
    "agent_id": "agent-01M9TSJNBNRAK8PG1RPZA4RRC7",
@@ -98,7 +98,7 @@
    "subject": null,
    "task": "يحوّل أوراق رياضيات الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:25Z"
+   "changed_at": "2026-12-14T18:27:34Z"
   },
   {
    "agent_id": "agent-01M9TSJ14EZARXM06R4TF1NRSR",
@@ -107,7 +107,7 @@
    "subject": null,
    "task": "يحوّل أوراق علوم الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:49Z"
+   "changed_at": "2026-12-14T18:26:45Z"
   },
   {
    "agent_id": "agent-01M9TSJP7MRJXM27P4BZV30JRG",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "يحوّل أوراق علوم الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:54:25Z"
+   "changed_at": "2026-12-14T18:25:40Z"
   },
   {
    "agent_id": "agent-01M9TQSAKC42F711FYG1JA5RQ1",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "يبني أوراق الإنجليزي للصف 5 وتدريباتها على الموقع.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:44:32Z"
+   "changed_at": "2026-12-14T18:06:36Z"
   },
   {
    "agent_id": "agent-01M9TSJFV2WNZ82MEFVTY552WB",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يبني تدريب واختبارات وحدات لالإنجليزي الصف 6 على الموقع.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:33Z"
+   "changed_at": "2026-12-14T18:29:25Z"
   },
   {
    "agent_id": "agent-01M9TSTXF57GRQ4N1AM2RAJTYR",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يبني تدريب واختبارات وحدات لالإنجليزي الصف 7 على الموقع.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:07Z"
+   "changed_at": "2026-12-14T18:29:24Z"
   },
   {
    "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "يبني تدريب واختبارات وحدات لالصف 8 على الموقع.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:56:46Z"
+   "changed_at": "2026-12-14T18:08:01Z"
   },
   {
    "agent_id": "agent-01M9TQS8K5VSYH940J5NK5FKK6",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "يحوّل أوراق رياضيات الوزارة للصف 5 لأوراق تفاعلية.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:42:21Z"
+   "changed_at": "2026-12-14T18:09:39Z"
   },
   {
    "agent_id": "agent-01M9TQS9MMBQYK060QCGXBGNGM",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "يحوّل أوراق علوم الوزارة للصف 5 لأوراق تفاعلية.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:20:02Z"
+   "changed_at": "2026-12-14T18:24:34Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

@@ -1,6 +1,6 @@
 {
  "ok": true,
- "updated_at": "2026-12-14T11:56:43+04:00",
+ "updated_at": "2026-12-14T11:58:30+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -139,19 +139,19 @@
   },
   {
    "agent_id": "agent-01M9SRKTS0HFDYQYPT5B9CM3E9",
-   "name": "Rubric marks integrity fix (14 papers)",
+   "name": "تصليح علامات التصحيح في 14 ورقة",
    "grade": null,
    "subject": null,
-   "task": "My Exams papers conformed to the official ministry assessment documents",
+   "task": "يصلّح عيب في حساب العلامات: مجموع نقاط التصحيح كان يزيد على علامة السؤال في 14 ورقة حية.",
    "waiting_on": null,
    "changed_at": "2026-12-14T07:56:22Z"
   },
   {
    "agent_id": "agent-01M9SRFQJQ5P02ZTMZ05CSPQQP",
-   "name": "Maths figure caption fix (g5/g7)",
+   "name": "تصليح رقم الشكل في الرياضيات",
    "grade": null,
    "subject": "رياضيات",
-   "task": "Maths figure caption fix (g5/g7)",
+   "task": "يصلّح رقم الشكل المكرر في ست أوراق رياضيات للصفين 5 و7.",
    "waiting_on": null,
    "changed_at": "2026-12-14T07:56:35Z"
   },

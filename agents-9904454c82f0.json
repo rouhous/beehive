@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T19:07:59+04:00",
+ "updated_at": "2026-12-14T19:43:04+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-14T15:07:13Z"
+   "changed_at": "2026-12-14T15:37:15Z"
   },
   {
    "agent_id": "agent-01M9SPG8TNZ4GJS2A8JR2QZMTQ",
@@ -26,7 +26,16 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-14T15:05:18Z"
+   "changed_at": "2026-12-14T15:36:17Z"
+  },
+  {
+   "agent_id": "agent-01M9TJAJY97MSYTCRJCPVKCRMQ",
+   "name": "Read his last ChatGPT conversation",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T15:23:03Z"
   },
   {
    "agent_id": "agent-01M9STYBDHM78FDDFWWY01FGGJ",
@@ -53,7 +62,7 @@
    "subject": "عربي",
    "task": "Grade 6 Arabic + Islamic past papers interactive",
    "waiting_on": null,
-   "changed_at": "2026-12-14T15:06:46Z"
+   "changed_at": "2026-12-14T15:35:24Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -71,7 +80,7 @@
    "subject": null,
    "task": "يحوّل أوراق الوزارة للصف 5 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T15:06:34Z"
+   "changed_at": "2026-12-14T15:42:58Z"
   },
   {
    "agent_id": "agent-01M9TG4HRB1BHVMTRFWH8WM93C",
@@ -80,7 +89,7 @@
    "subject": null,
    "task": "يحوّل أوراق الوزارة للصف 8 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T15:07:50Z"
+   "changed_at": "2026-12-14T15:41:39Z"
   },
   {
    "agent_id": "agent-01M9STC5EBEP67N9NQDC31FZNK",
@@ -110,15 +119,6 @@
    "changed_at": "2026-12-14T09:42:22Z"
   },
   {
-   "agent_id": "agent-01M9S8GFS5YQGZ2CHHJ4RT4386",
-   "name": "تخزين GitHub ومقارنة Cloudflare",
-   "grade": null,
-   "subject": null,
-   "task": "يفرّغ تخزين Actions في GitHub ويجاوبك على المقارنة بين GitHub وCloudflare.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T10:42:11Z"
-  },
-  {
    "agent_id": "agent-01M9T7Z2P374JCZV77MR4NBD32",
    "name": "جدولي: تبويب جدول الامتحانات",
    "grade": null,
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يراجع أوراق عربي الصف 5 على الموقع ويبلغ بالعيوب، بلا ما يكتب ولا يصلح.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T15:03:39Z"
+   "changed_at": "2026-12-14T15:40:28Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يطابق أوراق العربي للصفوف 5-12 على وثيقة 2026، صف بصف، ويبلغك قبل ما يبدل كل صف.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T15:07:53Z"
+   "changed_at": "2026-12-14T15:42:56Z"
   },
   {
    "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",

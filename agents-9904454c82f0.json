@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T15:32:22+04:00",
+ "updated_at": "2026-12-14T16:03:21+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
    "waiting_on": null,
-   "changed_at": "2026-12-14T11:29:48Z"
+   "changed_at": "2026-12-14T11:46:44Z"
   },
   {
    "agent_id": "agent-01M9SPG8TNZ4GJS2A8JR2QZMTQ",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-14T10:06:36Z"
+   "changed_at": "2026-12-14T11:54:14Z"
   },
   {
    "agent_id": "agent-01M9STYBDHM78FDDFWWY01FGGJ",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "يقلّب على طريقة مجانية تحرّك فم الأفاتار مع الصوت المسجّل في فيديو الحلقة، بلا ما يتبدل الصوت.",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-14T11:31:15Z"
+   "changed_at": "2026-12-14T12:02:48Z"
   },
   {
    "agent_id": "agent-01M9QPX9DZ2Y1XPMGZKKMS3TYE",
@@ -89,7 +89,7 @@
    "subject": "عربي",
    "task": "يحول أوراق العربي القديمة لصفحات تفاعلية",
    "waiting_on": null,
-   "changed_at": "2026-12-14T08:23:24Z"
+   "changed_at": "2026-12-14T11:44:44Z"
   },
   {
    "agent_id": "agent-01M9QPWPS2MMCN1EXTPC1KAR01",
@@ -98,7 +98,7 @@
    "subject": "عربي",
    "task": "يحول أوراق العربي القديمة لصفحات تفاعلية",
    "waiting_on": null,
-   "changed_at": "2026-12-14T08:27:37Z"
+   "changed_at": "2026-12-14T11:50:35Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "يعدّل الامتحانات التجريبية على مواصفات ورقة الوزارة: الشكل وأنواع الأسئلة والتوزيع.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T09:35:40Z"
+   "changed_at": "2026-12-14T11:49:55Z"
   },
   {
    "agent_id": "agent-01M9QRB8AV6J63A5G09RR955QR",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "يطابق الصفوف 8-10 مع وثيقة التقويم",
    "waiting_on": null,
-   "changed_at": "2026-12-14T10:26:01Z"
+   "changed_at": "2026-12-14T11:48:41Z"
   },
   {
    "agent_id": "agent-01M97CZY7K657G0RGC72AEARMP",

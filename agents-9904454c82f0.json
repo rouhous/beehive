@@ -1,6 +1,105 @@
 {
- "updated_at": "2026-12-14T21:27:21+04:00",
+ "updated_at": "2026-12-14T21:57:54+04:00",
  "agents": [
+  {
+   "agent_id": "agent-01M9TSJFV2WNZ82MEFVTY552WB",
+   "name": "G6 English training and unit exams",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:57:33Z"
+  },
+  {
+   "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
+   "name": "G6 Islamic ministry papers",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:55:57Z"
+  },
+  {
+   "agent_id": "agent-01M9TSJ05ZMF1GMSJXDJJ3SVHX",
+   "name": "G6 maths ministry papers",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:57:24Z"
+  },
+  {
+   "agent_id": "agent-01M9TSJ14EZARXM06R4TF1NRSR",
+   "name": "G6 science ministry papers",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:57:49Z"
+  },
+  {
+   "agent_id": "agent-01M9TSJEXXBC4332EEG3RAD03Z",
+   "name": "G6 social studies ministry papers",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:57:48Z"
+  },
+  {
+   "agent_id": "agent-01M9TSTXF57GRQ4N1AM2RAJTYR",
+   "name": "G7 English training and unit exams",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:57:07Z"
+  },
+  {
+   "agent_id": "agent-01M9TSR9NCB4J1H1MDMFPB7F6T",
+   "name": "G7 Islamic ministry papers",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:57:06Z"
+  },
+  {
+   "agent_id": "agent-01M9TSJNBNRAK8PG1RPZA4RRC7",
+   "name": "G7 maths ministry papers",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:57:25Z"
+  },
+  {
+   "agent_id": "agent-01M9TSJP7MRJXM27P4BZV30JRG",
+   "name": "G7 science ministry papers",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:54:25Z"
+  },
+  {
+   "agent_id": "agent-01M9TSJQ39QAD3RMVQ43E20GHF",
+   "name": "G7 social studies ministry papers",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:52:45Z"
+  },
+  {
+   "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",
+   "name": "G8 training and unit exams",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:56:46Z"
+  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -8,7 +107,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:24:43Z"
+   "changed_at": "2026-12-14T17:57:50Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -17,7 +116,7 @@
    "subject": "عربي",
    "task": "Grade 6 Arabic + Islamic past papers interactive",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:24:38Z"
+   "changed_at": "2026-12-14T17:57:39Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -26,7 +125,7 @@
    "subject": "علوم",
    "task": "يكمّل تحويل أوراق الأحياء والفيزياء والكيمياء الوزارية للصفوف 8-12 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:13:39Z"
+   "changed_at": "2026-12-14T17:57:46Z"
   },
   {
    "agent_id": "agent-01M9TG4GNB6EAW15Z1FRSJ4XJM",
@@ -35,7 +134,7 @@
    "subject": null,
    "task": "يحوّل أوراق الوزارة للصف 5 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:25:38Z"
+   "changed_at": "2026-12-14T17:57:19Z"
   },
   {
    "agent_id": "agent-01M9TG4HRB1BHVMTRFWH8WM93C",
@@ -44,25 +143,7 @@
    "subject": null,
    "task": "يحوّل أوراق الوزارة للصف 8 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:23:47Z"
-  },
-  {
-   "agent_id": "agent-01M9STC5EBEP67N9NQDC31FZNK",
-   "name": "إعادة الحلقة 1 على ملاحظاتك",
-   "grade": null,
-   "subject": null,
-   "task": "يعاود الحلقة 1 والشورتين على ملاحظاتك.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T09:46:30Z"
-  },
-  {
-   "agent_id": "agent-01M9ST8D9XCR4RPXJKNBXQZG36",
-   "name": "إعادة موازنة الامتحانات التجريبية",
-   "grade": null,
-   "subject": null,
-   "task": "يعدّل الامتحانات التجريبية على مواصفات ورقة الوزارة: الشكل وأنواع الأسئلة والتوزيع.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T11:49:55Z"
+   "changed_at": "2026-12-14T17:57:50Z"
   },
   {
    "agent_id": "agent-01M9TQSAKC42F711FYG1JA5RQ1",
@@ -71,16 +152,7 @@
    "subject": null,
    "task": "يبني أوراق الإنجليزي للصف 5 وتدريباتها على الموقع.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:21:25Z"
-  },
-  {
-   "agent_id": "agent-01M9T7Z2P374JCZV77MR4NBD32",
-   "name": "جدولي: تبويب جدول الامتحانات",
-   "grade": null,
-   "subject": null,
-   "task": "يبني تبويب جدول الامتحانات في جدولي: تختار الصفوف في كل يوم، وتلاميذ كل صف يتنظمو وحدهم.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T13:36:25Z"
+   "changed_at": "2026-12-14T17:44:32Z"
   },
   {
    "agent_id": "agent-01M9TQS8K5VSYH940J5NK5FKK6",
@@ -89,16 +161,7 @@
    "subject": null,
    "task": "يحوّل أوراق رياضيات الوزارة للصف 5 لأوراق تفاعلية.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T17:25:31Z"
-  },
-  {
-   "agent_id": "agent-01M9TFG80XTNHECSVXMBYP7PJ3",
-   "name": "عربي 5: اختبارات قصيرة وتجريبيتان",
-   "grade": null,
-   "subject": null,
-   "task": "يراجع أوراق عربي الصف 5 على الموقع ويبلغ بالعيوب، بلا ما يكتب ولا يصلح.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T15:52:25Z"
+   "changed_at": "2026-12-14T17:42:21Z"
   },
   {
    "agent_id": "agent-01M9TQS9MMBQYK060QCGXBGNGM",
@@ -117,33 +180,6 @@
    "task": "يطابق أوراق العربي للصفوف 5-12 على وثيقة 2026، صف بصف، ويبلغك قبل ما يبدل كل صف.",
    "waiting_on": null,
    "changed_at": "2026-12-14T15:51:13Z"
-  },
-  {
-   "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",
-   "name": "مطابقة الوزارة: الصفوف 8-10",
-   "grade": null,
-   "subject": null,
-   "task": "يطابق الصفوف 8-10 مع وثيقة التقويم",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T16:34:06Z"
-  },
-  {
-   "agent_id": "agent-01M97CZY7K657G0RGC72AEARMP",
-   "name": "ملف ووزارة: الملف الفني والرسالة",
-   "grade": null,
-   "subject": null,
-   "task": "ملف تعريف ورسالة للوزارة جاهزين لمراجعتك",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01M9SGDF6D7DB14ZDRZ58PHRP4",
-   "name": "نور 2.9.31: أخطاء التحضير",
-   "grade": null,
-   "subject": null,
-   "task": "يصلّح الزوز أخطاء اللي طلعو في تجربة 2.9.31: الصف العاشر وحدة 1 درس 15، والصف التاسع Starter درس 9.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T07:06:35Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

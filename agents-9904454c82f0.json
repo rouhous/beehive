@@ -1,105 +1,6 @@
 {
- "updated_at": "2026-12-14T21:57:54+04:00",
+ "updated_at": "2026-12-14T21:59:38+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01M9TSJFV2WNZ82MEFVTY552WB",
-   "name": "G6 English training and unit exams",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:33Z"
-  },
-  {
-   "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
-   "name": "G6 Islamic ministry papers",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T17:55:57Z"
-  },
-  {
-   "agent_id": "agent-01M9TSJ05ZMF1GMSJXDJJ3SVHX",
-   "name": "G6 maths ministry papers",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:24Z"
-  },
-  {
-   "agent_id": "agent-01M9TSJ14EZARXM06R4TF1NRSR",
-   "name": "G6 science ministry papers",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:49Z"
-  },
-  {
-   "agent_id": "agent-01M9TSJEXXBC4332EEG3RAD03Z",
-   "name": "G6 social studies ministry papers",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:48Z"
-  },
-  {
-   "agent_id": "agent-01M9TSTXF57GRQ4N1AM2RAJTYR",
-   "name": "G7 English training and unit exams",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:07Z"
-  },
-  {
-   "agent_id": "agent-01M9TSR9NCB4J1H1MDMFPB7F6T",
-   "name": "G7 Islamic ministry papers",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:06Z"
-  },
-  {
-   "agent_id": "agent-01M9TSJNBNRAK8PG1RPZA4RRC7",
-   "name": "G7 maths ministry papers",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T17:57:25Z"
-  },
-  {
-   "agent_id": "agent-01M9TSJP7MRJXM27P4BZV30JRG",
-   "name": "G7 science ministry papers",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T17:54:25Z"
-  },
-  {
-   "agent_id": "agent-01M9TSJQ39QAD3RMVQ43E20GHF",
-   "name": "G7 social studies ministry papers",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T17:52:45Z"
-  },
-  {
-   "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",
-   "name": "G8 training and unit exams",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T17:56:46Z"
-  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -108,6 +9,42 @@
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
    "changed_at": "2026-12-14T17:57:50Z"
+  },
+  {
+   "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
+   "name": "أوراق إسلامية الوزارية: الصف 6",
+   "grade": null,
+   "subject": null,
+   "task": "يحوّل أوراق إسلامية الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:55:57Z"
+  },
+  {
+   "agent_id": "agent-01M9TSR9NCB4J1H1MDMFPB7F6T",
+   "name": "أوراق إسلامية الوزارية: الصف 7",
+   "grade": null,
+   "subject": null,
+   "task": "يحوّل أوراق إسلامية الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:57:06Z"
+  },
+  {
+   "agent_id": "agent-01M9TSJEXXBC4332EEG3RAD03Z",
+   "name": "أوراق اجتماعيات الوزارية: الصف 6",
+   "grade": null,
+   "subject": null,
+   "task": "يحوّل أوراق اجتماعيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:57:48Z"
+  },
+  {
+   "agent_id": "agent-01M9TSJQ39QAD3RMVQ43E20GHF",
+   "name": "أوراق اجتماعيات الوزارية: الصف 7",
+   "grade": null,
+   "subject": null,
+   "task": "يحوّل أوراق اجتماعيات الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:52:45Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -146,6 +83,42 @@
    "changed_at": "2026-12-14T17:57:50Z"
   },
   {
+   "agent_id": "agent-01M9TSJ05ZMF1GMSJXDJJ3SVHX",
+   "name": "أوراق رياضيات الوزارية: الصف 6",
+   "grade": null,
+   "subject": null,
+   "task": "يحوّل أوراق رياضيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:57:24Z"
+  },
+  {
+   "agent_id": "agent-01M9TSJNBNRAK8PG1RPZA4RRC7",
+   "name": "أوراق رياضيات الوزارية: الصف 7",
+   "grade": null,
+   "subject": null,
+   "task": "يحوّل أوراق رياضيات الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:57:25Z"
+  },
+  {
+   "agent_id": "agent-01M9TSJ14EZARXM06R4TF1NRSR",
+   "name": "أوراق علوم الوزارية: الصف 6",
+   "grade": null,
+   "subject": null,
+   "task": "يحوّل أوراق علوم الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:57:49Z"
+  },
+  {
+   "agent_id": "agent-01M9TSJP7MRJXM27P4BZV30JRG",
+   "name": "أوراق علوم الوزارية: الصف 7",
+   "grade": null,
+   "subject": null,
+   "task": "يحوّل أوراق علوم الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:54:25Z"
+  },
+  {
    "agent_id": "agent-01M9TQSAKC42F711FYG1JA5RQ1",
    "name": "إنجليزي 5: أوراق وتدريب",
    "grade": null,
@@ -153,6 +126,33 @@
    "task": "يبني أوراق الإنجليزي للصف 5 وتدريباتها على الموقع.",
    "waiting_on": null,
    "changed_at": "2026-12-14T17:44:32Z"
+  },
+  {
+   "agent_id": "agent-01M9TSJFV2WNZ82MEFVTY552WB",
+   "name": "الإنجليزي الصف 6: تدريب واختبارات وحدات",
+   "grade": null,
+   "subject": null,
+   "task": "يبني تدريب واختبارات وحدات لالإنجليزي الصف 6 على الموقع.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:57:33Z"
+  },
+  {
+   "agent_id": "agent-01M9TSTXF57GRQ4N1AM2RAJTYR",
+   "name": "الإنجليزي الصف 7: تدريب واختبارات وحدات",
+   "grade": null,
+   "subject": null,
+   "task": "يبني تدريب واختبارات وحدات لالإنجليزي الصف 7 على الموقع.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:57:07Z"
+  },
+  {
+   "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",
+   "name": "الصف 8: تدريب واختبارات وحدات",
+   "grade": null,
+   "subject": null,
+   "task": "يبني تدريب واختبارات وحدات لالصف 8 على الموقع.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:56:46Z"
   },
   {
    "agent_id": "agent-01M9TQS8K5VSYH940J5NK5FKK6",

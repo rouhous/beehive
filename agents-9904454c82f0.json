@@ -1,33 +1,6 @@
 {
- "updated_at": "2026-12-14T21:25:43+04:00",
+ "updated_at": "2026-12-14T21:27:21+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01M9TQSAKC42F711FYG1JA5RQ1",
-   "name": "G5 English papers and training",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T17:21:25Z"
-  },
-  {
-   "agent_id": "agent-01M9TQS8K5VSYH940J5NK5FKK6",
-   "name": "G5 maths ministry papers",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T17:25:31Z"
-  },
-  {
-   "agent_id": "agent-01M9TQS9MMBQYK060QCGXBGNGM",
-   "name": "G5 science ministry papers",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T17:20:02Z"
-  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -92,6 +65,15 @@
    "changed_at": "2026-12-14T11:49:55Z"
   },
   {
+   "agent_id": "agent-01M9TQSAKC42F711FYG1JA5RQ1",
+   "name": "إنجليزي 5: أوراق وتدريب",
+   "grade": null,
+   "subject": null,
+   "task": "يبني أوراق الإنجليزي للصف 5 وتدريباتها على الموقع.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:21:25Z"
+  },
+  {
    "agent_id": "agent-01M9T7Z2P374JCZV77MR4NBD32",
    "name": "جدولي: تبويب جدول الامتحانات",
    "grade": null,
@@ -101,6 +83,15 @@
    "changed_at": "2026-12-14T13:36:25Z"
   },
   {
+   "agent_id": "agent-01M9TQS8K5VSYH940J5NK5FKK6",
+   "name": "رياضيات 5: أوراق الوزارة",
+   "grade": null,
+   "subject": null,
+   "task": "يحوّل أوراق رياضيات الوزارة للصف 5 لأوراق تفاعلية.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:25:31Z"
+  },
+  {
    "agent_id": "agent-01M9TFG80XTNHECSVXMBYP7PJ3",
    "name": "عربي 5: اختبارات قصيرة وتجريبيتان",
    "grade": null,
@@ -108,6 +99,15 @@
    "task": "يراجع أوراق عربي الصف 5 على الموقع ويبلغ بالعيوب، بلا ما يكتب ولا يصلح.",
    "waiting_on": null,
    "changed_at": "2026-12-14T15:52:25Z"
+  },
+  {
+   "agent_id": "agent-01M9TQS9MMBQYK060QCGXBGNGM",
+   "name": "علوم 5: أوراق الوزارة",
+   "grade": null,
+   "subject": null,
+   "task": "يحوّل أوراق علوم الوزارة للصف 5 لأوراق تفاعلية.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T17:20:02Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

@@ -1,15 +1,6 @@
 {
- "updated_at": "2026-12-15T00:22:01+04:00",
+ "updated_at": "2026-12-15T00:23:37+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01M9V2PRQRMTE11Q8CP4QGFVCZ",
-   "name": "Episode 1: finish lip-sync cuts and composite",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T20:20:45Z"
-  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -135,6 +126,15 @@
    "task": "يبني تدريب واختبارات وحدات لالإنجليزي الصف 7 على الموقع.",
    "waiting_on": null,
    "changed_at": "2026-12-14T20:16:04Z"
+  },
+  {
+   "agent_id": "agent-01M9V2PRQRMTE11Q8CP4QGFVCZ",
+   "name": "الحلقة 1: كمّل قطع الفم والتركيب",
+   "grade": null,
+   "subject": null,
+   "task": "يكمّل قطع حركة الفم لباقي الحلقة ويركّبها في فيديو واحد.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T20:20:45Z"
   },
   {
    "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",

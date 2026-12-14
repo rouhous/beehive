@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T19:43:04+04:00",
+ "updated_at": "2026-12-14T19:44:42+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
@@ -27,15 +27,6 @@
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
    "changed_at": "2026-12-14T15:36:17Z"
-  },
-  {
-   "agent_id": "agent-01M9TJAJY97MSYTCRJCPVKCRMQ",
-   "name": "Read his last ChatGPT conversation",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T15:23:03Z"
   },
   {
    "agent_id": "agent-01M9STYBDHM78FDDFWWY01FGGJ",
@@ -135,6 +126,15 @@
    "task": "يراجع أوراق عربي الصف 5 على الموقع ويبلغ بالعيوب، بلا ما يكتب ولا يصلح.",
    "waiting_on": null,
    "changed_at": "2026-12-14T15:40:28Z"
+  },
+  {
+   "agent_id": "agent-01M9TJAJY97MSYTCRJCPVKCRMQ",
+   "name": "قراءة آخر محادثة في ChatGPT",
+   "grade": null,
+   "subject": null,
+   "task": "يقرا آخر محادثة ليك في ChatGPT ويجيب شنوة فيها.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T15:23:03Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

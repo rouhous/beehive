@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T22:55:13+04:00",
+ "updated_at": "2026-12-15T23:26:09+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W76CPMSP0F12GTTT9MP8GC",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T18:41:11Z"
+   "changed_at": "2026-12-15T19:18:14Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -128,15 +128,6 @@
    "changed_at": "2026-12-15T15:56:24Z"
   },
   {
-   "agent_id": "agent-01M9XFW90ECJABFN0S8H4JM8X9",
-   "name": "دفتر المدرسة: تسليم المشروع لشات جي بي تي",
-   "grade": null,
-   "subject": null,
-   "task": "يسلّم مشروع دفتر المدرسة في آخر محادثة ليك في ChatGPT، ويرسل لك الرابط.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T18:45:10Z"
-  },
-  {
    "agent_id": "agent-01M9X9N6WD9RFRMS4T27ZZ6HC0",
    "name": "دفتر المدرسة: روابط التطبيق",
    "grade": null,
@@ -153,6 +144,15 @@
    "task": "يصلّح تسجيل الدخول بجوجل في تطبيق دفتر المدرسة.",
    "waiting_on": null,
    "changed_at": "2026-12-15T15:02:26Z"
+  },
+  {
+   "agent_id": "agent-01M9XJHBM976ZD9YZ07GDS74ZB",
+   "name": "رحلتي: الحل من محادثات ChatGPT",
+   "grade": null,
+   "subject": null,
+   "task": "يقرا آخر محادثاتك في ChatGPT على رحلتي ويجيب شنوة الحل اللي فيه.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T19:25:47Z"
   },
   {
    "agent_id": "agent-01M9X1QDG3Q92QGX2MQ9E1YF5K",

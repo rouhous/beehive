@@ -122,5 +122,13 @@
  "Google payments verification check": {
   "name": "جوجل: التحقق من الدفع",
   "task": "يتحقق من حالة التحقق في Google Payments ويبلغ شنوة ناقص."
+ },
+ "Image review grades 9-12": {
+  "name": "مراجعة صور الصفوف 9-12",
+  "task": "يراجع صور أوراق الصفوف 9-12 ويتأكد منها وحدة وحدة."
+ },
+ "Image inventory My Exams": {
+  "name": "جرد صور My Exams",
+  "task": "يعمل جرد لكل صور My Exams ويحدد الناقص."
  }
 }

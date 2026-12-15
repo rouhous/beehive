@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T08:03:05+04:00",
+ "updated_at": "2026-12-15T08:33:55+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9VRPEAG17JNB37WG6S7FXQD",
@@ -17,7 +17,16 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T03:49:46Z"
+   "changed_at": "2026-12-15T04:33:02Z"
+  },
+  {
+   "agent_id": "agent-01M9VYKMR3Q1KBQWY44TN5C5DF",
+   "name": "school notebook Google login failing",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T04:24:40Z"
   },
   {
    "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
@@ -53,7 +62,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T03:27:19Z"
+   "changed_at": "2026-12-15T04:27:58Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -80,7 +89,7 @@
    "subject": null,
    "task": "يحوّل أوراق رياضيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T03:50:02Z"
+   "changed_at": "2026-12-15T04:33:47Z"
   },
   {
    "agent_id": "agent-01M9TSJ14EZARXM06R4TF1NRSR",
@@ -125,7 +134,7 @@
    "subject": null,
    "task": "يبني نسخة الدفتر بالإعلانات الحقيقية ويبعثها لتجربتك.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T03:56:21Z"
+   "changed_at": "2026-12-15T04:19:32Z"
   },
   {
    "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",

@@ -1,14 +1,50 @@
 {
- "updated_at": "2026-12-15T06:32:28+04:00",
+ "updated_at": "2026-12-15T07:02:30+04:00",
  "agents": [
   {
-   "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
-   "name": "My Exams: متابعة البناء",
+   "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
+   "name": "G6 Arabic + Islamic interactive papers",
    "grade": null,
    "subject": null,
-   "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
+   "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:29:06Z"
+   "changed_at": "2026-12-15T02:26:31Z"
+  },
+  {
+   "agent_id": "agent-01M9VRPEAG17JNB37WG6S7FXQD",
+   "name": "My Exams ad placements",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T02:58:30Z"
+  },
+  {
+   "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
+   "name": "My Exams continuation",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T02:58:24Z"
+  },
+  {
+   "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",
+   "name": "Noor marketing pricing standing",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": null
+  },
+  {
+   "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
+   "name": "Science ministry papers (continuation)",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T20:38:20Z"
   },
   {
    "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
@@ -38,24 +74,6 @@
    "changed_at": "2026-12-15T02:27:47Z"
   },
   {
-   "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
-   "name": "أوراق الصف 6: عربي وإسلامية تفاعلية",
-   "grade": "6",
-   "subject": "عربي",
-   "task": "Grade 6 Arabic + Islamic past papers interactive",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T02:26:31Z"
-  },
-  {
-   "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
-   "name": "أوراق العلوم الوزارية (متابعة)",
-   "grade": null,
-   "subject": "علوم",
-   "task": "يكمّل تحويل أوراق الأحياء والفيزياء والكيمياء الوزارية للصفوف 8-12 لأوراق تفاعلية على اختباراتي.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T20:38:20Z"
-  },
-  {
    "agent_id": "agent-01M9TG4GNB6EAW15Z1FRSJ4XJM",
    "name": "أوراق الوزارة: الصف 5",
    "grade": null,
@@ -71,7 +89,7 @@
    "subject": null,
    "task": "يحوّل أوراق رياضيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:09:28Z"
+   "changed_at": "2026-12-15T02:42:44Z"
   },
   {
    "agent_id": "agent-01M9TSJ14EZARXM06R4TF1NRSR",
@@ -89,7 +107,7 @@
    "subject": null,
    "task": "يبني تدريب واختبارات وحدات لالإنجليزي الصف 6 على الموقع.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:30:48Z"
+   "changed_at": "2026-12-15T02:56:01Z"
   },
   {
    "agent_id": "agent-01M9TSTXF57GRQ4N1AM2RAJTYR",
@@ -107,7 +125,7 @@
    "subject": null,
    "task": "يكمّل قطع حركة الفم لباقي الحلقة ويركّبها في فيديو واحد.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T00:19:03Z"
+   "changed_at": "2026-12-15T02:47:50Z"
   },
   {
    "agent_id": "agent-01M9VNKXV64GST3T7N4HBYMSGG",
@@ -117,15 +135,6 @@
    "task": "يبني نسخة الدفتر بالإعلانات الحقيقية ويبعثها لتجربتك.",
    "waiting_on": null,
    "changed_at": "2026-12-15T01:43:11Z"
-  },
-  {
-   "agent_id": "agent-01M9VMJ7TH2WX9X1RNMPGTHQD3",
-   "name": "الدفتر: مراجعة AdMob",
-   "grade": null,
-   "subject": null,
-   "task": "يتابع مراجعة AdMob لتطبيق الدفتر ويجيب النتيجة.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T01:21:32Z"
   },
   {
    "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",
@@ -162,15 +171,6 @@
    "task": "يطابق أوراق العربي للصفوف 5-12 على وثيقة 2026، صف بصف، ويبلغك قبل ما يبدل كل صف.",
    "waiting_on": null,
    "changed_at": "2026-12-14T20:14:13Z"
-  },
-  {
-   "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",
-   "name": "نور: خطة التسويق والأسعار",
-   "grade": null,
-   "subject": null,
-   "task": "يتابع خطة التسويق والأسعار لإضافة نور",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
   }
  ]
 }

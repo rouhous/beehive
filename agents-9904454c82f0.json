@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T17:18:28+04:00",
+ "updated_at": "2026-12-15T17:47:30+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W1CYE78X0VY8WWJP8C0WRY",
@@ -9,6 +9,15 @@
    "task": "يصلّح الدرس التفاعلي اللي ما يظهرش في نسخة 2.9.35.",
    "waiting_on": null,
    "changed_at": "2026-12-15T05:51:37Z"
+  },
+  {
+   "agent_id": "agent-01M9WYGGXJT7HGGKS54RCDNT6X",
+   "name": "Image review grades 9-12",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T13:42:57Z"
   },
   {
    "agent_id": "agent-01M9VRPEAG17JNB37WG6S7FXQD",
@@ -35,7 +44,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T13:16:38Z"
+   "changed_at": "2026-12-15T13:45:21Z"
   },
   {
    "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
@@ -161,7 +170,7 @@
    "subject": null,
    "task": "يصلّح وضع الدراسة في تطبيق جاهز للاختبارات كي يبقى في كل الصفحات.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T13:16:34Z"
+   "changed_at": "2026-12-15T13:43:41Z"
   },
   {
    "agent_id": "agent-01M9WVV5R3AX6F9TB2KXQP9NMY",
@@ -170,7 +179,7 @@
    "subject": null,
    "task": "يتحقق من حالة التحقق في Google Payments ويبلغ شنوة ناقص.",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-15T13:16:22Z"
+   "changed_at": "2026-12-15T13:26:30Z"
   },
   {
    "agent_id": "agent-01M9VYKMR3Q1KBQWY44TN5C5DF",

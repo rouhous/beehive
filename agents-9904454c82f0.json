@@ -1,15 +1,6 @@
 {
- "updated_at": "2026-12-15T18:18:26+04:00",
+ "updated_at": "2026-12-15T18:20:02+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01M9WZYRPYDSS0W6X8RRR9ZHXR",
-   "name": "Image inventory My Exams",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T14:10:15Z"
-  },
   {
    "agent_id": "agent-01M9W76CPMSP0F12GTTT9MP8GC",
    "name": "My Exams: النشر واقف",
@@ -135,6 +126,15 @@
    "task": "يصلّح وضع الدراسة في تطبيق جاهز للاختبارات كي يبقى في كل الصفحات.",
    "waiting_on": null,
    "changed_at": "2026-12-15T13:43:41Z"
+  },
+  {
+   "agent_id": "agent-01M9WZYRPYDSS0W6X8RRR9ZHXR",
+   "name": "جرد صور My Exams",
+   "grade": null,
+   "subject": null,
+   "task": "يعمل جرد لكل صور My Exams ويحدد الناقص.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T14:10:15Z"
   },
   {
    "agent_id": "agent-01M9WVV5R3AX6F9TB2KXQP9NMY",

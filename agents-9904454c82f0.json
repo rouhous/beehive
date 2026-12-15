@@ -1,6 +1,15 @@
 {
- "updated_at": "2026-12-15T06:03:47+04:00",
+ "updated_at": "2026-12-15T06:30:52+04:00",
  "agents": [
+  {
+   "agent_id": "agent-01M9VQF8H5ATT6TG1X01X48ST7",
+   "name": "English app size + server-update plan",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T02:12:16Z"
+  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -8,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-15T01:56:21Z"
+   "changed_at": "2026-12-15T02:29:06Z"
   },
   {
    "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
@@ -26,7 +35,7 @@
    "subject": null,
    "task": "يحوّل أوراق إسلامية الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:02:07Z"
+   "changed_at": "2026-12-15T02:11:05Z"
   },
   {
    "agent_id": "agent-01M9TSJEXXBC4332EEG3RAD03Z",
@@ -35,7 +44,7 @@
    "subject": null,
    "task": "يحوّل أوراق اجتماعيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T22:41:37Z"
+   "changed_at": "2026-12-15T02:27:47Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -44,7 +53,7 @@
    "subject": "عربي",
    "task": "Grade 6 Arabic + Islamic past papers interactive",
    "waiting_on": null,
-   "changed_at": "2026-12-15T01:25:46Z"
+   "changed_at": "2026-12-15T02:26:31Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -71,7 +80,7 @@
    "subject": null,
    "task": "يحوّل أوراق رياضيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T01:37:57Z"
+   "changed_at": "2026-12-15T02:09:28Z"
   },
   {
    "agent_id": "agent-01M9TSJ14EZARXM06R4TF1NRSR",
@@ -80,7 +89,7 @@
    "subject": null,
    "task": "يحوّل أوراق علوم الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T22:28:36Z"
+   "changed_at": "2026-12-15T02:15:48Z"
   },
   {
    "agent_id": "agent-01M9TSJFV2WNZ82MEFVTY552WB",
@@ -89,7 +98,7 @@
    "subject": null,
    "task": "يبني تدريب واختبارات وحدات لالإنجليزي الصف 6 على الموقع.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T20:14:17Z"
+   "changed_at": "2026-12-15T02:30:48Z"
   },
   {
    "agent_id": "agent-01M9TSTXF57GRQ4N1AM2RAJTYR",
@@ -134,7 +143,7 @@
    "subject": null,
    "task": "يبني تدريب واختبارات وحدات لالصف 8 على الموقع.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T20:14:09Z"
+   "changed_at": "2026-12-15T02:28:04Z"
   },
   {
    "agent_id": "agent-01M9VN5H1036G3FE3X9SHEYF30",

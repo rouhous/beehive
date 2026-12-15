@@ -110,5 +110,9 @@
  "My Exams deploy pipeline broken": {
   "name": "My Exams: النشر واقف",
   "task": "يصلّح مسار النشر في My Exams اللي تعطّل."
+ },
+ "Samsung Seller Portal": {
+  "name": "متجر سامسونج: حساب المطوّر",
+  "task": "يعمل حساب مطوّر في Samsung Seller Portal لنشر التطبيقات."
  }
 }

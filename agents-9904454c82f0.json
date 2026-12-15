@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T09:35:33+04:00",
+ "updated_at": "2026-12-15T10:06:13+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W1CYE78X0VY8WWJP8C0WRY",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يصلّح الدرس التفاعلي اللي ما يظهرش في نسخة 2.9.35.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T05:35:28Z"
+   "changed_at": "2026-12-15T05:51:37Z"
   },
   {
    "agent_id": "agent-01M9VRPEAG17JNB37WG6S7FXQD",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T05:22:31Z"
+   "changed_at": "2026-12-15T06:05:52Z"
   },
   {
    "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
@@ -44,7 +44,7 @@
    "subject": null,
    "task": "يحوّل أوراق إسلامية الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T05:01:13Z"
+   "changed_at": "2026-12-15T06:03:39Z"
   },
   {
    "agent_id": "agent-01M9TSJEXXBC4332EEG3RAD03Z",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "يحوّل أوراق اجتماعيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T05:35:31Z"
+   "changed_at": "2026-12-15T05:36:35Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T05:28:49Z"
+   "changed_at": "2026-12-15T05:46:39Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "يحوّل أوراق رياضيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T05:35:30Z"
+   "changed_at": "2026-12-15T06:05:27Z"
   },
   {
    "agent_id": "agent-01M9TSJ14EZARXM06R4TF1NRSR",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يبني نسخة الدفتر بالإعلانات الحقيقية ويبعثها لتجربتك.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T05:16:58Z"
+   "changed_at": "2026-12-15T06:03:34Z"
   },
   {
    "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",
@@ -189,15 +189,6 @@
    "task": "يكمل خطة التسويق والأسعار لجاهز لِنور.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
-  },
-  {
-   "agent_id": "agent-01M9W0HYQ3H9DS1EDQ319YXZCX",
-   "name": "نور: وصف المتجر بالعربي",
-   "grade": null,
-   "subject": null,
-   "task": "يكتب وصف المتجر بالعربي لإضافة جاهز لِنور.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T05:05:49Z"
   }
  ]
 }

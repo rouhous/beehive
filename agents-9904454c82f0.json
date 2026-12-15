@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T11:07:46+04:00",
+ "updated_at": "2026-12-15T11:09:22+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W1CYE78X0VY8WWJP8C0WRY",
@@ -11,24 +11,6 @@
    "changed_at": "2026-12-15T05:51:37Z"
   },
   {
-   "agent_id": "agent-01M9W77408G5R9HEFFAX2F3DE5",
-   "name": "G11 English skills paper (remaining)",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T06:58:24Z"
-  },
-  {
-   "agent_id": "agent-01M9W76CPMSP0F12GTTT9MP8GC",
-   "name": "My Exams deploy pipeline broken",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T07:04:34Z"
-  },
-  {
    "agent_id": "agent-01M9VRPEAG17JNB37WG6S7FXQD",
    "name": "My Exams: أماكن الإعلانات",
    "grade": null,
@@ -36,6 +18,15 @@
    "task": "يحدد أماكن الإعلانات في صفحات My Exams ويجهزها.",
    "waiting_on": null,
    "changed_at": "2026-12-15T07:01:37Z"
+  },
+  {
+   "agent_id": "agent-01M9W76CPMSP0F12GTTT9MP8GC",
+   "name": "My Exams: النشر واقف",
+   "grade": null,
+   "subject": null,
+   "task": "يصلّح مسار النشر في My Exams اللي تعطّل.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T07:04:34Z"
   },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -117,6 +108,15 @@
    "task": "يحوّل أوراق علوم الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
    "changed_at": "2026-12-15T05:04:09Z"
+  },
+  {
+   "agent_id": "agent-01M9W77408G5R9HEFFAX2F3DE5",
+   "name": "إنجليزي 11: ورقة المهارات الباقية",
+   "grade": null,
+   "subject": null,
+   "task": "يكمّل ورقة مهارات الإنجليزي للصف 11.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T06:58:24Z"
   },
   {
    "agent_id": "agent-01M9TSJFV2WNZ82MEFVTY552WB",

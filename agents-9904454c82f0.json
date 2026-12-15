@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T08:33:55+04:00",
+ "updated_at": "2026-12-15T08:35:31+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9VRPEAG17JNB37WG6S7FXQD",
@@ -18,15 +18,6 @@
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
    "changed_at": "2026-12-15T04:33:02Z"
-  },
-  {
-   "agent_id": "agent-01M9VYKMR3Q1KBQWY44TN5C5DF",
-   "name": "school notebook Google login failing",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T04:24:40Z"
   },
   {
    "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
@@ -153,6 +144,15 @@
    "task": "يشوف حجم تطبيق الإنجليزي ويخطط لتحديث من السيرفر بدل نسخة جديدة.",
    "waiting_on": null,
    "changed_at": "2026-12-15T02:12:16Z"
+  },
+  {
+   "agent_id": "agent-01M9VYKMR3Q1KBQWY44TN5C5DF",
+   "name": "دفتر المدرسة: مشكل الدخول بجوجل",
+   "grade": null,
+   "subject": null,
+   "task": "يصلّح تسجيل الدخول بجوجل في تطبيق دفتر المدرسة.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T04:24:40Z"
   },
   {
    "agent_id": "agent-01M9VN5H1036G3FE3X9SHEYF30",

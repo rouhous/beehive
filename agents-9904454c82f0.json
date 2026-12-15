@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T23:26:09+04:00",
+ "updated_at": "2026-12-15T23:56:35+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W76CPMSP0F12GTTT9MP8GC",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T19:18:14Z"
+   "changed_at": "2026-12-15T19:38:57Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -98,7 +98,7 @@
    "subject": null,
    "task": "يبني نسخة الدفتر بالإعلانات الحقيقية ويبعثها لتجربتك.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T18:52:26Z"
+   "changed_at": "2026-12-15T19:31:48Z"
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -107,7 +107,7 @@
    "subject": null,
    "task": "يصلّح الصفحة البيضاء اللي تطلع في تطبيق الإنجليزي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T16:59:01Z"
+   "changed_at": "2026-12-15T19:30:30Z"
   },
   {
    "agent_id": "agent-01M9WPCMFV096ZY05EFXAG065R",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "يقرا آخر محادثاتك في ChatGPT على رحلتي ويجيب شنوة الحل اللي فيه.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T19:25:47Z"
+   "changed_at": "2026-12-15T19:26:27Z"
   },
   {
    "agent_id": "agent-01M9X1QDG3Q92QGX2MQ9E1YF5K",

@@ -154,5 +154,9 @@
  "My-Exams android-app inspection": {
   "name": "My Exams: فحص مجلد التطبيق",
   "task": "يفحص مجلد التطبيق في مستودع My Exams ويقول شنوة فيه، بلا ما يبدل شي."
+ },
+ "ChatGPT handoff: school notebook project": {
+  "name": "دفتر المدرسة: تسليم المشروع لشات جي بي تي",
+  "task": "يسلّم مشروع دفتر المدرسة في آخر محادثة ليك في ChatGPT، ويرسل لك الرابط."
  }
 }

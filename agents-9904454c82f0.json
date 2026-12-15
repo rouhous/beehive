@@ -1,24 +1,6 @@
 {
- "updated_at": "2026-12-15T06:02:10+04:00",
+ "updated_at": "2026-12-15T06:03:47+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01M9VNKXV64GST3T7N4HBYMSGG",
-   "name": "Daftar ads build",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T01:43:11Z"
-  },
-  {
-   "agent_id": "agent-01M9VN5H1036G3FE3X9SHEYF30",
-   "name": "Jahez privacy policy for ads",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T01:38:49Z"
-  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -128,6 +110,15 @@
    "changed_at": "2026-12-15T00:19:03Z"
   },
   {
+   "agent_id": "agent-01M9VNKXV64GST3T7N4HBYMSGG",
+   "name": "الدفتر: بناء نسخة الإعلانات",
+   "grade": null,
+   "subject": null,
+   "task": "يبني نسخة الدفتر بالإعلانات الحقيقية ويبعثها لتجربتك.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T01:43:11Z"
+  },
+  {
    "agent_id": "agent-01M9VMJ7TH2WX9X1RNMPGTHQD3",
    "name": "الدفتر: مراجعة AdMob",
    "grade": null,
@@ -144,6 +135,15 @@
    "task": "يبني تدريب واختبارات وحدات لالصف 8 على الموقع.",
    "waiting_on": null,
    "changed_at": "2026-12-14T20:14:09Z"
+  },
+  {
+   "agent_id": "agent-01M9VN5H1036G3FE3X9SHEYF30",
+   "name": "سياسة الخصوصية لإعلانات جاهز",
+   "grade": null,
+   "subject": null,
+   "task": "يحدّث سياسة الخصوصية لأجل الإعلانات وينشرها.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T01:38:49Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

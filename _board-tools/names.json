@@ -130,5 +130,9 @@
  "Image inventory My Exams": {
   "name": "جرد صور My Exams",
   "task": "يعمل جرد لكل صور My Exams ويحدد الناقص."
+ },
+ "Uptodown uploads": {
+  "name": "رفع على Uptodown",
+  "task": "يرفع التطبيقات على Uptodown ويتابع القبول."
  }
 }

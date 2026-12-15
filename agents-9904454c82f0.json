@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T18:20:02+04:00",
+ "updated_at": "2026-12-15T18:49:02+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W76CPMSP0F12GTTT9MP8GC",
@@ -17,7 +17,16 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T14:11:13Z"
+   "changed_at": "2026-12-15T14:39:50Z"
+  },
+  {
+   "agent_id": "agent-01M9X1QDG3Q92QGX2MQ9E1YF5K",
+   "name": "Uptodown uploads",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T14:48:58Z"
   },
   {
    "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
@@ -35,7 +44,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T11:48:09Z"
+   "changed_at": "2026-12-15T14:48:54Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -98,7 +107,7 @@
    "subject": null,
    "task": "يكمّل قطع حركة الفم لباقي الحلقة ويركّبها في فيديو واحد.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T08:25:30Z"
+   "changed_at": "2026-12-15T14:29:49Z"
   },
   {
    "agent_id": "agent-01M9VNKXV64GST3T7N4HBYMSGG",
@@ -107,7 +116,7 @@
    "subject": null,
    "task": "يبني نسخة الدفتر بالإعلانات الحقيقية ويبعثها لتجربتك.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T12:09:49Z"
+   "changed_at": "2026-12-15T14:43:20Z"
   },
   {
    "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",
@@ -152,7 +161,7 @@
    "subject": null,
    "task": "يصلّح تسجيل الدخول بجوجل في تطبيق دفتر المدرسة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T12:11:50Z"
+   "changed_at": "2026-12-15T14:37:56Z"
   },
   {
    "agent_id": "agent-01M9WYGGXJT7HGGKS54RCDNT6X",

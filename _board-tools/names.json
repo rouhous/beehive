@@ -114,5 +114,9 @@
  "Samsung Seller Portal": {
   "name": "متجر سامسونج: حساب المطوّر",
   "task": "يعمل حساب مطوّر في Samsung Seller Portal لنشر التطبيقات."
+ },
+ "Jahez Exams Academic Mode across Android navigation": {
+  "name": "جاهز للاختبارات: وضع الدراسة في أندرويد",
+  "task": "يصلّح وضع الدراسة في تطبيق جاهز للاختبارات كي يبقى في كل الصفحات."
  }
 }

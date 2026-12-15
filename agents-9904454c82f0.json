@@ -1,15 +1,6 @@
 {
- "updated_at": "2026-12-15T06:30:52+04:00",
+ "updated_at": "2026-12-15T06:32:28+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01M9VQF8H5ATT6TG1X01X48ST7",
-   "name": "English app size + server-update plan",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T02:12:16Z"
-  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -144,6 +135,15 @@
    "task": "يبني تدريب واختبارات وحدات لالصف 8 على الموقع.",
    "waiting_on": null,
    "changed_at": "2026-12-15T02:28:04Z"
+  },
+  {
+   "agent_id": "agent-01M9VQF8H5ATT6TG1X01X48ST7",
+   "name": "تطبيق الإنجليزي: الحجم وخطة التحديث",
+   "grade": null,
+   "subject": null,
+   "task": "يشوف حجم تطبيق الإنجليزي ويخطط لتحديث من السيرفر بدل نسخة جديدة.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T02:12:16Z"
   },
   {
    "agent_id": "agent-01M9VN5H1036G3FE3X9SHEYF30",

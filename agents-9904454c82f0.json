@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T21:53:44+04:00",
+ "updated_at": "2026-12-15T21:54:01+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W76CPMSP0F12GTTT9MP8GC",
@@ -11,6 +11,15 @@
    "changed_at": "2026-12-15T07:04:34Z"
   },
   {
+   "agent_id": "agent-01M9XCD9VJHAZXK3ZEZTG4AGC6",
+   "name": "My Exams: فحص مجلد التطبيق",
+   "grade": null,
+   "subject": null,
+   "task": "يفحص مجلد التطبيق في مستودع My Exams ويقول شنوة فيه، بلا ما يبدل شي.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T17:37:00Z"
+  },
+  {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
    "grade": null,
@@ -18,15 +27,6 @@
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
    "changed_at": "2026-12-15T17:45:32Z"
-  },
-  {
-   "agent_id": "agent-01M9XCD9VJHAZXK3ZEZTG4AGC6",
-   "name": "My-Exams android-app inspection",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T17:37:00Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",

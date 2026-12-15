@@ -1,23 +1,14 @@
 {
- "updated_at": "2026-12-15T17:49:07+04:00",
+ "updated_at": "2026-12-15T18:18:26+04:00",
  "agents": [
   {
-   "agent_id": "agent-01M9W1CYE78X0VY8WWJP8C0WRY",
-   "name": "2.9.35: الدرس التفاعلي ما يبانش",
+   "agent_id": "agent-01M9WZYRPYDSS0W6X8RRR9ZHXR",
+   "name": "Image inventory My Exams",
    "grade": null,
    "subject": null,
-   "task": "يصلّح الدرس التفاعلي اللي ما يظهرش في نسخة 2.9.35.",
+   "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-15T05:51:37Z"
-  },
-  {
-   "agent_id": "agent-01M9VRPEAG17JNB37WG6S7FXQD",
-   "name": "My Exams: أماكن الإعلانات",
-   "grade": null,
-   "subject": null,
-   "task": "يحدد أماكن الإعلانات في صفحات My Exams ويجهزها.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T07:01:37Z"
+   "changed_at": "2026-12-15T14:10:15Z"
   },
   {
    "agent_id": "agent-01M9W76CPMSP0F12GTTT9MP8GC",
@@ -35,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T13:45:21Z"
+   "changed_at": "2026-12-15T14:11:13Z"
   },
   {
    "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
@@ -45,24 +36,6 @@
    "task": "يحوّل أوراق إسلامية الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
    "changed_at": "2026-12-14T20:17:51Z"
-  },
-  {
-   "agent_id": "agent-01M9TSR9NCB4J1H1MDMFPB7F6T",
-   "name": "أوراق إسلامية الوزارية: الصف 7",
-   "grade": null,
-   "subject": null,
-   "task": "يحوّل أوراق إسلامية الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T13:03:50Z"
-  },
-  {
-   "agent_id": "agent-01M9TSJEXXBC4332EEG3RAD03Z",
-   "name": "أوراق اجتماعيات الوزارية: الصف 6",
-   "grade": null,
-   "subject": null,
-   "task": "يحوّل أوراق اجتماعيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T05:36:35Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",

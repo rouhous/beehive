@@ -1,6 +1,15 @@
 {
- "updated_at": "2026-12-15T08:35:31+04:00",
+ "updated_at": "2026-12-15T09:04:37+04:00",
  "agents": [
+  {
+   "agent_id": "agent-01M9W1CYE78X0VY8WWJP8C0WRY",
+   "name": "2.9.35: الدرس التفاعلي ما يبانش",
+   "grade": null,
+   "subject": null,
+   "task": "يصلّح الدرس التفاعلي اللي ما يظهرش في نسخة 2.9.35.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T05:04:31Z"
+  },
   {
    "agent_id": "agent-01M9VRPEAG17JNB37WG6S7FXQD",
    "name": "My Exams: أماكن الإعلانات",
@@ -17,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T04:33:02Z"
+   "changed_at": "2026-12-15T05:04:14Z"
   },
   {
    "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
@@ -35,7 +44,7 @@
    "subject": null,
    "task": "يحوّل أوراق إسلامية الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:11:05Z"
+   "changed_at": "2026-12-15T05:01:13Z"
   },
   {
    "agent_id": "agent-01M9TSJEXXBC4332EEG3RAD03Z",
@@ -44,7 +53,7 @@
    "subject": null,
    "task": "يحوّل أوراق اجتماعيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:27:47Z"
+   "changed_at": "2026-12-15T04:57:57Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -80,7 +89,7 @@
    "subject": null,
    "task": "يحوّل أوراق رياضيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T04:33:47Z"
+   "changed_at": "2026-12-15T05:04:10Z"
   },
   {
    "agent_id": "agent-01M9TSJ14EZARXM06R4TF1NRSR",
@@ -89,7 +98,7 @@
    "subject": null,
    "task": "يحوّل أوراق علوم الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:15:48Z"
+   "changed_at": "2026-12-15T05:04:09Z"
   },
   {
    "agent_id": "agent-01M9TSJFV2WNZ82MEFVTY552WB",
@@ -98,7 +107,7 @@
    "subject": null,
    "task": "يبني تدريب واختبارات وحدات لالإنجليزي الصف 6 على الموقع.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:56:01Z"
+   "changed_at": "2026-12-15T05:03:31Z"
   },
   {
    "agent_id": "agent-01M9TSTXF57GRQ4N1AM2RAJTYR",
@@ -116,7 +125,7 @@
    "subject": null,
    "task": "يكمّل قطع حركة الفم لباقي الحلقة ويركّبها في فيديو واحد.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:47:50Z"
+   "changed_at": "2026-12-15T04:45:06Z"
   },
   {
    "agent_id": "agent-01M9VNKXV64GST3T7N4HBYMSGG",
@@ -125,7 +134,7 @@
    "subject": null,
    "task": "يبني نسخة الدفتر بالإعلانات الحقيقية ويبعثها لتجربتك.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T04:19:32Z"
+   "changed_at": "2026-12-15T04:48:17Z"
   },
   {
    "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",
@@ -152,7 +161,7 @@
    "subject": null,
    "task": "يصلّح تسجيل الدخول بجوجل في تطبيق دفتر المدرسة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T04:24:40Z"
+   "changed_at": "2026-12-15T04:41:56Z"
   },
   {
    "agent_id": "agent-01M9VN5H1036G3FE3X9SHEYF30",
@@ -162,6 +171,15 @@
    "task": "يحدّث سياسة الخصوصية لأجل الإعلانات وينشرها.",
    "waiting_on": null,
    "changed_at": "2026-12-15T01:38:49Z"
+  },
+  {
+   "agent_id": "agent-01M9W0CZ7NR05ED51DG1DB9J2X",
+   "name": "عمل بريد دعم للدفتر",
+   "grade": null,
+   "subject": null,
+   "task": "يعمل بريد دعم خاص بتطبيق الدفتر ويجهزه.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T04:56:27Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -180,6 +198,15 @@
    "task": "يكمل خطة التسويق والأسعار لجاهز لِنور.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01M9W0HYQ3H9DS1EDQ319YXZCX",
+   "name": "نور: وصف المتجر بالعربي",
+   "grade": null,
+   "subject": null,
+   "task": "يكتب وصف المتجر بالعربي لإضافة جاهز لِنور.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T05:04:18Z"
   }
  ]
 }

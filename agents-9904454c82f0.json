@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T21:23:08+04:00",
+ "updated_at": "2026-12-15T21:53:44+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W76CPMSP0F12GTTT9MP8GC",
@@ -17,7 +17,16 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T17:06:10Z"
+   "changed_at": "2026-12-15T17:45:32Z"
+  },
+  {
+   "agent_id": "agent-01M9XCD9VJHAZXK3ZEZTG4AGC6",
+   "name": "My-Exams android-app inspection",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T17:37:00Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -26,7 +35,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T14:48:54Z"
+   "changed_at": "2026-12-15T17:49:44Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -89,16 +98,7 @@
    "subject": null,
    "task": "يبني نسخة الدفتر بالإعلانات الحقيقية ويبعثها لتجربتك.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T17:22:38Z"
-  },
-  {
-   "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",
-   "name": "الصف 8: تدريب واختبارات وحدات",
-   "grade": null,
-   "subject": null,
-   "task": "يبني تدريب واختبارات وحدات للصف 8 على الموقع.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T02:28:04Z"
+   "changed_at": "2026-12-15T17:53:39Z"
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",

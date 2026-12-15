@@ -158,5 +158,9 @@
  "ChatGPT handoff: school notebook project": {
   "name": "دفتر المدرسة: تسليم المشروع لشات جي بي تي",
   "task": "يسلّم مشروع دفتر المدرسة في آخر محادثة ليك في ChatGPT، ويرسل لك الرابط."
+ },
+ "ChatGPT: Rihlati conversations read": {
+  "name": "رحلتي: الحل من محادثات ChatGPT",
+  "task": "يقرا آخر محادثاتك في ChatGPT على رحلتي ويجيب شنوة الحل اللي فيه."
  }
 }

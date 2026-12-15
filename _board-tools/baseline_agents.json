@@ -1,193 +1,174 @@
 {
- "ok": true,
- "updated_at": "2026-12-14T12:29:27+04:00",
+ "updated_at": "2026-12-15T07:04:09+04:00",
  "agents": [
+  {
+   "agent_id": "agent-01M9VRPEAG17JNB37WG6S7FXQD",
+   "name": "My Exams: أماكن الإعلانات",
+   "grade": null,
+   "subject": null,
+   "task": "يحدد أماكن الإعلانات في صفحات My Exams ويجهزها.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T02:58:30Z"
+  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
    "grade": null,
    "subject": null,
-   "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
+   "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T08:27:17Z"
+   "changed_at": "2026-12-15T02:58:24Z"
   },
   {
-   "agent_id": "agent-01M9QPWNWATP82AA9VQ5MMCWN4",
-   "name": "أوراق العربي: الصفوف 5-7",
+   "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
+   "name": "أوراق إسلامية الوزارية: الصف 6",
    "grade": null,
-   "subject": "عربي",
-   "task": "يحول أوراق العربي القديمة لصفحات تفاعلية",
+   "subject": null,
+   "task": "يحوّل أوراق إسلامية الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T08:23:24Z"
+   "changed_at": "2026-12-14T20:17:51Z"
   },
   {
-   "agent_id": "agent-01M9QPWPS2MMCN1EXTPC1KAR01",
-   "name": "أوراق العربي: الصفوف 8-10",
+   "agent_id": "agent-01M9TSR9NCB4J1H1MDMFPB7F6T",
+   "name": "أوراق إسلامية الوزارية: الصف 7",
    "grade": null,
-   "subject": "عربي",
-   "task": "يحول أوراق العربي القديمة لصفحات تفاعلية",
+   "subject": null,
+   "task": "يحوّل أوراق إسلامية الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T08:27:31Z"
+   "changed_at": "2026-12-15T02:11:05Z"
+  },
+  {
+   "agent_id": "agent-01M9TSJEXXBC4332EEG3RAD03Z",
+   "name": "أوراق اجتماعيات الوزارية: الصف 6",
+   "grade": null,
+   "subject": null,
+   "task": "يحوّل أوراق اجتماعيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T02:27:47Z"
+  },
+  {
+   "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
+   "name": "أوراق الصف 6: عربي وإسلامية تفاعلية",
+   "grade": null,
+   "subject": null,
+   "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T02:26:31Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
    "name": "أوراق العلوم الوزارية (متابعة)",
    "grade": null,
-   "subject": "علوم",
+   "subject": null,
    "task": "يكمّل تحويل أوراق الأحياء والفيزياء والكيمياء الوزارية للصفوف 8-12 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T08:21:23Z"
+   "changed_at": "2026-12-14T20:38:20Z"
   },
   {
-   "agent_id": "agent-01M9QPXAEVDQ60AMYV0DETJKR5",
-   "name": "أوراق الرياضيات: الصفوف 8-12",
-   "grade": null,
-   "subject": "رياضيات",
-   "task": "يحول أوراق الرياضيات القديمة لصفحات تفاعلية",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T07:17:39Z"
-  },
-  {
-   "agent_id": "agent-01M9JX3RZYTA3YCCYS2KVATMCP",
-   "name": "مطابقة الوزارة: الصفوف 8-10",
+   "agent_id": "agent-01M9TG4GNB6EAW15Z1FRSJ4XJM",
+   "name": "أوراق الوزارة: الصف 5",
    "grade": null,
    "subject": null,
-   "task": "يطابق الصفوف 8-10 مع وثيقة التقويم",
+   "task": "يحوّل أوراق الوزارة للصف 5 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T08:24:15Z"
+   "changed_at": "2026-12-14T21:44:09Z"
   },
   {
-   "agent_id": "agent-01M9QFG5H64A3HH168P0PM9F72",
-   "name": "بناء الامتحانات التجريبية",
+   "agent_id": "agent-01M9TSJ05ZMF1GMSJXDJJ3SVHX",
+   "name": "أوراق رياضيات الوزارية: الصف 6",
    "grade": null,
    "subject": null,
-   "task": "يبني امتحانات تجريبية جديدة على نموذج الوزارة",
+   "task": "يحوّل أوراق رياضيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T08:27:28Z"
+   "changed_at": "2026-12-15T02:42:44Z"
   },
   {
-   "agent_id": "agent-01M9SGDF6D7DB14ZDRZ58PHRP4",
-   "name": "نور 2.9.31: أخطاء التحضير",
+   "agent_id": "agent-01M9TSJ14EZARXM06R4TF1NRSR",
+   "name": "أوراق علوم الوزارية: الصف 6",
    "grade": null,
    "subject": null,
-   "task": "يصلّح الزوز أخطاء اللي طلعو في تجربة 2.9.31: الصف العاشر وحدة 1 درس 15، والصف التاسع Starter درس 9.",
+   "task": "يحوّل أوراق علوم الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T07:06:35Z"
+   "changed_at": "2026-12-15T02:15:48Z"
   },
   {
-   "agent_id": "agent-01M9HS687HWGY3T12C7NSSFPDR",
-   "name": "Beehive: الوكيل الدائم",
+   "agent_id": "agent-01M9TSJFV2WNZ82MEFVTY552WB",
+   "name": "الإنجليزي الصف 6: تدريب واختبارات وحدات",
    "grade": null,
    "subject": null,
-   "task": "يقعد على مشروع Beehive ويرد على طلباتك فيه",
+   "task": "يبني تدريب واختبارات وحدات لالإنجليزي الصف 6 على الموقع.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T08:24:20Z"
+   "changed_at": "2026-12-15T02:56:01Z"
   },
   {
-   "agent_id": "agent-01M9SBCQNWSXQTYVYRA03S3WZ1",
-   "name": "أوراق الرياضيات الوزارية 2024/2025",
-   "grade": null,
-   "subject": "رياضيات",
-   "task": "يحوّل أوراق الرياضيات الوزارية 2024/2025 للصفوف 8-12 لأوراق تفاعلية على اختباراتي.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T04:52:05Z"
-  },
-  {
-   "agent_id": "agent-01M9QPXCF6HKA3CFTWJNDFVZJF",
-   "name": "أوراق الاجتماعيات: الصفوف 5-12",
-   "grade": null,
-   "subject": "اجتماعيات",
-   "task": "يحول أوراق الاجتماعيات القديمة لصفحات تفاعلية",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T04:10:43Z"
-  },
-  {
-   "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
-   "name": "أوراق الصف 6: عربي وإسلامية تفاعلية",
-   "grade": "6",
-   "subject": "عربي",
-   "task": "Grade 6 Arabic + Islamic past papers interactive",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T07:40:48Z"
-  },
-  {
-   "agent_id": "agent-01M9SPG8TNZ4GJS2A8JR2QZMTQ",
-   "name": "Muse: وحدة الصف 5",
+   "agent_id": "agent-01M9TSTXF57GRQ4N1AM2RAJTYR",
+   "name": "الإنجليزي الصف 7: تدريب واختبارات وحدات",
    "grade": null,
    "subject": null,
-   "task": "يبني تجربة Muse على وحدة 5 للصف 5: صور شرح وأنشطة بنفس الشكل وبمحتوى مختلف.",
+   "task": "يبني تدريب واختبارات وحدات لالإنجليزي الصف 7 على الموقع.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T08:26:44Z"
+   "changed_at": "2026-12-14T22:28:59Z"
   },
   {
-   "agent_id": "agent-01M9S8GFS5YQGZ2CHHJ4RT4386",
-   "name": "تخزين GitHub ومقارنة Cloudflare",
+   "agent_id": "agent-01M9V2PRQRMTE11Q8CP4QGFVCZ",
+   "name": "الحلقة 1: كمّل قطع الفم والتركيب",
    "grade": null,
    "subject": null,
-   "task": "يفرّغ تخزين Actions في GitHub ويجاوبك على المقارنة بين GitHub وCloudflare.",
+   "task": "يكمّل قطع حركة الفم لباقي الحلقة ويركّبها في فيديو واحد.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T05:05:04Z"
+   "changed_at": "2026-12-15T02:47:50Z"
   },
   {
-   "agent_id": "agent-01M9QPX9DZ2Y1XPMGZKKMS3TYE",
-   "name": "أوراق الإنجليزي: الصفوف 8-12",
-   "grade": null,
-   "subject": "إنجليزي",
-   "task": "يحول أوراق الإنجليزي القديمة لصفحات تفاعلية",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T07:16:52Z"
-  },
-  {
-   "agent_id": "agent-01M9ST8D9XCR4RPXJKNBXQZG36",
-   "name": "إعادة موازنة الامتحانات التجريبية",
+   "agent_id": "agent-01M9VNKXV64GST3T7N4HBYMSGG",
+   "name": "الدفتر: بناء نسخة الإعلانات",
    "grade": null,
    "subject": null,
-   "task": "يعدّل الامتحانات التجريبية على مواصفات ورقة الوزارة: الشكل وأنواع الأسئلة والتوزيع.",
+   "task": "يبني نسخة الدفتر بالإعلانات الحقيقية ويبعثها لتجربتك.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T08:27:29Z"
+   "changed_at": "2026-12-15T01:43:11Z"
   },
   {
-   "agent_id": "agent-01M9STC5EBEP67N9NQDC31FZNK",
-   "name": "إعادة الحلقة 1 على ملاحظاتك",
+   "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",
+   "name": "الصف 8: تدريب واختبارات وحدات",
    "grade": null,
    "subject": null,
-   "task": "يعاود الحلقة 1 والشورتين على ملاحظاتك.",
+   "task": "يبني تدريب واختبارات وحدات لالصف 8 على الموقع.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T08:27:19Z"
+   "changed_at": "2026-12-15T02:28:04Z"
   },
   {
-   "agent_id": "agent-01M9QRB8AV6J63A5G09RR955QR",
-   "name": "إعلانات إنستغرام: معلمين وتلاميذ",
+   "agent_id": "agent-01M9VQF8H5ATT6TG1X01X48ST7",
+   "name": "تطبيق الإنجليزي: الحجم وخطة التحديث",
    "grade": null,
    "subject": null,
-   "task": "يحضر إعلانات إنستغرام للمعلمين والتلاميذ",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-14T08:08:48Z"
-  },
-  {
-   "agent_id": "agent-01M9QRT9XHMJZ8TP52HRWT1965",
-   "name": "الصف 12: علوم وبيئة",
-   "grade": "12",
-   "subject": "علوم",
-   "task": "يكمل مادة العلوم والبيئة للصف 12",
+   "task": "يشوف حجم تطبيق الإنجليزي ويخطط لتحديث من السيرفر بدل نسخة جديدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T01:57:37Z"
+   "changed_at": "2026-12-15T02:12:16Z"
   },
   {
-   "agent_id": "agent-01M97CZY7K657G0RGC72AEARMP",
-   "name": "ملف ووزارة: الملف الفني والرسالة",
+   "agent_id": "agent-01M9VN5H1036G3FE3X9SHEYF30",
+   "name": "سياسة الخصوصية لإعلانات جاهز",
    "grade": null,
    "subject": null,
-   "task": "ملف تعريف ورسالة للوزارة جاهزين لمراجعتك",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
+   "task": "يحدّث سياسة الخصوصية لأجل الإعلانات وينشرها.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T01:38:49Z"
+  },
+  {
+   "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
+   "name": "مطابقة العربي 5-12 على نسخة 2026",
+   "grade": null,
+   "subject": null,
+   "task": "يطابق أوراق العربي للصفوف 5-12 على وثيقة 2026، صف بصف، ويبلغك قبل ما يبدل كل صف.",
+   "waiting_on": null,
+   "changed_at": "2026-12-14T20:14:13Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",
    "name": "نور: خطة التسويق والأسعار",
    "grade": null,
    "subject": null,
-   "task": "يتابع خطة التسويق والأسعار لإضافة نور",
+   "task": "يكمل خطة التسويق والأسعار لجاهز لِنور.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
   }

@@ -90,5 +90,17 @@
  "school notebook Google login failing": {
   "name": "دفتر المدرسة: مشكل الدخول بجوجل",
   "task": "يصلّح تسجيل الدخول بجوجل في تطبيق دفتر المدرسة."
+ },
+ "Arabic store description Jahez Linoor": {
+  "name": "نور: وصف المتجر بالعربي",
+  "task": "يكتب وصف المتجر بالعربي لإضافة جاهز لِنور."
+ },
+ "create Daftar support gmail": {
+  "name": "عمل بريد دعم للدفتر",
+  "task": "يعمل بريد دعم خاص بتطبيق الدفتر ويجهزه."
+ },
+ "interactive lesson not rendering 2.9.35": {
+  "name": "2.9.35: الدرس التفاعلي ما يبانش",
+  "task": "يصلّح الدرس التفاعلي اللي ما يظهرش في نسخة 2.9.35."
  }
 }

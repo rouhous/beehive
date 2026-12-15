@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T12:09:24+04:00",
+ "updated_at": "2026-12-15T12:40:03+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W1CYE78X0VY8WWJP8C0WRY",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T08:09:15Z"
+   "changed_at": "2026-12-15T08:38:12Z"
   },
   {
    "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "يحوّل أوراق إسلامية الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T08:09:06Z"
+   "changed_at": "2026-12-15T08:39:58Z"
   },
   {
    "agent_id": "agent-01M9TSJEXXBC4332EEG3RAD03Z",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يكمّل قطع حركة الفم لباقي الحلقة ويركّبها في فيديو واحد.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T06:48:04Z"
+   "changed_at": "2026-12-15T08:25:30Z"
   },
   {
    "agent_id": "agent-01M9VNKXV64GST3T7N4HBYMSGG",
@@ -155,15 +155,6 @@
    "changed_at": "2026-12-15T02:28:04Z"
   },
   {
-   "agent_id": "agent-01M9W5X70JNAYH8MTFVE3TNRPX",
-   "name": "جاهز للاختبار story poster 9:16",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-15T06:38:00Z"
-  },
-  {
    "agent_id": "agent-01M9VYKMR3Q1KBQWY44TN5C5DF",
    "name": "دفتر المدرسة: مشكل الدخول بجوجل",
    "grade": null,
@@ -178,8 +169,8 @@
    "grade": null,
    "subject": null,
    "task": "يعمل حساب مطوّر في Samsung Seller Portal لنشر التطبيقات.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T08:06:58Z"
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-15T08:31:55Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

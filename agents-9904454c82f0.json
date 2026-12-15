@@ -1,15 +1,6 @@
 {
- "updated_at": "2026-12-15T05:29:26+04:00",
+ "updated_at": "2026-12-15T05:31:03+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01M9VMJ7TH2WX9X1RNMPGTHQD3",
-   "name": "Daftar AdMob review",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T01:21:32Z"
-  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -153,6 +144,15 @@
    "task": "يكمّل قطع حركة الفم لباقي الحلقة ويركّبها في فيديو واحد.",
    "waiting_on": null,
    "changed_at": "2026-12-15T00:19:03Z"
+  },
+  {
+   "agent_id": "agent-01M9VMJ7TH2WX9X1RNMPGTHQD3",
+   "name": "الدفتر: مراجعة AdMob",
+   "grade": null,
+   "subject": null,
+   "task": "يتابع مراجعة AdMob لتطبيق الدفتر ويجيب النتيجة.",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T01:21:32Z"
   },
   {
    "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",

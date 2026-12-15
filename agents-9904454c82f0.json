@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T14:43:04+04:00",
+ "updated_at": "2026-12-15T15:13:48+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W1CYE78X0VY8WWJP8C0WRY",
@@ -9,6 +9,15 @@
    "task": "يصلّح الدرس التفاعلي اللي ما يظهرش في نسخة 2.9.35.",
    "waiting_on": null,
    "changed_at": "2026-12-15T05:51:37Z"
+  },
+  {
+   "agent_id": "agent-01M9WPCMFV096ZY05EFXAG065R",
+   "name": "Jahez Exams Academic Mode across Android navigation",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T11:13:41Z"
   },
   {
    "agent_id": "agent-01M9VRPEAG17JNB37WG6S7FXQD",
@@ -35,7 +44,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T10:42:18Z"
+   "changed_at": "2026-12-15T11:12:48Z"
   },
   {
    "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
@@ -53,7 +62,7 @@
    "subject": null,
    "task": "يحوّل أوراق إسلامية الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T10:00:44Z"
+   "changed_at": "2026-12-15T11:11:59Z"
   },
   {
    "agent_id": "agent-01M9TSJEXXBC4332EEG3RAD03Z",
@@ -143,7 +152,7 @@
    "subject": null,
    "task": "يبني نسخة الدفتر بالإعلانات الحقيقية ويبعثها لتجربتك.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T10:42:58Z"
+   "changed_at": "2026-12-15T11:13:41Z"
   },
   {
    "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",
@@ -161,7 +170,7 @@
    "subject": null,
    "task": "يصلّح تسجيل الدخول بجوجل في تطبيق دفتر المدرسة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T09:35:23Z"
+   "changed_at": "2026-12-15T10:58:45Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

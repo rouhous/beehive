@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T15:15:24+04:00",
+ "updated_at": "2026-12-15T15:44:33+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W1CYE78X0VY8WWJP8C0WRY",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T11:12:48Z"
+   "changed_at": "2026-12-15T11:44:03Z"
   },
   {
    "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "يحوّل أوراق إسلامية الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T11:11:59Z"
+   "changed_at": "2026-12-15T11:40:43Z"
   },
   {
    "agent_id": "agent-01M9TSJEXXBC4332EEG3RAD03Z",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يبني نسخة الدفتر بالإعلانات الحقيقية ويبعثها لتجربتك.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T11:13:41Z"
+   "changed_at": "2026-12-15T11:18:15Z"
   },
   {
    "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",
@@ -160,8 +160,8 @@
    "grade": null,
    "subject": null,
    "task": "يصلّح وضع الدراسة في تطبيق جاهز للاختبارات كي يبقى في كل الصفحات.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T11:13:41Z"
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-15T11:42:43Z"
   },
   {
    "agent_id": "agent-01M9VYKMR3Q1KBQWY44TN5C5DF",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "يصلّح تسجيل الدخول بجوجل في تطبيق دفتر المدرسة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T10:58:45Z"
+   "changed_at": "2026-12-15T11:18:53Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

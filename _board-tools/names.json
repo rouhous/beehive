@@ -118,5 +118,9 @@
  "Jahez Exams Academic Mode across Android navigation": {
   "name": "جاهز للاختبارات: وضع الدراسة في أندرويد",
   "task": "يصلّح وضع الدراسة في تطبيق جاهز للاختبارات كي يبقى في كل الصفحات."
+ },
+ "Google payments verification check": {
+  "name": "جوجل: التحقق من الدفع",
+  "task": "يتحقق من حالة التحقق في Google Payments ويبلغ شنوة ناقص."
  }
 }

@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-15T05:31:03+04:00",
+ "updated_at": "2026-12-15T06:02:10+04:00",
  "agents": [
+  {
+   "agent_id": "agent-01M9VNKXV64GST3T7N4HBYMSGG",
+   "name": "Daftar ads build",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T01:43:11Z"
+  },
+  {
+   "agent_id": "agent-01M9VN5H1036G3FE3X9SHEYF30",
+   "name": "Jahez privacy policy for ads",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-15T01:38:49Z"
+  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -8,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة",
    "waiting_on": null,
-   "changed_at": "2026-12-15T01:25:34Z"
+   "changed_at": "2026-12-15T01:56:21Z"
   },
   {
    "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
@@ -26,7 +44,7 @@
    "subject": null,
    "task": "يحوّل أوراق إسلامية الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T01:29:00Z"
+   "changed_at": "2026-12-15T02:02:07Z"
   },
   {
    "agent_id": "agent-01M9TSJEXXBC4332EEG3RAD03Z",
@@ -65,31 +83,13 @@
    "changed_at": "2026-12-14T21:44:09Z"
   },
   {
-   "agent_id": "agent-01M9TG4HRB1BHVMTRFWH8WM93C",
-   "name": "أوراق الوزارة: الصف 8",
-   "grade": null,
-   "subject": null,
-   "task": "يحوّل أوراق الوزارة للصف 8 لأوراق تفاعلية على اختباراتي.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T20:20:49Z"
-  },
-  {
    "agent_id": "agent-01M9TSJ05ZMF1GMSJXDJJ3SVHX",
    "name": "أوراق رياضيات الوزارية: الصف 6",
    "grade": null,
    "subject": null,
    "task": "يحوّل أوراق رياضيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T01:08:29Z"
-  },
-  {
-   "agent_id": "agent-01M9TSJNBNRAK8PG1RPZA4RRC7",
-   "name": "أوراق رياضيات الوزارية: الصف 7",
-   "grade": null,
-   "subject": null,
-   "task": "يحوّل أوراق رياضيات الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T21:52:39Z"
+   "changed_at": "2026-12-15T01:37:57Z"
   },
   {
    "agent_id": "agent-01M9TSJ14EZARXM06R4TF1NRSR",
@@ -99,24 +99,6 @@
    "task": "يحوّل أوراق علوم الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
    "changed_at": "2026-12-14T22:28:36Z"
-  },
-  {
-   "agent_id": "agent-01M9TSJP7MRJXM27P4BZV30JRG",
-   "name": "أوراق علوم الوزارية: الصف 7",
-   "grade": null,
-   "subject": null,
-   "task": "يحوّل أوراق علوم الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T21:17:05Z"
-  },
-  {
-   "agent_id": "agent-01M9V6N24V19HRDSDGJN603T3W",
-   "name": "إنجليزي 2425: صوت الاستماع",
-   "grade": null,
-   "subject": null,
-   "task": "يجيب صوت الاستماع لأوراق الإنجليزي 2425 ويركّبه في الأوراق.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T22:28:47Z"
   },
   {
    "agent_id": "agent-01M9TSJFV2WNZ82MEFVTY552WB",
@@ -162,15 +144,6 @@
    "task": "يبني تدريب واختبارات وحدات لالصف 8 على الموقع.",
    "waiting_on": null,
    "changed_at": "2026-12-14T20:14:09Z"
-  },
-  {
-   "agent_id": "agent-01M9TQS8K5VSYH940J5NK5FKK6",
-   "name": "رياضيات 5: أوراق الوزارة",
-   "grade": null,
-   "subject": null,
-   "task": "يحوّل أوراق رياضيات الوزارة للصف 5 لأوراق تفاعلية.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T22:29:42Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

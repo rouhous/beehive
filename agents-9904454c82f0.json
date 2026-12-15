@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T23:56:35+04:00",
+ "updated_at": "2026-12-16T00:58:05+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W76CPMSP0F12GTTT9MP8GC",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T19:38:57Z"
+   "changed_at": "2026-12-15T20:50:54Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T17:49:44Z"
+   "changed_at": "2026-12-15T20:50:27Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -81,15 +81,6 @@
    "task": "يكمّل ورقتَي الموسيقى والرياضة للصف 12 على الموقع.",
    "waiting_on": null,
    "changed_at": "2026-12-15T16:58:47Z"
-  },
-  {
-   "agent_id": "agent-01M9V2PRQRMTE11Q8CP4QGFVCZ",
-   "name": "الحلقة 1: كمّل قطع الفم والتركيب",
-   "grade": null,
-   "subject": null,
-   "task": "يكمّل قطع حركة الفم لباقي الحلقة ويركّبها في فيديو واحد.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T16:40:21Z"
   },
   {
    "agent_id": "agent-01M9VNKXV64GST3T7N4HBYMSGG",
@@ -144,15 +135,6 @@
    "task": "يصلّح تسجيل الدخول بجوجل في تطبيق دفتر المدرسة.",
    "waiting_on": null,
    "changed_at": "2026-12-15T15:02:26Z"
-  },
-  {
-   "agent_id": "agent-01M9XJHBM976ZD9YZ07GDS74ZB",
-   "name": "رحلتي: الحل من محادثات ChatGPT",
-   "grade": null,
-   "subject": null,
-   "task": "يقرا آخر محادثاتك في ChatGPT على رحلتي ويجيب شنوة الحل اللي فيه.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T19:26:27Z"
   },
   {
    "agent_id": "agent-01M9X1QDG3Q92QGX2MQ9E1YF5K",

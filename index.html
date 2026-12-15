@@ -193,10 +193,12 @@ function tick(t){var dt=Math.min(0.1,(t-last)/1000);last=t;
   place(o)}
  if(window.requestAnimationFrame)requestAnimationFrame(tick)}
 function parse(s){var m=/(\d+)-(\d+)-(\d+)T(\d+):(\d+):(\d+)([+-])(\d+):(\d+)/.exec(s);if(!m)return new Date().getTime();var u=Date.UTC(+m[1],+m[2]-1,+m[3],+m[4],+m[5],+m[6]);var off=(+m[8]*60+ +m[9])*(m[7]=="+"?1:-1);return u-off*60000}
-function fresh(){if(!data)return;var mins=Math.round((new Date().getTime()-parse(data.updated))/60000);var f=$("fresh");f.textContent="آخر تحديث مؤكد: "+(mins<1?"قبل أقل من دقيقة":"قبل "+mins+" دقيقة")+(mins>60?" (قد تكون الحالات قديمة)":"");f.className="pill"+(mins>60?" stale":"")}
+var LIVE=null;
+function fresh(){var src=(LIVE&&LIVE.updated)?LIVE.updated:(data?data.updated:null);if(!src)return;var mins=Math.round((new Date().getTime()-parse(src))/60000);var f=$("fresh");f.textContent="آخر تحديث مؤكد: "+(mins<1?"قبل أقل من دقيقة":"قبل "+mins+" دقيقة")+(mins>60?" (قد تكون الحالات قديمة)":"");f.className="pill"+(mins>60?" stale":"")}
 function size(){var w=$("wrap").clientWidth;if(!w)return;SC=w/1429;var s=$("stage");s.style.webkitTransform=s.style.transform="scale("+SC+")";$("wrap").style.height=(804*SC)+"px"}
+function loadLive(){var x=new XMLHttpRequest();x.open("GET","status-cea10df733876f/live.json?"+new Date().getTime(),true);x.onreadystatechange=function(){if(x.readyState==4&&x.status==200){try{var d=JSON.parse(x.responseText);if(d&&d.updated){LIVE=d;fresh()}}catch(e){}}};x.send()}
 function load(first){var x=new XMLHttpRequest();x.open("GET","status.json?"+new Date().getTime(),true);x.onreadystatechange=function(){if(x.readyState==4&&x.status==200){try{var d=JSON.parse(x.responseText);data=d;apply(d,first);fresh()}catch(e){}}};x.send()}
-$("bgi").src=window.IMG_BG||"";window.onresize=size;size();load(true);setInterval(function(){load(false)},30000);setInterval(fresh,30000);setInterval(sumLoad,45000);setInterval(agentLoad,45000);
+$("bgi").src=window.IMG_BG||"";window.onresize=size;size();load(true);loadLive();setInterval(function(){load(false)},30000);setInterval(loadLive,60000);setInterval(fresh,30000);setInterval(sumLoad,45000);setInterval(agentLoad,45000);
 
 // ---- private app: session, tabs, chat ----
 var CHAT_API="https://beehive-chat.jahezsupportnoor.workers.dev";

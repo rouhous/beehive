@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T19:20:07+04:00",
+ "updated_at": "2026-12-15T19:50:44+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W76CPMSP0F12GTTT9MP8GC",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T15:19:58Z"
+   "changed_at": "2026-12-15T15:50:36Z"
   },
   {
    "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
@@ -107,7 +107,7 @@
    "subject": null,
    "task": "يبني نسخة الدفتر بالإعلانات الحقيقية ويبعثها لتجربتك.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T15:11:44Z"
+   "changed_at": "2026-12-15T15:44:39Z"
   },
   {
    "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",
@@ -128,22 +128,13 @@
    "changed_at": "2026-12-15T13:43:41Z"
   },
   {
-   "agent_id": "agent-01M9WZYRPYDSS0W6X8RRR9ZHXR",
-   "name": "جرد صور My Exams",
-   "grade": null,
-   "subject": null,
-   "task": "يعمل جرد لكل صور My Exams ويحدد الناقص.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T14:10:15Z"
-  },
-  {
    "agent_id": "agent-01M9WVV5R3AX6F9TB2KXQP9NMY",
    "name": "جوجل: التحقق من الدفع",
    "grade": null,
    "subject": null,
    "task": "يتحقق من حالة التحقق في Google Payments ويبلغ شنوة ناقص.",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-15T13:26:30Z"
+   "changed_at": "2026-12-15T15:39:04Z"
   },
   {
    "agent_id": "agent-01M9VYKMR3Q1KBQWY44TN5C5DF",
@@ -162,15 +153,6 @@
    "task": "يرفع التطبيقات على Uptodown ويتابع القبول.",
    "waiting_on": null,
    "changed_at": "2026-12-15T14:51:05Z"
-  },
-  {
-   "agent_id": "agent-01M9WYGGXJT7HGGKS54RCDNT6X",
-   "name": "مراجعة صور الصفوف 9-12",
-   "grade": null,
-   "subject": null,
-   "task": "يراجع صور أوراق الصفوف 9-12 ويتأكد منها وحدة وحدة.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T13:42:57Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

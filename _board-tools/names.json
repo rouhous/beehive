@@ -102,5 +102,13 @@
  "interactive lesson not rendering 2.9.35": {
   "name": "2.9.35: الدرس التفاعلي ما يبانش",
   "task": "يصلّح الدرس التفاعلي اللي ما يظهرش في نسخة 2.9.35."
+ },
+ "G11 English skills paper (remaining)": {
+  "name": "إنجليزي 11: ورقة المهارات الباقية",
+  "task": "يكمّل ورقة مهارات الإنجليزي للصف 11."
+ },
+ "My Exams deploy pipeline broken": {
+  "name": "My Exams: النشر واقف",
+  "task": "يصلّح مسار النشر في My Exams اللي تعطّل."
  }
 }

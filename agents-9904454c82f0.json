@@ -1,15 +1,6 @@
 {
- "updated_at": "2026-12-16T13:16:09+04:00",
+ "updated_at": "2026-12-16T13:46:46+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01M9XCD9VJHAZXK3ZEZTG4AGC6",
-   "name": "My Exams: فحص مجلد التطبيق",
-   "grade": null,
-   "subject": null,
-   "task": "يفحص مجلد التطبيق في مستودع My Exams ويقول شنوة فيه، بلا ما يبدل شي.",
-   "waiting_on": null,
-   "changed_at": null
-  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -17,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T09:13:22Z"
+   "changed_at": "2026-12-16T09:44:30Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -71,7 +62,7 @@
    "subject": null,
    "task": "يعاود يبني قطعات حركة الفم من الملفات المشتركة ويكمّل الحلقة والشورتات.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T08:38:55Z"
+   "changed_at": "2026-12-16T09:24:01Z"
   },
   {
    "agent_id": "agent-01M9Z10BFFTE7MY21YZWWXFE47",
@@ -90,6 +81,15 @@
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
    "changed_at": "2026-12-16T08:53:43Z"
+  },
+  {
+   "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
+   "name": "بوابة المعلم: تطبيق مستقل",
+   "grade": null,
+   "subject": null,
+   "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
+   "waiting_on": null,
+   "changed_at": "2026-12-16T09:46:34Z"
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -119,6 +119,15 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01M9Z3BV4K8VKDZ5VYCA5PS3E1",
+   "name": "حزمة ترويج للموقع والتطبيقات",
+   "grade": null,
+   "subject": null,
+   "task": "يجهّز منشورات وبوسترات للترويج للموقع والتطبيقات بروابط تنزيل مباشرة.",
+   "waiting_on": null,
+   "changed_at": "2026-12-16T09:42:52Z"
+  },
+  {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
    "name": "دفتر المدرسة: إصلاح الأعطال",
    "grade": null,
@@ -137,15 +146,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01M9YF6GS6T4TB25BHFVQMJ0QS",
-   "name": "رحلتي: سياسة الخصوصية",
-   "grade": null,
-   "subject": null,
-   "task": "يكتب وينشر سياسة خصوصية حقيقية لرحلتي ويجيب الرابط.",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-16T07:58:36Z"
-  },
-  {
    "agent_id": "agent-01M9YG43EJGZBERBRA34SWEYQ6",
    "name": "رحلتي: شاشة نقاط الضعف",
    "grade": null,
@@ -153,15 +153,6 @@
    "task": "يبني في بوابة المعلّم شاشة توري وين التلميذ ضعيف، بالمهارات مو بالعلامة بس.",
    "waiting_on": null,
    "changed_at": "2026-12-16T08:48:57Z"
-  },
-  {
-   "agent_id": "agent-01M9YECC5V6DQP21M9GKTJYP8J",
-   "name": "رحلتي: فحص المنافسين في عمان",
-   "grade": null,
-   "subject": null,
-   "task": "يتأكد بالدليل واش فما تطبيق مشابه لرحلتي في عمان، ويجيب الصياغة الصحيحة للإعلان.",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-16T03:31:32Z"
   },
   {
    "agent_id": "agent-01M9X1QDG3Q92QGX2MQ9E1YF5K",
@@ -179,7 +170,16 @@
    "subject": null,
    "task": "يعمل صفحة في rouhous.com فيها رابط تنزيل مباشر لكل تطبيق من الأربعة، ويتحقق من كل رابط قبل ما ينشرو.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T09:15:58Z"
+   "changed_at": "2026-12-16T09:46:41Z"
+  },
+  {
+   "agent_id": "agent-01M9Z2TCBMX3H9P8AERWD9JHKQ",
+   "name": "طرق المتاجر لمطوّر فردي",
+   "grade": null,
+   "subject": null,
+   "task": "يقلّب على متجر يقبل مطوّر فرد بلا شركة، باش تنحل مشكلة الحساب المحدود.",
+   "waiting_on": "ينتظر جهة خارجية",
+   "changed_at": "2026-12-16T09:32:02Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

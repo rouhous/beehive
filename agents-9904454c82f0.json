@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T15:18:59+04:00",
+ "updated_at": "2026-12-16T15:49:44+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T11:17:12Z"
+   "changed_at": "2026-12-16T11:48:03Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T11:02:43Z"
+   "changed_at": "2026-12-16T11:49:31Z"
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -99,15 +99,6 @@
    "task": "يصلّح الصفحة البيضاء اللي تطلع في تطبيق الإنجليزي.",
    "waiting_on": null,
    "changed_at": "2026-12-16T03:53:34Z"
-  },
-  {
-   "agent_id": "agent-01M9WVV5R3AX6F9TB2KXQP9NMY",
-   "name": "جوجل: التحقق من الدفع",
-   "grade": null,
-   "subject": null,
-   "task": "يتحقق من حالة التحقق في Google Payments ويبلغ شنوة ناقص.",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Z3BV4K8VKDZ5VYCA5PS3E1",
@@ -143,7 +134,7 @@
    "subject": null,
    "task": "يبني في بوابة المعلّم شاشة توري وين التلميذ ضعيف، بالمهارات مو بالعلامة بس.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T08:48:57Z"
+   "changed_at": "2026-12-16T11:40:19Z"
   },
   {
    "agent_id": "agent-01M9X1QDG3Q92QGX2MQ9E1YF5K",
@@ -161,7 +152,7 @@
    "subject": null,
    "task": "يجهّز بروفيل وغلاف وبوستات ونصوص لصفحات الموقع، وأنت تنشرهم من التطبيق.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T11:13:59Z"
+   "changed_at": "2026-12-16T11:49:29Z"
   },
   {
    "agent_id": "agent-01M9YY29RZFYBHM2VAR26EQ5MK",
@@ -170,7 +161,7 @@
    "subject": null,
    "task": "يعمل صفحة في rouhous.com فيها رابط تنزيل مباشر لكل تطبيق من الأربعة، ويتحقق من كل رابط قبل ما ينشرو.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T10:02:28Z"
+   "changed_at": "2026-12-16T11:49:38Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

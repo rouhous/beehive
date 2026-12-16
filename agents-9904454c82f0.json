@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T11:43:46+04:00",
+ "updated_at": "2026-12-16T12:14:40+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9XCD9VJHAZXK3ZEZTG4AGC6",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T07:40:30Z"
+   "changed_at": "2026-12-16T08:11:45Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "يعاود يبني قطعات حركة الفم من الملفات المشتركة ويكمّل الحلقة والشورتات.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T07:11:48Z"
+   "changed_at": "2026-12-16T07:53:32Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T07:43:21Z"
+   "changed_at": "2026-12-16T08:13:33Z"
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T07:31:56Z"
+   "changed_at": "2026-12-16T08:10:23Z"
   },
   {
    "agent_id": "agent-01M9X9N6WD9RFRMS4T27ZZ6HC0",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يكتب وينشر سياسة خصوصية حقيقية لرحلتي ويجيب الرابط.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T06:33:21Z"
+   "changed_at": "2026-12-16T07:58:36Z"
   },
   {
    "agent_id": "agent-01M9YG43EJGZBERBRA34SWEYQ6",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يبني في بوابة المعلّم شاشة توري وين التلميذ ضعيف، بالمهارات مو بالعلامة بس.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T06:47:27Z"
+   "changed_at": "2026-12-16T07:48:11Z"
   },
   {
    "agent_id": "agent-01M9YECC5V6DQP21M9GKTJYP8J",
@@ -161,7 +161,16 @@
    "subject": null,
    "task": "يرفع التطبيقات على Uptodown ويتابع القبول.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T07:32:18Z"
+   "changed_at": "2026-12-16T08:10:50Z"
+  },
+  {
+   "agent_id": "agent-01M9YY29RZFYBHM2VAR26EQ5MK",
+   "name": "صفحة تنزيل لكل التطبيقات",
+   "grade": null,
+   "subject": null,
+   "task": "يعمل صفحة في rouhous.com فيها رابط تنزيل مباشر لكل تطبيق من الأربعة، ويتحقق من كل رابط قبل ما ينشرو.",
+   "waiting_on": null,
+   "changed_at": "2026-12-16T08:14:27Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

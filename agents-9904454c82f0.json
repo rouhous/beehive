@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:54:23+04:00",
+ "updated_at": "2026-12-16T19:25:07+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T14:53:41Z"
+   "changed_at": "2026-12-16T15:24:36Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T11:54:13Z"
+   "changed_at": "2026-12-16T14:59:52Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T14:48:14Z"
+   "changed_at": "2026-12-16T15:09:09Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -98,7 +98,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T14:47:04Z"
+   "changed_at": "2026-12-16T15:22:11Z"
   },
   {
    "agent_id": "agent-01M9YG43EJGZBERBRA34SWEYQ6",
@@ -107,7 +107,7 @@
    "subject": null,
    "task": "يبني في بوابة المعلّم شاشة توري وين التلميذ ضعيف، بالمهارات مو بالعلامة بس.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T13:59:48Z"
+   "changed_at": "2026-12-16T15:02:42Z"
   },
   {
    "agent_id": "agent-01M9Z4W799H6AG7NMQ9BBJX4ZP",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T13:31:15Z"
+   "changed_at": "2026-12-16T14:55:42Z"
   },
   {
    "agent_id": "agent-01M9ZDZ4ZH8XBJCQXDXBQ2NTXA",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T05:34:51+04:00",
+ "updated_at": "2026-12-16T06:06:00+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W76CPMSP0F12GTTT9MP8GC",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T01:29:13Z"
+   "changed_at": "2026-12-16T02:00:21Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -83,22 +83,13 @@
    "changed_at": "2026-12-15T16:58:47Z"
   },
   {
-   "agent_id": "agent-01M9VNKXV64GST3T7N4HBYMSGG",
-   "name": "الدفتر: بناء نسخة الإعلانات",
-   "grade": null,
-   "subject": null,
-   "task": "يبني نسخة الدفتر بالإعلانات الحقيقية ويبعثها لتجربتك.",
-   "waiting_on": null,
-   "changed_at": "2026-12-16T01:24:46Z"
-  },
-  {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
    "name": "بناء تطبيقات: الاختبارات ورحلتي",
    "grade": null,
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T01:25:43Z"
+   "changed_at": "2026-12-16T01:47:44Z"
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -107,7 +98,7 @@
    "subject": null,
    "task": "يصلّح الصفحة البيضاء اللي تطلع في تطبيق الإنجليزي.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T01:33:59Z"
+   "changed_at": "2026-12-16T01:39:17Z"
   },
   {
    "agent_id": "agent-01M9WPCMFV096ZY05EFXAG065R",
@@ -128,6 +119,15 @@
    "changed_at": "2026-12-15T15:56:24Z"
   },
   {
+   "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
+   "name": "دفتر المدرسة: إصلاح الأعطال",
+   "grade": null,
+   "subject": null,
+   "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
+   "waiting_on": null,
+   "changed_at": "2026-12-16T01:52:32Z"
+  },
+  {
    "agent_id": "agent-01M9X9N6WD9RFRMS4T27ZZ6HC0",
    "name": "دفتر المدرسة: روابط التطبيق",
    "grade": null,
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يصلّح تسجيل الدخول بجوجل في تطبيق دفتر المدرسة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T15:02:26Z"
+   "changed_at": "2026-12-16T02:05:29Z"
   },
   {
    "agent_id": "agent-01M9X1QDG3Q92QGX2MQ9E1YF5K",

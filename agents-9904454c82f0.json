@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:23:37+04:00",
+ "updated_at": "2026-12-16T18:54:23+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T14:22:39Z"
+   "changed_at": "2026-12-16T14:53:41Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T13:02:50Z"
+   "changed_at": "2026-12-16T14:48:14Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -98,7 +98,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T14:01:45Z"
+   "changed_at": "2026-12-16T14:47:04Z"
   },
   {
    "agent_id": "agent-01M9YG43EJGZBERBRA34SWEYQ6",

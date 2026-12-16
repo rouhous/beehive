@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T23:31:21+04:00",
+ "updated_at": "2026-12-17T00:32:39+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T19:22:45Z"
+   "changed_at": "2026-12-16T20:24:32Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-16T11:58:13Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T14:59:52Z"
+   "changed_at": "2026-12-15T02:26:31Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "يصمّم الصفحة الرئيسية للموبايل ببطاقات ويعرضها عليك قبل ما تنشر.",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-16T13:20:44Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T19:05:18Z"
+   "changed_at": "2026-12-16T20:31:23Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T11:50:14Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "يصلّح الصفحة البيضاء اللي تطلع في تطبيق الإنجليزي.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T03:53:34Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Z3BV4K8VKDZ5VYCA5PS3E1",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "يجهّز منشورات وبوسترات للترويج للموقع والتطبيقات بروابط تنزيل مباشرة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T10:07:18Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -98,7 +98,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T19:12:02Z"
+   "changed_at": "2026-12-16T20:12:54Z"
   },
   {
    "agent_id": "agent-01M9YG43EJGZBERBRA34SWEYQ6",
@@ -107,7 +107,7 @@
    "subject": null,
    "task": "يبني في بوابة المعلّم شاشة توري وين التلميذ ضعيف، بالمهارات مو بالعلامة بس.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T15:02:42Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Z4W799H6AG7NMQ9BBJX4ZP",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "يجهّز بروفيل وغلاف وبوستات ونصوص لصفحات الموقع، وأنت تنشرهم من التطبيق.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T13:01:48Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9YY29RZFYBHM2VAR26EQ5MK",
@@ -125,7 +125,16 @@
    "subject": null,
    "task": "يعمل صفحة في rouhous.com فيها رابط تنزيل مباشر لكل تطبيق من الأربعة، ويتحقق من كل رابط قبل ما ينشرو.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T14:00:30Z"
+   "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MA08SRCVKBSQ6QTJQGFJEJ09",
+   "name": "فحص جودة الكود",
+   "grade": null,
+   "subject": null,
+   "task": "يحلّل كود مشاريعه ويطلع العيوب ويصلّحها، بداية من دفتر المدرسة والدفتر.",
+   "waiting_on": null,
+   "changed_at": "2026-12-16T20:32:30Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -134,7 +143,16 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T17:56:15Z"
+   "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MA07QB7N6CWN0C32SFF7AEMN",
+   "name": "متصفح بإضافات للدفتر",
+   "grade": null,
+   "subject": null,
+   "task": "يكمّل المحادثة مع ChatGPT على متصفح فيه إضافات داخل تطبيق الدفتر.",
+   "waiting_on": null,
+   "changed_at": "2026-12-16T20:16:46Z"
   },
   {
    "agent_id": "agent-01M9ZDZ4ZH8XBJCQXDXBQ2NTXA",
@@ -143,7 +161,7 @@
    "subject": null,
    "task": "يراجع كل أوراق الإنجليزي 5-12 على الموقع الحي ويقارنها بوثيقة الوزارة 2026، ورقة ورقة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T13:02:48Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9ZCC5MWE8F4GR1HJH5G0VT7",
@@ -152,7 +170,7 @@
    "subject": null,
    "task": "يراجع صور ورقة إنجليزي الصف 6 التجريبية وحدة وحدة: أبيض وأسود، 3D بسيط، بلا كتابة جوّاها، وتوضّح السؤال.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T12:34:38Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -170,7 +188,7 @@
    "subject": null,
    "task": "يطابق تمارين الكتابة في أوراق الإنجليزي للصفوف 5-12 على أوراق الوزارة ووثيقة التقويم، صف بصف.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T13:03:37Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MA03S6BDSXNSXAMS04NQ0BFJ",
@@ -179,7 +197,7 @@
    "subject": null,
    "task": "يخلي وظائف إضافة نور تخدم داخل تطبيق الدفتر على lms.moe.gov.om بلا فايرفوكس.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T19:09:34Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T17:22:08+04:00",
+ "updated_at": "2026-12-16T17:53:02+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T13:22:02Z"
+   "changed_at": "2026-12-16T13:51:50Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -110,15 +110,6 @@
    "changed_at": "2026-12-16T11:40:19Z"
   },
   {
-   "agent_id": "agent-01M9X1QDG3Q92QGX2MQ9E1YF5K",
-   "name": "رفع على Uptodown",
-   "grade": null,
-   "subject": null,
-   "task": "يرفع التطبيقات على Uptodown ويتابع القبول.",
-   "waiting_on": null,
-   "changed_at": "2026-12-16T11:58:07Z"
-  },
-  {
    "agent_id": "agent-01M9Z4W799H6AG7NMQ9BBJX4ZP",
    "name": "صفحات فيسبوك وانستغرام",
    "grade": null,
@@ -135,6 +126,15 @@
    "task": "يعمل صفحة في rouhous.com فيها رابط تنزيل مباشر لكل تطبيق من الأربعة، ويتحقق من كل رابط قبل ما ينشرو.",
    "waiting_on": null,
    "changed_at": "2026-12-16T13:07:24Z"
+  },
+  {
+   "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
+   "name": "متابعة Uptodown",
+   "grade": null,
+   "subject": null,
+   "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
+   "waiting_on": null,
+   "changed_at": "2026-12-16T13:31:15Z"
   },
   {
    "agent_id": "agent-01M9ZDZ4ZH8XBJCQXDXBQ2NTXA",

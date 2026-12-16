@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T15:49:44+04:00",
+ "updated_at": "2026-12-16T16:20:59+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,16 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T11:48:03Z"
+   "changed_at": "2026-12-16T12:20:43Z"
+  },
+  {
+   "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
+   "name": "YouTube channel جاهز للتعليم",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-16T11:58:13Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -17,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T08:53:26Z"
+   "changed_at": "2026-12-16T11:54:13Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -56,15 +65,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01M9YG5WSS8KVZ9PM8QQ72XN7V",
-   "name": "الحلقة 1: كمّل حركة الفم",
-   "grade": null,
-   "subject": null,
-   "task": "يعاود يبني قطعات حركة الفم من الملفات المشتركة ويكمّل الحلقة والشورتات.",
-   "waiting_on": null,
-   "changed_at": "2026-12-16T10:12:12Z"
-  },
-  {
    "agent_id": "agent-01M9Z10BFFTE7MY21YZWWXFE47",
    "name": "الصفحة الرئيسية: تصميم موبايل",
    "grade": null,
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T11:49:31Z"
+   "changed_at": "2026-12-16T11:50:14Z"
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يرفع التطبيقات على Uptodown ويتابع القبول.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T09:01:04Z"
+   "changed_at": "2026-12-16T11:58:07Z"
   },
   {
    "agent_id": "agent-01M9Z4W799H6AG7NMQ9BBJX4ZP",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "يجهّز بروفيل وغلاف وبوستات ونصوص لصفحات الموقع، وأنت تنشرهم من التطبيق.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T11:49:29Z"
+   "changed_at": "2026-12-16T12:01:22Z"
   },
   {
    "agent_id": "agent-01M9YY29RZFYBHM2VAR26EQ5MK",
@@ -161,7 +161,16 @@
    "subject": null,
    "task": "يعمل صفحة في rouhous.com فيها رابط تنزيل مباشر لكل تطبيق من الأربعة، ويتحقق من كل رابط قبل ما ينشرو.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T11:49:38Z"
+   "changed_at": "2026-12-16T11:54:08Z"
+  },
+  {
+   "agent_id": "agent-01M9ZCC5MWE8F4GR1HJH5G0VT7",
+   "name": "مراجعة صور: إنجليزي 6 التجريبي",
+   "grade": null,
+   "subject": null,
+   "task": "يراجع صور ورقة إنجليزي الصف 6 التجريبية وحدة وحدة: أبيض وأسود، 3D بسيط، بلا كتابة جوّاها، وتوضّح السؤال.",
+   "waiting_on": null,
+   "changed_at": "2026-12-16T12:17:14Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -171,6 +180,15 @@
    "task": "يطابق أوراق العربي للصفوف 5-12 على وثيقة 2026، صف بصف، ويبلغك قبل ما يبدل كل صف.",
    "waiting_on": null,
    "changed_at": "2026-12-14T20:14:13Z"
+  },
+  {
+   "agent_id": "agent-01M9ZCDWGTDF8NWFSSXMFBMT3D",
+   "name": "مطابقة الكتابة 5-12",
+   "grade": null,
+   "subject": null,
+   "task": "يطابق تمارين الكتابة في أوراق الإنجليزي للصفوف 5-12 على أوراق الوزارة ووثيقة التقويم، صف بصف.",
+   "waiting_on": null,
+   "changed_at": "2026-12-16T12:20:43Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

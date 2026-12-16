@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T12:45:16+04:00",
+ "updated_at": "2026-12-16T13:16:09+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9XCD9VJHAZXK3ZEZTG4AGC6",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T08:42:32Z"
+   "changed_at": "2026-12-16T09:13:22Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T05:52:41Z"
+   "changed_at": "2026-12-16T08:53:26Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -74,13 +74,22 @@
    "changed_at": "2026-12-16T08:38:55Z"
   },
   {
+   "agent_id": "agent-01M9Z10BFFTE7MY21YZWWXFE47",
+   "name": "الصفحة الرئيسية: تصميم موبايل",
+   "grade": null,
+   "subject": null,
+   "task": "يصمّم الصفحة الرئيسية للموبايل ببطاقات ويعرضها عليك قبل ما تنشر.",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-16T09:02:07Z"
+  },
+  {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
    "name": "بناء تطبيقات: الاختبارات ورحلتي",
    "grade": null,
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T08:29:30Z"
+   "changed_at": "2026-12-16T08:53:43Z"
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -133,7 +142,7 @@
    "grade": null,
    "subject": null,
    "task": "يكتب وينشر سياسة خصوصية حقيقية لرحلتي ويجيب الرابط.",
-   "waiting_on": null,
+   "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-16T07:58:36Z"
   },
   {
@@ -143,7 +152,7 @@
    "subject": null,
    "task": "يبني في بوابة المعلّم شاشة توري وين التلميذ ضعيف، بالمهارات مو بالعلامة بس.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T07:48:11Z"
+   "changed_at": "2026-12-16T08:48:57Z"
   },
   {
    "agent_id": "agent-01M9YECC5V6DQP21M9GKTJYP8J",
@@ -161,7 +170,7 @@
    "subject": null,
    "task": "يرفع التطبيقات على Uptodown ويتابع القبول.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T08:10:50Z"
+   "changed_at": "2026-12-16T09:01:04Z"
   },
   {
    "agent_id": "agent-01M9YY29RZFYBHM2VAR26EQ5MK",
@@ -170,7 +179,7 @@
    "subject": null,
    "task": "يعمل صفحة في rouhous.com فيها رابط تنزيل مباشر لكل تطبيق من الأربعة، ويتحقق من كل رابط قبل ما ينشرو.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T08:44:03Z"
+   "changed_at": "2026-12-16T09:15:58Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

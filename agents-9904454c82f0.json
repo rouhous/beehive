@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T12:14:40+04:00",
+ "updated_at": "2026-12-16T12:45:16+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9XCD9VJHAZXK3ZEZTG4AGC6",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T08:11:45Z"
+   "changed_at": "2026-12-16T08:42:32Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "يعاود يبني قطعات حركة الفم من الملفات المشتركة ويكمّل الحلقة والشورتات.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T07:53:32Z"
+   "changed_at": "2026-12-16T08:38:55Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T08:13:33Z"
+   "changed_at": "2026-12-16T08:29:30Z"
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T08:10:23Z"
+   "changed_at": "2026-12-16T08:23:59Z"
   },
   {
    "agent_id": "agent-01M9X9N6WD9RFRMS4T27ZZ6HC0",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "يعمل صفحة في rouhous.com فيها رابط تنزيل مباشر لكل تطبيق من الأربعة، ويتحقق من كل رابط قبل ما ينشرو.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T08:14:27Z"
+   "changed_at": "2026-12-16T08:44:03Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

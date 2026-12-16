@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T22:29:40+04:00",
+ "updated_at": "2026-12-16T23:31:21+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T18:20:05Z"
+   "changed_at": "2026-12-16T19:22:45Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T18:22:35Z"
+   "changed_at": "2026-12-16T19:05:18Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -98,7 +98,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T18:23:12Z"
+   "changed_at": "2026-12-16T19:12:02Z"
   },
   {
    "agent_id": "agent-01M9YG43EJGZBERBRA34SWEYQ6",
@@ -171,6 +171,15 @@
    "task": "يطابق تمارين الكتابة في أوراق الإنجليزي للصفوف 5-12 على أوراق الوزارة ووثيقة التقويم، صف بصف.",
    "waiting_on": null,
    "changed_at": "2026-12-16T13:03:37Z"
+  },
+  {
+   "agent_id": "agent-01MA03S6BDSXNSXAMS04NQ0BFJ",
+   "name": "نور داخل التطبيق",
+   "grade": null,
+   "subject": null,
+   "task": "يخلي وظائف إضافة نور تخدم داخل تطبيق الدفتر على lms.moe.gov.om بلا فايرفوكس.",
+   "waiting_on": null,
+   "changed_at": "2026-12-16T19:09:34Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

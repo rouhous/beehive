@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T07:09:36+04:00",
+ "updated_at": "2026-12-16T07:38:01+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W76CPMSP0F12GTTT9MP8GC",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T03:02:13Z"
+   "changed_at": "2026-12-16T03:33:02Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T01:47:44Z"
+   "changed_at": "2026-12-16T03:37:24Z"
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T01:52:32Z"
+   "changed_at": "2026-12-16T03:37:44Z"
   },
   {
    "agent_id": "agent-01M9X9N6WD9RFRMS4T27ZZ6HC0",
@@ -146,13 +146,22 @@
    "changed_at": "2026-12-16T02:06:14Z"
   },
   {
+   "agent_id": "agent-01M9YECC5V6DQP21M9GKTJYP8J",
+   "name": "رحلتي: فحص المنافسين في عمان",
+   "grade": null,
+   "subject": null,
+   "task": "يتأكد بالدليل واش فما تطبيق مشابه لرحلتي في عمان، ويجيب الصياغة الصحيحة للإعلان.",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-16T03:31:32Z"
+  },
+  {
    "agent_id": "agent-01M9X1QDG3Q92QGX2MQ9E1YF5K",
    "name": "رفع على Uptodown",
    "grade": null,
    "subject": null,
    "task": "يرفع التطبيقات على Uptodown ويتابع القبول.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T16:21:41Z"
+   "changed_at": "2026-12-16T03:36:07Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

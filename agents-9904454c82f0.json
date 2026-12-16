@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T07:38:01+04:00",
+ "updated_at": "2026-12-16T08:10:16+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9W76CPMSP0F12GTTT9MP8GC",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T03:33:02Z"
+   "changed_at": "2026-12-16T04:04:03Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -83,13 +83,22 @@
    "changed_at": "2026-12-15T16:58:47Z"
   },
   {
+   "agent_id": "agent-01M9YG5WSS8KVZ9PM8QQ72XN7V",
+   "name": "الحلقة 1: كمّل حركة الفم",
+   "grade": null,
+   "subject": null,
+   "task": "يعاود يبني قطعات حركة الفم من الملفات المشتركة ويكمّل الحلقة والشورتات.",
+   "waiting_on": null,
+   "changed_at": "2026-12-16T04:09:48Z"
+  },
+  {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
    "name": "بناء تطبيقات: الاختبارات ورحلتي",
    "grade": null,
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T03:37:24Z"
+   "changed_at": "2026-12-16T03:39:29Z"
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -98,7 +107,7 @@
    "subject": null,
    "task": "يصلّح الصفحة البيضاء اللي تطلع في تطبيق الإنجليزي.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T01:39:17Z"
+   "changed_at": "2026-12-16T03:53:34Z"
   },
   {
    "agent_id": "agent-01M9WPCMFV096ZY05EFXAG065R",
@@ -125,7 +134,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T03:37:44Z"
+   "changed_at": "2026-12-16T04:10:09Z"
   },
   {
    "agent_id": "agent-01M9X9N6WD9RFRMS4T27ZZ6HC0",
@@ -146,6 +155,24 @@
    "changed_at": "2026-12-16T02:06:14Z"
   },
   {
+   "agent_id": "agent-01M9YF6GS6T4TB25BHFVQMJ0QS",
+   "name": "رحلتي: سياسة الخصوصية",
+   "grade": null,
+   "subject": null,
+   "task": "يكتب وينشر سياسة خصوصية حقيقية لرحلتي ويجيب الرابط.",
+   "waiting_on": null,
+   "changed_at": "2026-12-16T03:53:12Z"
+  },
+  {
+   "agent_id": "agent-01M9YG43EJGZBERBRA34SWEYQ6",
+   "name": "رحلتي: شاشة نقاط الضعف",
+   "grade": null,
+   "subject": null,
+   "task": "يبني في بوابة المعلّم شاشة توري وين التلميذ ضعيف، بالمهارات مو بالعلامة بس.",
+   "waiting_on": null,
+   "changed_at": "2026-12-16T04:10:05Z"
+  },
+  {
    "agent_id": "agent-01M9YECC5V6DQP21M9GKTJYP8J",
    "name": "رحلتي: فحص المنافسين في عمان",
    "grade": null,
@@ -161,7 +188,7 @@
    "subject": null,
    "task": "يرفع التطبيقات على Uptodown ويتابع القبول.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T03:36:07Z"
+   "changed_at": "2026-12-16T03:53:50Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

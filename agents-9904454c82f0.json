@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T22:34:59+04:00",
+ "updated_at": "2026-12-17T23:05:44+04:00",
  "agents": [
   {
    "agent_id": "agent-01MA1VED34MNM2TEMH52M92WYW",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T18:25:43Z"
+   "changed_at": "2026-12-17T18:54:08Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "يكمّل مراجعة أوراق الإنجليزي على وثيقة الوزارة ويصلّح الباقي.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T18:04:31Z"
+   "changed_at": "2026-12-17T18:50:37Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

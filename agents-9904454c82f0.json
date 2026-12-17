@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T07:12:19+04:00",
+ "updated_at": "2026-12-17T07:43:07+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T03:07:02Z"
+   "changed_at": "2026-12-17T03:38:00Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -47,13 +47,13 @@
    "changed_at": "2026-12-14T21:44:09Z"
   },
   {
-   "agent_id": "agent-01M9Z10BFFTE7MY21YZWWXFE47",
-   "name": "الصفحة الرئيسية: تصميم موبايل",
+   "agent_id": "agent-01MA112WVT55DK2CSSFXZM0CNR",
+   "name": "الإضافة: نقل الدرجات محليًا",
    "grade": null,
    "subject": null,
-   "task": "يصمّم الصفحة الرئيسية للموبايل ببطاقات ويعرضها عليك قبل ما تنشر.",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
+   "task": "يزيد في إضافة دفتر نور نقل الدرجات من صفحة الدفتر لصفحة البوابة، كامل داخل المتصفح بلا ما يتبعث شيء لخادم.",
+   "waiting_on": null,
+   "changed_at": "2026-12-17T03:41:13Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T20:31:23Z"
+   "changed_at": "2026-12-17T03:34:04Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -98,7 +98,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-16T22:30:55Z"
+   "changed_at": "2026-12-17T03:42:55Z"
   },
   {
    "agent_id": "agent-01M9YG43EJGZBERBRA34SWEYQ6",
@@ -108,33 +108,6 @@
    "task": "يبني في بوابة المعلّم شاشة توري وين التلميذ ضعيف، بالمهارات مو بالعلامة بس.",
    "waiting_on": null,
    "changed_at": "2026-12-17T03:04:06Z"
-  },
-  {
-   "agent_id": "agent-01M9Z4W799H6AG7NMQ9BBJX4ZP",
-   "name": "صفحات فيسبوك وانستغرام",
-   "grade": null,
-   "subject": null,
-   "task": "يجهّز بروفيل وغلاف وبوستات ونصوص لصفحات الموقع، وأنت تنشرهم من التطبيق.",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01M9YY29RZFYBHM2VAR26EQ5MK",
-   "name": "صفحة تنزيل لكل التطبيقات",
-   "grade": null,
-   "subject": null,
-   "task": "يعمل صفحة في rouhous.com فيها رابط تنزيل مباشر لكل تطبيق من الأربعة، ويتحقق من كل رابط قبل ما ينشرو.",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MA08SRCVKBSQ6QTJQGFJEJ09",
-   "name": "فحص جودة الكود",
-   "grade": null,
-   "subject": null,
-   "task": "يحلّل كود مشاريعه ويطلع العيوب ويصلّحها، بداية من دفتر المدرسة والدفتر.",
-   "waiting_on": null,
-   "changed_at": "2026-12-16T20:33:08Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -164,15 +137,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01M9ZCC5MWE8F4GR1HJH5G0VT7",
-   "name": "مراجعة صور: إنجليزي 6 التجريبي",
-   "grade": null,
-   "subject": null,
-   "task": "يراجع صور ورقة إنجليزي الصف 6 التجريبية وحدة وحدة: أبيض وأسود، 3D بسيط، بلا كتابة جوّاها، وتوضّح السؤال.",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
    "name": "مطابقة العربي 5-12 على نسخة 2026",
    "grade": null,
@@ -187,15 +151,6 @@
    "grade": null,
    "subject": null,
    "task": "يطابق تمارين الكتابة في أوراق الإنجليزي للصفوف 5-12 على أوراق الوزارة ووثيقة التقويم، صف بصف.",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MA03S6BDSXNSXAMS04NQ0BFJ",
-   "name": "نور داخل التطبيق",
-   "grade": null,
-   "subject": null,
-   "task": "يخلي وظائف إضافة نور تخدم داخل تطبيق الدفتر على lms.moe.gov.om بلا فايرفوكس.",
    "waiting_on": null,
    "changed_at": null
   },

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T07:43:07+04:00",
+ "updated_at": "2026-12-17T08:15:38+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T03:38:00Z"
+   "changed_at": "2026-12-17T04:08:53Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -18,6 +18,15 @@
    "task": "—",
    "waiting_on": null,
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MA125A1P9N29DN57GD27KX7Y",
+   "name": "myexams: فحص التحويلات",
+   "grade": null,
+   "subject": null,
+   "task": "يحلّل ليش جوجل ما تفهرسش صفحات myexams بسبب التحويلات، تحليل برك بلا تعديل.",
+   "waiting_on": null,
+   "changed_at": "2026-12-17T03:55:40Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -53,7 +62,7 @@
    "subject": null,
    "task": "يزيد في إضافة دفتر نور نقل الدرجات من صفحة الدفتر لصفحة البوابة، كامل داخل المتصفح بلا ما يتبعث شيء لخادم.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T03:41:13Z"
+   "changed_at": "2026-12-17T03:59:35Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -98,7 +107,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T03:42:55Z"
+   "changed_at": "2026-12-17T03:45:29Z"
   },
   {
    "agent_id": "agent-01M9YG43EJGZBERBRA34SWEYQ6",

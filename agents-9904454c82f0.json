@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T09:46:06+04:00",
+ "updated_at": "2026-12-17T10:16:48+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T05:41:44Z"
+   "changed_at": "2026-12-17T06:12:36Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "يزيد في إضافة دفتر نور نقل الدرجات من صفحة الدفتر لصفحة البوابة، كامل داخل المتصفح بلا ما يتبعث شيء لخادم.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T04:25:16Z"
+   "changed_at": "2026-12-17T06:07:46Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T05:11:19Z"
+   "changed_at": "2026-12-17T06:08:25Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -107,7 +107,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T05:44:15Z"
+   "changed_at": "2026-12-17T06:08:13Z"
   },
   {
    "agent_id": "agent-01M9YG43EJGZBERBRA34SWEYQ6",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T02:55:51Z"
+   "changed_at": "2026-12-17T05:55:54Z"
   },
   {
    "agent_id": "agent-01MA07QB7N6CWN0C32SFF7AEMN",

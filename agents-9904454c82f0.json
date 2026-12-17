@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T02:40:51+04:00",
+ "updated_at": "2026-12-18T03:12:03+04:00",
  "agents": [
   {
    "agent_id": "agent-01MA1VED34MNM2TEMH52M92WYW",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يفحص حساب AdMob ويحلّ ليش الإعلانات واقفة في جاهز للاختبارات وجاهز للدفتر.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T11:24:14Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T22:25:30Z"
+   "changed_at": "2026-12-17T23:11:39Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "يحلّل ليش جوجل ما تفهرسش صفحات myexams بسبب التحويلات، تحليل برك بلا تعديل.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T06:20:39Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -44,7 +44,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T15:01:37Z"
+   "changed_at": "2026-12-15T02:26:31Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "يزيد في إضافة دفتر نور نقل الدرجات من صفحة الدفتر لصفحة البوابة، كامل داخل المتصفح بلا ما يتبعث شيء لخادم.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T06:51:35Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T18:14:08Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T18:02:22Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T14:20:36Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9YG43EJGZBERBRA34SWEYQ6",

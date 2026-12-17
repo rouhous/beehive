@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T00:07:07+04:00",
+ "updated_at": "2026-12-18T00:37:56+04:00",
  "agents": [
   {
    "agent_id": "agent-01MA1VED34MNM2TEMH52M92WYW",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T19:23:41Z"
+   "changed_at": "2026-12-17T20:24:30Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -137,22 +137,13 @@
    "changed_at": "2026-12-17T17:56:13Z"
   },
   {
-   "agent_id": "agent-01MA07QB7N6CWN0C32SFF7AEMN",
-   "name": "متصفح بإضافات للدفتر",
-   "grade": null,
-   "subject": null,
-   "task": "يكمّل المحادثة مع ChatGPT على متصفح فيه إضافات داخل تطبيق الدفتر.",
-   "waiting_on": null,
-   "changed_at": "2026-12-16T20:16:46Z"
-  },
-  {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",
    "name": "مراجعة أوراق الإنجليزي (متابعة)",
    "grade": null,
    "subject": null,
    "task": "يكمّل مراجعة أوراق الإنجليزي على وثيقة الوزارة ويصلّح الباقي.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T18:50:37Z"
+   "changed_at": "2026-12-17T20:22:15Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

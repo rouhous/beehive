@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T08:15:38+04:00",
+ "updated_at": "2026-12-17T08:44:33+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T04:08:53Z"
+   "changed_at": "2026-12-17T04:39:51Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "يزيد في إضافة دفتر نور نقل الدرجات من صفحة الدفتر لصفحة البوابة، كامل داخل المتصفح بلا ما يتبعث شيء لخادم.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T03:59:35Z"
+   "changed_at": "2026-12-17T04:25:16Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",

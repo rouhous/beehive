@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T10:23:39+04:00",
+ "updated_at": "2026-12-18T10:53:14+04:00",
  "agents": [
   {
    "agent_id": "agent-01MA1VED34MNM2TEMH52M92WYW",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T06:00:22Z"
+   "changed_at": "2026-12-18T06:30:27Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-18T06:52:55Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T06:11:14Z"
+   "changed_at": "2026-12-18T06:52:49Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -188,7 +188,7 @@
    "subject": null,
    "task": "يرجع لدردشة «خبير تسويق عالمي» في ChatGPT ويبعث ملفات المشاريع والشعارات وصورة رحلتي، ويبعث رسالة التصحيح (البراند «جاهز») ويكمّل الخطة، بلا ما ينشر حتى شيء.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T06:22:38Z"
+   "changed_at": "2026-12-18T06:50:11Z"
   }
  ]
 }

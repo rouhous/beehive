@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T10:53:14+04:00",
+ "updated_at": "2026-12-18T11:23:56+04:00",
  "agents": [
   {
    "agent_id": "agent-01MA1VED34MNM2TEMH52M92WYW",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يفحص حساب AdMob ويحلّ ليش الإعلانات واقفة في جاهز للاختبارات وجاهز للدفتر.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-18T07:09:43Z"
   },
   {
    "agent_id": "agent-01MA3M96ZDWYZYHZNZ4KEVD7GA",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-18T03:56:45Z"
+   "changed_at": "2026-12-18T07:09:39Z"
   },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T06:30:27Z"
+   "changed_at": "2026-12-18T07:16:25Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-18T06:52:55Z"
+   "changed_at": "2026-12-18T07:09:52Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T06:52:49Z"
+   "changed_at": "2026-12-18T07:19:29Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T05:21:59Z"
+   "changed_at": "2026-12-18T07:22:30Z"
   },
   {
    "agent_id": "agent-01MA3R7NKFM7C9PJ7MJ5HJ88F5",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-18T05:09:24Z"
+   "changed_at": "2026-12-18T07:09:42Z"
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -107,7 +107,7 @@
    "subject": null,
    "task": "يجهّز منشورات وبوسترات للترويج للموقع والتطبيقات بروابط تنزيل مباشرة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T05:38:00Z"
+   "changed_at": "2026-12-18T07:09:36Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-18T07:09:46Z"
   },
   {
    "agent_id": "agent-01M9YG43EJGZBERBRA34SWEYQ6",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T05:57:19Z"
+   "changed_at": "2026-12-18T07:09:40Z"
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",
@@ -188,7 +188,7 @@
    "subject": null,
    "task": "يرجع لدردشة «خبير تسويق عالمي» في ChatGPT ويبعث ملفات المشاريع والشعارات وصورة رحلتي، ويبعث رسالة التصحيح (البراند «جاهز») ويكمّل الخطة، بلا ما ينشر حتى شيء.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T06:50:11Z"
+   "changed_at": "2026-12-18T07:16:13Z"
   }
  ]
 }

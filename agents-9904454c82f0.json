@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T23:42:31+04:00",
+ "updated_at": "2026-12-19T00:13:13+04:00",
  "agents": [
   {
    "agent_id": "agent-01MA3M96ZDWYZYHZNZ4KEVD7GA",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-18T07:09:39Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T19:39:16Z"
+   "changed_at": "2026-12-18T20:09:39Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-18T11:23:36Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T15:03:13Z"
+   "changed_at": "2026-12-15T02:26:31Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T17:37:15Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T07:22:30Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MA3R7NKFM7C9PJ7MJ5HJ88F5",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-18T07:09:42Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -98,7 +98,7 @@
    "subject": null,
    "task": "يجهّز منشورات وبوسترات للترويج للموقع والتطبيقات بروابط تنزيل مباشرة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T07:09:36Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -107,7 +107,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T07:09:46Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9YG43EJGZBERBRA34SWEYQ6",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "يبني في بوابة المعلّم شاشة توري وين التلميذ ضعيف، بالمهارات مو بالعلامة بس.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T15:08:39Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MA507M5YZG0EZKBPP9NXPCBQ",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "ينزّل كتب الوزارة اللي في فهرس نور (217 كتاب) ويرفعهم في درايف مقسّمين صف/مادة، وياخذ لكل كتاب رابط تحميل مباشر.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T19:04:15Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T17:56:49Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يكمّل مراجعة أوراق الإنجليزي على وثيقة الوزارة ويصلّح الباقي.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T17:38:58Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -179,7 +179,7 @@
    "subject": null,
    "task": "ياخذ نسخة للقراءة بس من دوال الدفتر وقاعدة البيانات والسياسات في Supabase، ويكتبها في ملفات للتقرير، بلا ما يبدّل حتى شيء.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T03:49:04Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MA4D3TWE546V8NHKBJ6K17M1",
@@ -188,7 +188,7 @@
    "subject": null,
    "task": "يدخل بحسابك في نور ويقرا بنية صفحة إدخال الدرجات بس: الجدول، صفوف الطلبة، الأعمدة، وخانات الإدخال، بلا ما يلمس حتى درجة ولا يحفظ.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T11:09:41Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MA3JVKVGB7ANVMNWK9P2E869",
@@ -197,7 +197,7 @@
    "subject": null,
    "task": "يرجع لدردشة «خبير تسويق عالمي» في ChatGPT ويبعث ملفات المشاريع والشعارات وصورة رحلتي، ويبعث رسالة التصحيح (البراند «جاهز») ويكمّل الخطة، بلا ما ينشر حتى شيء.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T15:17:46Z"
+   "changed_at": null
   }
  ]
 }

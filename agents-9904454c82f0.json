@@ -1,15 +1,6 @@
 {
- "updated_at": "2026-12-18T14:59:20+04:00",
+ "updated_at": "2026-12-18T15:29:55+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01MA1VED34MNM2TEMH52M92WYW",
-   "name": "AdMob: فحص التطبيقات",
-   "grade": null,
-   "subject": null,
-   "task": "يفحص حساب AdMob ويحلّ ليش الإعلانات واقفة في جاهز للاختبارات وجاهز للدفتر.",
-   "waiting_on": null,
-   "changed_at": "2026-12-18T09:29:57Z"
-  },
   {
    "agent_id": "agent-01MA3M96ZDWYZYHZNZ4KEVD7GA",
    "name": "Home page identity: جاهز للتعليم",
@@ -26,7 +17,16 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T10:33:25Z"
+   "changed_at": "2026-12-18T11:04:05Z"
+  },
+  {
+   "agent_id": "agent-01MA4D3TWE546V8NHKBJ6K17M1",
+   "name": "Noor grade-entry page inspection",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-18T11:09:41Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-18T07:09:52Z"
+   "changed_at": "2026-12-18T11:23:36Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T09:34:26Z"
+   "changed_at": "2026-12-18T11:29:43Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يكمّل مراجعة أوراق الإنجليزي على وثيقة الوزارة ويصلّح الباقي.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T08:24:22Z"
+   "changed_at": "2026-12-18T11:24:48Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -188,7 +188,7 @@
    "subject": null,
    "task": "يرجع لدردشة «خبير تسويق عالمي» في ChatGPT ويبعث ملفات المشاريع والشعارات وصورة رحلتي، ويبعث رسالة التصحيح (البراند «جاهز») ويكمّل الخطة، بلا ما ينشر حتى شيء.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T07:43:10Z"
+   "changed_at": "2026-12-18T11:08:20Z"
   }
  ]
 }

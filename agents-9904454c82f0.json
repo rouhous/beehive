@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T12:56:14+04:00",
+ "updated_at": "2026-12-18T13:26:56+04:00",
  "agents": [
   {
    "agent_id": "agent-01MA1VED34MNM2TEMH52M92WYW",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يفحص حساب AdMob ويحلّ ليش الإعلانات واقفة في جاهز للاختبارات وجاهز للدفتر.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T07:09:43Z"
+   "changed_at": "2026-12-18T09:26:28Z"
   },
   {
    "agent_id": "agent-01MA3M96ZDWYZYHZNZ4KEVD7GA",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T08:32:06Z"
+   "changed_at": "2026-12-18T09:02:59Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "يبني في بوابة المعلّم شاشة توري وين التلميذ ضعيف، بالمهارات مو بالعلامة بس.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T03:07:07Z"
+   "changed_at": "2026-12-18T09:07:54Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T07:09:40Z"
+   "changed_at": "2026-12-18T08:56:47Z"
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",

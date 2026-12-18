@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T08:50:11+04:00",
+ "updated_at": "2026-12-18T09:22:46+04:00",
  "agents": [
   {
    "agent_id": "agent-01MA1VED34MNM2TEMH52M92WYW",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T04:29:09Z"
+   "changed_at": "2026-12-18T04:59:37Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -80,7 +80,16 @@
    "subject": null,
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T04:49:28Z"
+   "changed_at": "2026-12-18T05:21:59Z"
+  },
+  {
+   "agent_id": "agent-01MA3R7NKFM7C9PJ7MJ5HJ88F5",
+   "name": "بوستر جاهز للتعليم — نسخة مصلّحة",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-18T05:09:24Z"
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -117,15 +126,6 @@
    "task": "يبني في بوابة المعلّم شاشة توري وين التلميذ ضعيف، بالمهارات مو بالعلامة بس.",
    "waiting_on": null,
    "changed_at": "2026-12-18T03:07:07Z"
-  },
-  {
-   "agent_id": "agent-01MA2VX95P7BRJVWFQ1GMK2Y1J",
-   "name": "قراءة آخر محادثة ChatGPT",
-   "grade": null,
-   "subject": null,
-   "task": "يفتح ChatGPT ويقرا آخر محادثة ويجيب شنوة فيها.",
-   "waiting_on": null,
-   "changed_at": "2026-12-17T20:44:37Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -180,24 +180,6 @@
    "task": "ياخذ نسخة للقراءة بس من دوال الدفتر وقاعدة البيانات والسياسات في Supabase، ويكتبها في ملفات للتقرير، بلا ما يبدّل حتى شيء.",
    "waiting_on": null,
    "changed_at": "2026-12-18T03:49:04Z"
-  },
-  {
-   "agent_id": "agent-01MA3MZJMTMBF0BWWKWY7J0SEB",
-   "name": "يطبّق الثلاثة إصلاحات في Supabase",
-   "grade": null,
-   "subject": null,
-   "task": "يطبّق ثلاثة إصلاحات أمنية بالضبط في قاعدة الدفتر (سحب صلاحيات التنفيذ من anon و authenticated على دالتين وتسجيل المدرّس)، بترتيب الخطة، وبلا ما يمسّ حتى شيء آخر.",
-   "waiting_on": null,
-   "changed_at": "2026-12-18T04:05:05Z"
-  },
-  {
-   "agent_id": "agent-01MA3MF7KBBCGE7ZXFWXQD8T1C",
-   "name": "يقرا صلاحيات Supabase الحية",
-   "grade": null,
-   "subject": null,
-   "task": "ياخذ قراءة بس من قاعدة الدفتر: صلاحيات الدوال والجداول وأجساد الدوال الحية، ويحفظها في ملفات، بلا ما يبدّل حتى شيء.",
-   "waiting_on": null,
-   "changed_at": "2026-12-18T03:56:39Z"
   },
   {
    "agent_id": "agent-01MA3JVKVGB7ANVMNWK9P2E869",

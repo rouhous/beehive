@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T21:39:28+04:00",
+ "updated_at": "2026-12-18T22:10:52+04:00",
  "agents": [
   {
    "agent_id": "agent-01MA3M96ZDWYZYHZNZ4KEVD7GA",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T17:38:45Z"
+   "changed_at": "2026-12-18T18:09:23Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "ينزّل كتب الوزارة اللي في فهرس نور (217 كتاب) ويرفعهم في درايف مقسّمين صف/مادة، وياخذ لكل كتاب رابط تحميل مباشر.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T17:38:48Z"
+   "changed_at": "2026-12-18T18:09:54Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T14:56:40Z"
+   "changed_at": "2026-12-18T17:56:49Z"
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",

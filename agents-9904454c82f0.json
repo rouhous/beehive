@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T03:42:39+04:00",
+ "updated_at": "2026-12-18T04:13:18+04:00",
  "agents": [
   {
    "agent_id": "agent-01MA1VED34MNM2TEMH52M92WYW",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T23:33:21Z"
+   "changed_at": "2026-12-17T23:58:04Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-17T20:56:12Z"
+   "changed_at": "2026-12-17T23:56:15Z"
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",

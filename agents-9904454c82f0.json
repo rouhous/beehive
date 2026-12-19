@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T08:55:58+04:00",
+ "updated_at": "2026-12-19T09:26:42+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T04:45:43Z"
+   "changed_at": "2026-12-19T05:15:44Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -65,15 +65,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MA3R7NKFM7C9PJ7MJ5HJ88F5",
-   "name": "بوستر جاهز للتعليم — نسخة مصلّحة",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-19T03:58:29Z"
-  },
-  {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
    "name": "تطبيق الإنجليزي: الصفحة البيضاء",
    "grade": null,
@@ -116,7 +107,7 @@
    "subject": null,
    "task": "ينزّل كتب الوزارة اللي في فهرس نور (217 كتاب) ويرفعهم في درايف مقسّمين صف/مادة، وياخذ لكل كتاب رابط تحميل مباشر.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T04:54:00Z"
+   "changed_at": "2026-12-19T05:24:20Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",

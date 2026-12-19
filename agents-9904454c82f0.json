@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T12:00:56+04:00",
+ "updated_at": "2026-12-19T12:31:12+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T07:47:13Z"
+   "changed_at": "2026-12-19T08:17:29Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T07:52:14Z"
+   "changed_at": "2026-12-19T08:30:52Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "ينزّل كتب الوزارة اللي في فهرس نور (217 كتاب) ويرفعهم في درايف مقسّمين صف/مادة، وياخذ لكل كتاب رابط تحميل مباشر.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T07:55:55Z"
+   "changed_at": "2026-12-19T08:30:06Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "يدخل AI Studio بحسابك ويجرّب هل ياخذ مشروع تطبيق موجود ويقرا الكود ويعطي أخطاء حقيقية ويعدّل ويرجّع كود يتبنى، بلا ما ينشر ولا يخلّص شي.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T07:41:39Z"
+   "changed_at": "2026-12-19T08:11:56Z"
   },
   {
    "agent_id": "agent-01MA4D3TWE546V8NHKBJ6K17M1",

@@ -1,15 +1,6 @@
 {
- "updated_at": "2026-12-19T07:23:56+04:00",
+ "updated_at": "2026-12-19T07:54:33+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01MA3M96ZDWYZYHZNZ4KEVD7GA",
-   "name": "Home page identity: جاهز للتعليم",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-19T02:57:58Z"
-  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -17,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T03:14:25Z"
+   "changed_at": "2026-12-19T03:44:45Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +53,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T02:16:07Z"
+   "changed_at": "2026-12-19T03:50:57Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -125,7 +116,7 @@
    "subject": null,
    "task": "ينزّل كتب الوزارة اللي في فهرس نور (217 كتاب) ويرفعهم في درايف مقسّمين صف/مادة، وياخذ لكل كتاب رابط تحميل مباشر.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T03:17:33Z"
+   "changed_at": "2026-12-19T03:53:23Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -179,7 +170,7 @@
    "subject": null,
    "task": "يدخل AI Studio بحسابك ويجرّب هل ياخذ مشروع تطبيق موجود ويقرا الكود ويعطي أخطاء حقيقية ويعدّل ويرجّع كود يتبنى، بلا ما ينشر ولا يخلّص شي.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T03:16:36Z"
+   "changed_at": "2026-12-19T03:54:19Z"
   },
   {
    "agent_id": "agent-01MA4D3TWE546V8NHKBJ6K17M1",

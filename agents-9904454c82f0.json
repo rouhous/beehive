@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T19:11:35+04:00",
+ "updated_at": "2026-12-19T19:42:08+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T14:51:35Z"
+   "changed_at": "2026-12-19T15:21:44Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "ينزّل كتب الوزارة اللي في فهرس نور (217 كتاب) ويرفعهم في درايف مقسّمين صف/مادة، وياخذ لكل كتاب رابط تحميل مباشر.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T14:57:26Z"
+   "changed_at": "2026-12-19T15:12:22Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -171,6 +171,15 @@
    "task": "يدخل AI Studio بحسابك ويجرّب هل ياخذ مشروع تطبيق موجود ويقرا الكود ويعطي أخطاء حقيقية ويعدّل ويرجّع كود يتبنى، بلا ما ينشر ولا يخلّص شي.",
    "waiting_on": null,
    "changed_at": "2026-12-19T08:11:56Z"
+  },
+  {
+   "agent_id": "agent-01MA7F6P5KJ8FW3BA1F87ZR0Y0",
+   "name": "يكمّل نقل كتب نور للدرايف",
+   "grade": null,
+   "subject": null,
+   "task": "يكمّل خدمة نقل كتب نور من الوزارة لدرايفك في جذر noor-books: ياخذ بلاصة الوكيل اللي مات، ويعدّل اللي ناقص، بلا ما يحذف شي بلا أمر.",
+   "waiting_on": null,
+   "changed_at": "2026-12-19T15:41:39Z"
   }
  ]
 }

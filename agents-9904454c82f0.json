@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T00:18:24+04:00",
+ "updated_at": "2026-12-20T00:49:08+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:58:24Z"
+   "changed_at": "2026-12-19T20:24:55Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -52,8 +52,8 @@
    "grade": null,
    "subject": null,
    "task": "—",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
+   "waiting_on": null,
+   "changed_at": "2026-12-19T20:44:15Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T20:18:13Z"
+   "changed_at": "2026-12-19T20:41:12Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -179,7 +179,7 @@
    "subject": null,
    "task": "يكمّل خدمة نقل كتب نور من الوزارة لدرايفك في جذر noor-books: ياخذ بلاصة الوكيل اللي مات، ويعدّل اللي ناقص، بلا ما يحذف شي بلا أمر.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-19T20:24:25Z"
   }
  ]
 }

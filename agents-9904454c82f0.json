@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T21:14:17+04:00",
+ "updated_at": "2026-12-19T22:16:07+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T16:53:02Z"
+   "changed_at": "2026-12-19T17:53:21Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -74,6 +74,15 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MA7R3ZETDMGTMQKNE2211HPQ",
+   "name": "جسر التميز: نسخة و محتوى",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-19T18:15:49Z"
+  },
+  {
    "agent_id": "agent-01M9Z3BV4K8VKDZ5VYCA5PS3E1",
    "name": "حزمة ترويج للموقع والتطبيقات",
    "grade": null,
@@ -116,7 +125,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T14:57:16Z"
+   "changed_at": "2026-12-19T17:57:12Z"
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",
@@ -125,7 +134,7 @@
    "subject": null,
    "task": "يكمّل مراجعة أوراق الإنجليزي على وثيقة الوزارة ويصلّح الباقي.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T11:40:25Z"
+   "changed_at": "2026-12-19T17:40:59Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -170,7 +179,7 @@
    "subject": null,
    "task": "يكمّل خدمة نقل كتب نور من الوزارة لدرايفك في جذر noor-books: ياخذ بلاصة الوكيل اللي مات، ويعدّل اللي ناقص، بلا ما يحذف شي بلا أمر.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T16:21:21Z"
+   "changed_at": "2026-12-19T18:05:21Z"
   }
  ]
 }

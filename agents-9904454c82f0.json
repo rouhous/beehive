@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T03:22:53+04:00",
+ "updated_at": "2026-12-20T03:53:50+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T22:56:26Z"
+   "changed_at": "2026-12-19T23:26:44Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T23:19:05Z"
+   "changed_at": "2026-12-19T23:52:20Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -128,6 +128,24 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MA8AGZGGB12TV7DB2NDBNYBP",
+   "name": "فحص AI Studio لـvc166",
+   "grade": null,
+   "subject": null,
+   "task": "يفحص نسخة الإضافة vc166 ويقول العيوب",
+   "waiting_on": null,
+   "changed_at": "2026-12-19T23:48:44Z"
+  },
+  {
+   "agent_id": "agent-01MA8AGYK8EBQK9YBMMH03566Q",
+   "name": "فحص ChatGPT لـvc166",
+   "grade": null,
+   "subject": null,
+   "task": "يفحص نسخة الإضافة vc166 ويقول العيوب",
+   "waiting_on": null,
+   "changed_at": "2026-12-19T23:48:57Z"
+  },
+  {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
    "name": "متابعة Uptodown",
    "grade": null,
@@ -143,7 +161,7 @@
    "subject": null,
    "task": "يكمّل مراجعة أوراق الإنجليزي على وثيقة الوزارة ويصلّح الباقي.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-19T23:41:17Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -179,7 +197,7 @@
    "subject": null,
    "task": "يكمّل خدمة نقل كتب نور من الوزارة لدرايفك في جذر noor-books: ياخذ بلاصة الوكيل اللي مات، ويعدّل اللي ناقص، بلا ما يحذف شي بلا أمر.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T23:08:35Z"
+   "changed_at": "2026-12-19T23:41:57Z"
   }
  ]
 }

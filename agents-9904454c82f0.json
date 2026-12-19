@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T09:26:42+04:00",
+ "updated_at": "2026-12-19T09:57:47+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T05:15:44Z"
+   "changed_at": "2026-12-19T05:46:03Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -101,13 +101,22 @@
    "changed_at": "2026-12-19T04:31:02Z"
   },
   {
+   "agent_id": "agent-01MA6CFJG725JRW6WVEX9J8BTR",
+   "name": "صفحة «معلمون مبدعون» في الموقع",
+   "grade": null,
+   "subject": null,
+   "task": "يبني صفحة «معلمون مبدعون» على rouhous.com: بطاقات للمعلمين (الاسم، المادة والمدرسة، تعريف قصير، روابط، زر تواصل) تتقرا من ملف بيانات، وطريق باش معلم يطلب ينضاف، بنفس هوية الموقع وموبايل أولًا.",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-19T05:35:28Z"
+  },
+  {
    "agent_id": "agent-01MA507M5YZG0EZKBPP9NXPCBQ",
    "name": "كتب نور للدرايف",
    "grade": null,
    "subject": null,
    "task": "ينزّل كتب الوزارة اللي في فهرس نور (217 كتاب) ويرفعهم في درايف مقسّمين صف/مادة، وياخذ لكل كتاب رابط تحميل مباشر.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T05:24:20Z"
+   "changed_at": "2026-12-19T05:56:03Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -116,7 +125,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T02:56:50Z"
+   "changed_at": "2026-12-19T05:56:53Z"
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",
@@ -125,7 +134,7 @@
    "subject": null,
    "task": "يكمّل مراجعة أوراق الإنجليزي على وثيقة الوزارة ويصلّح الباقي.",
    "waiting_on": null,
-   "changed_at": "2026-12-18T23:39:26Z"
+   "changed_at": "2026-12-19T05:39:57Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

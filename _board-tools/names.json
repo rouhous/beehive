@@ -306,5 +306,13 @@
   "Figma site design vision": {
     "name": "تصميم الموقع في فيغما",
     "task": "يجهّز شكل الموقع الجديد"
+  },
+  "AI Studio audit vc166": {
+    "name": "فحص AI Studio لـvc166",
+    "task": "يفحص نسخة الإضافة vc166 ويقول العيوب"
+  },
+  "ChatGPT audit vc166": {
+    "name": "فحص ChatGPT لـvc166",
+    "task": "يفحص نسخة الإضافة vc166 ويقول العيوب"
   }
 }

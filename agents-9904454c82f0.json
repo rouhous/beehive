@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T23:47:55+04:00",
+ "updated_at": "2026-12-20T00:18:24+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T19:24:16Z"
+   "changed_at": "2026-12-15T02:58:24Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T15:04:48Z"
+   "changed_at": "2026-12-15T02:26:31Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-19T19:20:45Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T19:47:20Z"
+   "changed_at": "2026-12-19T20:18:13Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -80,16 +80,7 @@
    "subject": null,
    "task": "يجهّز شكل الموقع الجديد",
    "waiting_on": null,
-   "changed_at": "2026-12-19T19:47:37Z"
-  },
-  {
-   "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
-   "name": "تطبيق الإنجليزي: الصفحة البيضاء",
-   "grade": null,
-   "subject": null,
-   "task": "يصلّح الصفحة البيضاء اللي تطلع في تطبيق الإنجليزي.",
-   "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-19T20:04:41Z"
   },
   {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
@@ -98,7 +89,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-19T18:49:38Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Z3BV4K8VKDZ5VYCA5PS3E1",
@@ -125,7 +116,7 @@
    "subject": null,
    "task": "يبني في بوابة المعلّم شاشة توري وين التلميذ ضعيف، بالمهارات مو بالعلامة بس.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T04:31:02Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MA6CFJG725JRW6WVEX9J8BTR",
@@ -134,7 +125,7 @@
    "subject": null,
    "task": "يبني صفحة «معلمون مبدعون» على rouhous.com: بطاقات للمعلمين (الاسم، المادة والمدرسة، تعريف قصير، روابط، زر تواصل) تتقرا من ملف بيانات، وطريق باش معلم يطلب ينضاف، بنفس هوية الموقع وموبايل أولًا.",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-19T12:27:43Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -143,7 +134,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T17:57:12Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",
@@ -152,7 +143,7 @@
    "subject": null,
    "task": "يكمّل مراجعة أوراق الإنجليزي على وثيقة الوزارة ويصلّح الباقي.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T17:40:59Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -162,15 +153,6 @@
    "task": "يطابق أوراق العربي للصفوف 5-12 على وثيقة 2026، صف بصف، ويبلغك قبل ما يبدل كل صف.",
    "waiting_on": null,
    "changed_at": "2026-12-14T20:14:13Z"
-  },
-  {
-   "agent_id": "agent-01M9ZCDWGTDF8NWFSSXMFBMT3D",
-   "name": "مطابقة الكتابة 5-12",
-   "grade": null,
-   "subject": null,
-   "task": "يطابق تمارين الكتابة في أوراق الإنجليزي للصفوف 5-12 على أوراق الوزارة ووثيقة التقويم، صف بصف.",
-   "waiting_on": null,
-   "changed_at": null
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",
@@ -188,7 +170,7 @@
    "subject": null,
    "task": "يدخل AI Studio بحسابك ويجرّب هل ياخذ مشروع تطبيق موجود ويقرا الكود ويعطي أخطاء حقيقية ويعدّل ويرجّع كود يتبنى، بلا ما ينشر ولا يخلّص شي.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T08:11:56Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MA7F6P5KJ8FW3BA1F87ZR0Y0",
@@ -197,7 +179,7 @@
    "subject": null,
    "task": "يكمّل خدمة نقل كتب نور من الوزارة لدرايفك في جذر noor-books: ياخذ بلاصة الوكيل اللي مات، ويعدّل اللي ناقص، بلا ما يحذف شي بلا أمر.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T19:23:29Z"
+   "changed_at": null
   }
  ]
 }

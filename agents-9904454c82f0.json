@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T23:17:03+04:00",
+ "updated_at": "2026-12-19T23:47:55+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T18:54:24Z"
+   "changed_at": "2026-12-19T19:24:16Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-19T19:14:21Z"
+   "changed_at": "2026-12-19T19:20:45Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T15:59:57Z"
+   "changed_at": "2026-12-19T19:47:20Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -72,6 +72,15 @@
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MA7XFT9NAKPMA4CD5KQT0F6Y",
+   "name": "تصميم الموقع في فيغما",
+   "grade": null,
+   "subject": null,
+   "task": "يجهّز شكل الموقع الجديد",
+   "waiting_on": null,
+   "changed_at": "2026-12-19T19:47:37Z"
   },
   {
    "agent_id": "agent-01M9X9HFE7GPNHQV3Q1WBDYPY5",
@@ -90,15 +99,6 @@
    "task": "—",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-19T18:49:38Z"
-  },
-  {
-   "agent_id": "agent-01MA7R3ZETDMGTMQKNE2211HPQ",
-   "name": "جسر التميز: نسخة و محتوى",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-19T18:15:56Z"
   },
   {
    "agent_id": "agent-01M9Z3BV4K8VKDZ5VYCA5PS3E1",
@@ -135,15 +135,6 @@
    "task": "يبني صفحة «معلمون مبدعون» على rouhous.com: بطاقات للمعلمين (الاسم، المادة والمدرسة، تعريف قصير، روابط، زر تواصل) تتقرا من ملف بيانات، وطريق باش معلم يطلب ينضاف، بنفس هوية الموقع وموبايل أولًا.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-19T12:27:43Z"
-  },
-  {
-   "agent_id": "agent-01MA7TKQX4B4WYPC7320E87NT6",
-   "name": "فحص الموقع بالصور",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-19T19:05:16Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -206,7 +197,7 @@
    "subject": null,
    "task": "يكمّل خدمة نقل كتب نور من الوزارة لدرايفك في جذر noor-books: ياخذ بلاصة الوكيل اللي مات، ويعدّل اللي ناقص، بلا ما يحذف شي بلا أمر.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T18:22:46Z"
+   "changed_at": "2026-12-19T19:23:29Z"
   }
  ]
 }

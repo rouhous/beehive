@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T06:22:14+04:00",
+ "updated_at": "2026-12-19T06:53:12+04:00",
  "agents": [
   {
    "agent_id": "agent-01MA3M96ZDWYZYHZNZ4KEVD7GA",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-19T02:52:42Z"
   },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T02:13:46Z"
+   "changed_at": "2026-12-19T02:44:02Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "ينزّل كتب الوزارة اللي في فهرس نور (217 كتاب) ويرفعهم في درايف مقسّمين صف/مادة، وياخذ لكل كتاب رابط تحميل مباشر.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T02:21:30Z"
+   "changed_at": "2026-12-19T02:45:53Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -189,6 +189,15 @@
    "task": "يدخل بحسابك في نور ويقرا بنية صفحة إدخال الدرجات بس: الجدول، صفوف الطلبة، الأعمدة، وخانات الإدخال، بلا ما يلمس حتى درجة ولا يحفظ.",
    "waiting_on": null,
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MA631Y5VRKA47TZ0TV1HNWAE",
+   "name": "يفحص مكتبة الموارد في Figma",
+   "grade": null,
+   "subject": null,
+   "task": "يدخل على Figma بحسابك ويلقى ملف قسم «مكتبة الموارد» ويجرّبه (تنقّل، تحميل، فلترة، روابط) ويعطي شنوة يخدم وشنوة لا مع لقطات، بلا ما يبدّل حتى شيء.",
+   "waiting_on": null,
+   "changed_at": "2026-12-19T02:49:14Z"
   },
   {
    "agent_id": "agent-01MA3JVKVGB7ANVMNWK9P2E869",

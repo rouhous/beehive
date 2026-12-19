@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T22:16:07+04:00",
+ "updated_at": "2026-12-19T22:46:16+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T17:53:21Z"
+   "changed_at": "2026-12-19T18:23:36Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -74,13 +74,22 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
+   "name": "جسر التميز ص1 ث1",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-19T18:46:03Z"
+  },
+  {
    "agent_id": "agent-01MA7R3ZETDMGTMQKNE2211HPQ",
    "name": "جسر التميز: نسخة و محتوى",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-19T18:15:49Z"
+   "changed_at": "2026-12-19T18:15:56Z"
   },
   {
    "agent_id": "agent-01M9Z3BV4K8VKDZ5VYCA5PS3E1",
@@ -179,7 +188,7 @@
    "subject": null,
    "task": "يكمّل خدمة نقل كتب نور من الوزارة لدرايفك في جذر noor-books: ياخذ بلاصة الوكيل اللي مات، ويعدّل اللي ناقص، بلا ما يحذف شي بلا أمر.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T18:05:21Z"
+   "changed_at": "2026-12-19T18:22:46Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T19:16:31+04:00",
+ "updated_at": "2026-12-20T19:47:14+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T15:06:56Z"
+   "changed_at": "2026-12-20T15:39:33Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -47,22 +47,13 @@
    "changed_at": "2026-12-14T21:44:09Z"
   },
   {
-   "agent_id": "agent-01MA9RNKBPKFTCWR82YEYZC059",
-   "name": "إصلاح زر الرجوع في جاهز للاختبارات",
-   "grade": null,
-   "subject": null,
-   "task": "يصلح زر الرجوع في التطبيق",
-   "waiting_on": null,
-   "changed_at": "2026-12-20T13:40:09Z"
-  },
-  {
    "agent_id": "agent-01MAA07Q9ZKQY67HKZKAMWTHH6",
    "name": "إعلانات AdSense على 21 صفحة",
    "grade": null,
    "subject": null,
    "task": "يحط الإعلانات على 21 صفحة",
    "waiting_on": null,
-   "changed_at": "2026-12-20T15:16:15Z"
+   "changed_at": "2026-12-20T15:34:40Z"
   },
   {
    "agent_id": "agent-01MA9THRC77RJF86VY1SAXTR02",
@@ -71,16 +62,16 @@
    "subject": null,
    "task": "يدمج الصفحة الرئيسية الجديدة",
    "waiting_on": null,
-   "changed_at": "2026-12-20T15:13:34Z"
+   "changed_at": "2026-12-20T15:46:51Z"
   },
   {
-   "agent_id": "agent-01MA9X09DA7SB4AGNNDXHR5DEC",
-   "name": "بحث جدول الامتحانات",
+   "agent_id": "agent-01MAA1FS0BQKABZBSE51CKPJDP",
+   "name": "بحث الكتب التفاعلية",
    "grade": null,
    "subject": null,
-   "task": "يجمع جدول امتحانات الوزارة",
+   "task": "يبحث كتب الوزارة التفاعلية",
    "waiting_on": null,
-   "changed_at": "2026-12-20T14:20:50Z"
+   "changed_at": "2026-12-20T15:40:20Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -89,7 +80,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T15:14:45Z"
+   "changed_at": "2026-12-20T15:46:52Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -155,6 +146,15 @@
    "changed_at": "2026-12-20T08:33:11Z"
   },
   {
+   "agent_id": "agent-01MAA0FZ1R0KJ6AA6M56XNGBWK",
+   "name": "كتب الإنجليزي في المكتبة",
+   "grade": null,
+   "subject": null,
+   "task": "يحط كتب الإنجليزي في المكتبة",
+   "waiting_on": null,
+   "changed_at": "2026-12-20T15:46:36Z"
+  },
+  {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
    "name": "متابعة Uptodown",
    "grade": null,
@@ -179,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-20T15:16:08Z"
+   "changed_at": "2026-12-20T15:46:32Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

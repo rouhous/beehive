@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T10:02:56+04:00",
+ "updated_at": "2026-12-20T10:36:08+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T06:01:14Z"
+   "changed_at": "2026-12-20T06:32:06Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -47,6 +47,15 @@
    "changed_at": "2026-12-14T21:44:09Z"
   },
   {
+   "agent_id": "agent-01MA91FFJ31BCT8243WDZ2P4PD",
+   "name": "بريد جاهز@rouhous.com",
+   "grade": null,
+   "subject": null,
+   "task": "يجهّز بريد جاهز الرسمي",
+   "waiting_on": null,
+   "changed_at": "2026-12-20T06:24:02Z"
+  },
+  {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
    "name": "بناء تطبيقات: الاختبارات ورحلتي",
    "grade": null,
@@ -74,13 +83,13 @@
    "changed_at": "2026-12-20T05:28:59Z"
   },
   {
-   "agent_id": "agent-01MA7XFT9NAKPMA4CD5KQT0F6Y",
-   "name": "تصميم الموقع في فيغما",
+   "agent_id": "agent-01MA90W8EXFWGNSY228VZ6JVHV",
+   "name": "تجهيز Slack",
    "grade": null,
    "subject": null,
-   "task": "يجهّز شكل الموقع الجديد",
+   "task": "يجهّز قناة Slack والتنبيهات",
    "waiting_on": null,
-   "changed_at": "2026-12-20T04:54:08Z"
+   "changed_at": "2026-12-20T06:26:30Z"
   },
   {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
@@ -125,25 +134,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-20T06:02:43Z"
-  },
-  {
-   "agent_id": "agent-01MA8AGZGGB12TV7DB2NDBNYBP",
-   "name": "فحص AI Studio لـvc166",
-   "grade": null,
-   "subject": null,
-   "task": "يفحص نسخة الإضافة vc166 ويقول العيوب",
-   "waiting_on": null,
-   "changed_at": "2026-12-20T05:44:22Z"
-  },
-  {
-   "agent_id": "agent-01MA8AGYK8EBQK9YBMMH03566Q",
-   "name": "فحص ChatGPT لـvc166",
-   "grade": null,
-   "subject": null,
-   "task": "يفحص نسخة الإضافة vc166 ويقول العيوب",
-   "waiting_on": null,
-   "changed_at": "2026-12-20T05:44:16Z"
+   "changed_at": "2026-12-20T06:09:21Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -189,15 +180,6 @@
    "task": "يكمل خطة التسويق والأسعار لجاهز لِنور.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MA7F6P5KJ8FW3BA1F87ZR0Y0",
-   "name": "يكمّل نقل كتب نور للدرايف",
-   "grade": null,
-   "subject": null,
-   "task": "يكمّل خدمة نقل كتب نور من الوزارة لدرايفك في جذر noor-books: ياخذ بلاصة الوكيل اللي مات، ويعدّل اللي ناقص، بلا ما يحذف شي بلا أمر.",
-   "waiting_on": null,
-   "changed_at": "2026-12-20T01:41:20Z"
   }
  ]
 }

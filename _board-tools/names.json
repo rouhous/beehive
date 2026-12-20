@@ -334,5 +334,9 @@
   "Muse → Slack onboarding": {
     "name": "ربط Muse بـSlack",
     "task": "يجهّز Muse في قناة Slack"
+  },
+  "Slack group watcher": {
+    "name": "مراقب قناة Slack",
+    "task": "يقرا رسائل القناة ويوصلها"
   }
 }

@@ -362,5 +362,9 @@
   "Ministry interactive books research": {
     "name": "بحث الكتب التفاعلية",
     "task": "يبحث كتب الوزارة التفاعلية"
+  },
+  "PDF reader choice and demo": {
+    "name": "قارئ PDF",
+    "task": "يختار قارئ PDF ويجهّز عرض"
   }
 }

@@ -366,5 +366,9 @@
   "PDF reader choice and demo": {
     "name": "قارئ PDF",
     "task": "يختار قارئ PDF ويجهّز عرض"
+  },
+  "AdSense readiness check": {
+    "name": "فحص جاهزية AdSense",
+    "task": "يفحص حساب الإعلانات وجاهزيته"
   }
 }

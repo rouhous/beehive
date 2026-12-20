@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T18:45:38+04:00",
+ "updated_at": "2026-12-20T19:16:31+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T14:38:45Z"
+   "changed_at": "2026-12-20T15:06:56Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T03:05:34Z"
+   "changed_at": "2026-12-20T15:06:20Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -56,13 +56,22 @@
    "changed_at": "2026-12-20T13:40:09Z"
   },
   {
+   "agent_id": "agent-01MAA07Q9ZKQY67HKZKAMWTHH6",
+   "name": "إعلانات AdSense على 21 صفحة",
+   "grade": null,
+   "subject": null,
+   "task": "يحط الإعلانات على 21 صفحة",
+   "waiting_on": null,
+   "changed_at": "2026-12-20T15:16:15Z"
+  },
+  {
    "agent_id": "agent-01MA9THRC77RJF86VY1SAXTR02",
    "name": "الصفحة الرئيسية الجديدة",
    "grade": null,
    "subject": null,
    "task": "يدمج الصفحة الرئيسية الجديدة",
    "waiting_on": null,
-   "changed_at": "2026-12-20T14:42:20Z"
+   "changed_at": "2026-12-20T15:13:34Z"
   },
   {
    "agent_id": "agent-01MA9X09DA7SB4AGNNDXHR5DEC",
@@ -80,7 +89,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T13:47:52Z"
+   "changed_at": "2026-12-20T15:14:45Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -152,7 +161,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T11:57:25Z"
+   "changed_at": "2026-12-20T14:57:24Z"
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",
@@ -170,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-20T14:43:44Z"
+   "changed_at": "2026-12-20T15:16:08Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

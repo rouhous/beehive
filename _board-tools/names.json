@@ -354,5 +354,13 @@
   "AdSense banner roll-out (21 pages)": {
     "name": "إعلانات AdSense على 21 صفحة",
     "task": "يحط الإعلانات على 21 صفحة"
+  },
+  "English curriculum books in the library": {
+    "name": "كتب الإنجليزي في المكتبة",
+    "task": "يحط كتب الإنجليزي في المكتبة"
+  },
+  "Ministry interactive books research": {
+    "name": "بحث الكتب التفاعلية",
+    "task": "يبحث كتب الوزارة التفاعلية"
   }
 }

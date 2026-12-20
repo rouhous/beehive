@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T16:42:37+04:00",
+ "updated_at": "2026-12-20T17:13:37+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T12:37:03Z"
+   "changed_at": "2026-12-20T13:05:19Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -47,13 +47,13 @@
    "changed_at": "2026-12-14T21:44:09Z"
   },
   {
-   "agent_id": "agent-01MA91FFJ31BCT8243WDZ2P4PD",
-   "name": "بريد جاهز@rouhous.com",
+   "agent_id": "agent-01MA9RNKBPKFTCWR82YEYZC059",
+   "name": "إصلاح زر الرجوع في جاهز للاختبارات",
    "grade": null,
    "subject": null,
-   "task": "يجهّز بريد جاهز الرسمي",
+   "task": "يصلح زر الرجوع في التطبيق",
    "waiting_on": null,
-   "changed_at": "2026-12-20T07:26:16Z"
+   "changed_at": "2026-12-20T13:13:10Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -119,24 +119,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MA953WGR6ZFK2SNM4D3C3CZ7",
-   "name": "ربط Muse بـSlack",
-   "grade": null,
-   "subject": null,
-   "task": "يجهّز Muse في قناة Slack",
-   "waiting_on": null,
-   "changed_at": "2026-12-20T07:53:35Z"
-  },
-  {
-   "agent_id": "agent-01M9YG43EJGZBERBRA34SWEYQ6",
-   "name": "رحلتي: شاشة نقاط الضعف",
-   "grade": null,
-   "subject": null,
-   "task": "يبني في بوابة المعلّم شاشة توري وين التلميذ ضعيف، بالمهارات مو بالعلامة بس.",
-   "waiting_on": null,
-   "changed_at": "2026-12-20T04:31:56Z"
-  },
-  {
    "agent_id": "agent-01MA8PQZTPWE51SC1NR46JZ8J1",
    "name": "ص9 نماذج الكتابة + القواعد و المفردات",
    "grade": null,
@@ -170,7 +152,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-20T12:42:09Z"
+   "changed_at": "2026-12-20T13:11:03Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

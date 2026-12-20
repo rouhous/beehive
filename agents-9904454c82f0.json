@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T20:18:05+04:00",
+ "updated_at": "2026-12-20T20:48:40+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T16:07:12Z"
+   "changed_at": "2026-12-20T16:40:20Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,16 +62,7 @@
    "subject": null,
    "task": "يدمج الصفحة الرئيسية الجديدة",
    "waiting_on": null,
-   "changed_at": "2026-12-20T16:17:13Z"
-  },
-  {
-   "agent_id": "agent-01MAA1FS0BQKABZBSE51CKPJDP",
-   "name": "بحث الكتب التفاعلية",
-   "grade": null,
-   "subject": null,
-   "task": "يبحث كتب الوزارة التفاعلية",
-   "waiting_on": null,
-   "changed_at": "2026-12-20T15:40:20Z"
+   "changed_at": "2026-12-20T16:47:29Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -80,7 +71,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T16:17:51Z"
+   "changed_at": "2026-12-20T16:43:04Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -146,13 +137,22 @@
    "changed_at": "2026-12-20T08:33:11Z"
   },
   {
+   "agent_id": "agent-01MAA5G9YHN39876FYK0CN2V1Z",
+   "name": "قارئ PDF",
+   "grade": null,
+   "subject": null,
+   "task": "يختار قارئ PDF ويجهّز عرض",
+   "waiting_on": null,
+   "changed_at": "2026-12-20T16:48:25Z"
+  },
+  {
    "agent_id": "agent-01MAA0FZ1R0KJ6AA6M56XNGBWK",
    "name": "كتب الإنجليزي في المكتبة",
    "grade": null,
    "subject": null,
    "task": "يحط كتب الإنجليزي في المكتبة",
    "waiting_on": null,
-   "changed_at": "2026-12-20T15:58:53Z"
+   "changed_at": "2026-12-20T16:48:28Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -179,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-20T16:15:01Z"
+   "changed_at": "2026-12-20T16:43:30Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -197,7 +197,7 @@
    "subject": null,
    "task": "ينقل الصفحات وحزم التطبيقات لـCloudflare",
    "waiting_on": null,
-   "changed_at": "2026-12-20T16:11:11Z"
+   "changed_at": "2026-12-20T16:21:26Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

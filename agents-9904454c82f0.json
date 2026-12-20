@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T21:50:06+04:00",
+ "updated_at": "2026-12-20T22:21:09+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T17:41:13Z"
+   "changed_at": "2026-12-20T18:09:03Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -47,22 +47,13 @@
    "changed_at": "2026-12-14T21:44:09Z"
   },
   {
-   "agent_id": "agent-01MAA07Q9ZKQY67HKZKAMWTHH6",
-   "name": "إعلانات AdSense على 21 صفحة",
-   "grade": null,
-   "subject": null,
-   "task": "يحط الإعلانات على 21 صفحة",
-   "waiting_on": null,
-   "changed_at": "2026-12-20T15:34:40Z"
-  },
-  {
    "agent_id": "agent-01MA9THRC77RJF86VY1SAXTR02",
    "name": "الصفحة الرئيسية الجديدة",
    "grade": null,
    "subject": null,
    "task": "يدمج الصفحة الرئيسية الجديدة",
    "waiting_on": null,
-   "changed_at": "2026-12-20T17:20:50Z"
+   "changed_at": "2026-12-20T18:18:15Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -71,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T16:43:04Z"
+   "changed_at": "2026-12-20T18:08:13Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -119,13 +110,22 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MAAAR5MJ1HD4TXW9NZERR22Y",
+   "name": "خلفية عمانية للصفحة الرئيسية",
+   "grade": null,
+   "subject": null,
+   "task": "يجيب صورة جوية عمانية للخلفية",
+   "waiting_on": null,
+   "changed_at": "2026-12-20T18:20:53Z"
+  },
+  {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
    "name": "دفتر المدرسة: إصلاح الأعطال",
    "grade": null,
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T17:48:22Z"
+   "changed_at": "2026-12-20T18:00:22Z"
   },
   {
    "agent_id": "agent-01MA8PQZTPWE51SC1NR46JZ8J1",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T14:57:24Z"
+   "changed_at": "2026-12-20T17:57:31Z"
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",
@@ -179,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-20T17:46:21Z"
+   "changed_at": "2026-12-20T18:20:55Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T19:47:14+04:00",
+ "updated_at": "2026-12-20T20:18:05+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T15:39:33Z"
+   "changed_at": "2026-12-20T16:07:12Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "يدمج الصفحة الرئيسية الجديدة",
    "waiting_on": null,
-   "changed_at": "2026-12-20T15:46:51Z"
+   "changed_at": "2026-12-20T16:17:13Z"
   },
   {
    "agent_id": "agent-01MAA1FS0BQKABZBSE51CKPJDP",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T15:46:52Z"
+   "changed_at": "2026-12-20T16:17:51Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -98,7 +98,7 @@
    "subject": null,
    "task": "يحدّث صفحة الموارد في الموقع",
    "waiting_on": null,
-   "changed_at": "2026-12-20T05:28:59Z"
+   "changed_at": "2026-12-20T15:52:28Z"
   },
   {
    "agent_id": "agent-01MA90W8EXFWGNSY228VZ6JVHV",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "يحط كتب الإنجليزي في المكتبة",
    "waiting_on": null,
-   "changed_at": "2026-12-20T15:46:36Z"
+   "changed_at": "2026-12-20T15:58:53Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -179,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-20T15:46:32Z"
+   "changed_at": "2026-12-20T16:15:01Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -197,7 +197,7 @@
    "subject": null,
    "task": "ينقل الصفحات وحزم التطبيقات لـCloudflare",
    "waiting_on": null,
-   "changed_at": "2026-12-20T00:10:49Z"
+   "changed_at": "2026-12-20T16:11:11Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

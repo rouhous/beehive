@@ -314,5 +314,13 @@
   "ChatGPT audit vc166": {
     "name": "فحص ChatGPT لـvc166",
     "task": "يفحص نسخة الإضافة vc166 ويقول العيوب"
+  },
+  "Cloudflare move: indexes + APKs": {
+    "name": "نقل الموقع لـCloudflare",
+    "task": "ينقل الصفحات وحزم التطبيقات لـCloudflare"
+  },
+  "resources page refresh": {
+    "name": "تجديد صفحة الموارد",
+    "task": "يحدّث صفحة الموارد في الموقع"
   }
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T06:58:08+04:00",
+ "updated_at": "2026-12-20T07:59:37+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T02:28:48Z"
+   "changed_at": "2026-12-20T03:59:23Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:26:31Z"
+   "changed_at": "2026-12-20T03:05:34Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T02:57:59Z"
+   "changed_at": "2026-12-20T03:59:30Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "يحدّث صفحة الموارد في الموقع",
    "waiting_on": null,
-   "changed_at": "2026-12-20T02:56:55Z"
+   "changed_at": "2026-12-20T03:27:11Z"
   },
   {
    "agent_id": "agent-01MA7XFT9NAKPMA4CD5KQT0F6Y",
@@ -119,6 +119,15 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MA8PQZTPWE51SC1NR46JZ8J1",
+   "name": "ص9 نماذج الكتابة + القواعد و المفردات",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-20T03:30:07Z"
+  },
+  {
    "agent_id": "agent-01MA6CFJG725JRW6WVEX9J8BTR",
    "name": "صفحة «معلمون مبدعون» في الموقع",
    "grade": null,
@@ -134,7 +143,7 @@
    "subject": null,
    "task": "يفحص نسخة الإضافة vc166 ويقول العيوب",
    "waiting_on": null,
-   "changed_at": "2026-12-19T23:48:44Z"
+   "changed_at": "2026-12-20T03:11:56Z"
   },
   {
    "agent_id": "agent-01MA8AGYK8EBQK9YBMMH03566Q",
@@ -143,7 +152,7 @@
    "subject": null,
    "task": "يفحص نسخة الإضافة vc166 ويقول العيوب",
    "waiting_on": null,
-   "changed_at": "2026-12-19T23:48:57Z"
+   "changed_at": "2026-12-20T03:12:43Z"
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -161,7 +170,7 @@
    "subject": null,
    "task": "يكمّل مراجعة أوراق الإنجليزي على وثيقة الوزارة ويصلّح الباقي.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T23:41:17Z"
+   "changed_at": "2026-12-20T03:04:46Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

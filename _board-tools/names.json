@@ -370,5 +370,9 @@
   "AdSense readiness check": {
     "name": "فحص جاهزية AdSense",
     "task": "يفحص حساب الإعلانات وجاهزيته"
+  },
+  "Omani drone home background": {
+    "name": "خلفية عمانية للصفحة الرئيسية",
+    "task": "يجيب صورة جوية عمانية للخلفية"
   }
 }

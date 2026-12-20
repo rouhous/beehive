@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T21:19:42+04:00",
+ "updated_at": "2026-12-20T21:50:06+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T17:08:17Z"
+   "changed_at": "2026-12-20T17:41:13Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "يدمج الصفحة الرئيسية الجديدة",
    "waiting_on": null,
-   "changed_at": "2026-12-20T17:19:01Z"
+   "changed_at": "2026-12-20T17:20:50Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-20T17:48:22Z"
   },
   {
    "agent_id": "agent-01MA8PQZTPWE51SC1NR46JZ8J1",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-20T17:18:03Z"
+   "changed_at": "2026-12-20T17:46:57Z"
   },
   {
    "agent_id": "agent-01MAA7439KWVW45VATMNGA346X",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "يكمّل مراجعة أوراق الإنجليزي على وثيقة الوزارة ويصلّح الباقي.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T11:42:17Z"
+   "changed_at": "2026-12-20T17:43:17Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -179,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-20T17:17:55Z"
+   "changed_at": "2026-12-20T17:46:21Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

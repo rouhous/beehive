@@ -330,5 +330,9 @@
   "Slack workspace setup": {
     "name": "تجهيز Slack",
     "task": "يجهّز قناة Slack والتنبيهات"
+  },
+  "Muse → Slack onboarding": {
+    "name": "ربط Muse بـSlack",
+    "task": "يجهّز Muse في قناة Slack"
   }
 }

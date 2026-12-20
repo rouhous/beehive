@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T03:53:50+04:00",
+ "updated_at": "2026-12-20T04:24:29+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T23:26:44Z"
+   "changed_at": "2026-12-19T23:57:10Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -47,15 +47,6 @@
    "changed_at": "2026-12-14T21:44:09Z"
   },
   {
-   "agent_id": "agent-01MA7V3KAHP49ZFR7MCDS3RZ40",
-   "name": "إصلاح revision/g7",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-19T20:44:15Z"
-  },
-  {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
    "name": "بناء تطبيقات: الاختبارات ورحلتي",
    "grade": null,
@@ -72,6 +63,15 @@
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MA8C9FQT8XYV0MNTYH7AD4QC",
+   "name": "تجديد صفحة الموارد",
+   "grade": null,
+   "subject": null,
+   "task": "يحدّث صفحة الموارد في الموقع",
+   "waiting_on": null,
+   "changed_at": "2026-12-20T00:14:16Z"
   },
   {
    "agent_id": "agent-01MA7XFT9NAKPMA4CD5KQT0F6Y",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T20:57:17Z"
+   "changed_at": "2026-12-19T23:57:18Z"
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",
@@ -173,6 +173,15 @@
    "changed_at": "2026-12-14T20:14:13Z"
   },
   {
+   "agent_id": "agent-01MA8C1GTK3WWH5AXWDJVBZ24P",
+   "name": "نقل الموقع لـCloudflare",
+   "grade": null,
+   "subject": null,
+   "task": "ينقل الصفحات وحزم التطبيقات لـCloudflare",
+   "waiting_on": null,
+   "changed_at": "2026-12-20T00:10:49Z"
+  },
+  {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",
    "name": "نور: خطة التسويق والأسعار",
    "grade": null,
@@ -182,22 +191,13 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MA649321GVM68PPZQC6QR5KS",
-   "name": "يجرّب كود التطبيق في AI Studio",
-   "grade": null,
-   "subject": null,
-   "task": "يدخل AI Studio بحسابك ويجرّب هل ياخذ مشروع تطبيق موجود ويقرا الكود ويعطي أخطاء حقيقية ويعدّل ويرجّع كود يتبنى، بلا ما ينشر ولا يخلّص شي.",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
    "agent_id": "agent-01MA7F6P5KJ8FW3BA1F87ZR0Y0",
    "name": "يكمّل نقل كتب نور للدرايف",
    "grade": null,
    "subject": null,
    "task": "يكمّل خدمة نقل كتب نور من الوزارة لدرايفك في جذر noor-books: ياخذ بلاصة الوكيل اللي مات، ويعدّل اللي ناقص، بلا ما يحذف شي بلا أمر.",
    "waiting_on": null,
-   "changed_at": "2026-12-19T23:41:57Z"
+   "changed_at": "2026-12-20T00:14:42Z"
   }
  ]
 }

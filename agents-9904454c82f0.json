@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T04:55:08+04:00",
+ "updated_at": "2026-12-20T05:25:54+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T00:27:29Z"
+   "changed_at": "2026-12-20T00:57:39Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "يحدّث صفحة الموارد في الموقع",
    "waiting_on": null,
-   "changed_at": "2026-12-20T00:14:16Z"
+   "changed_at": "2026-12-20T01:15:39Z"
   },
   {
    "agent_id": "agent-01MA7XFT9NAKPMA4CD5KQT0F6Y",
@@ -197,7 +197,7 @@
    "subject": null,
    "task": "يكمّل خدمة نقل كتب نور من الوزارة لدرايفك في جذر noor-books: ياخذ بلاصة الوكيل اللي مات، ويعدّل اللي ناقص، بلا ما يحذف شي بلا أمر.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T00:42:58Z"
+   "changed_at": "2026-12-20T01:24:18Z"
   }
  ]
 }

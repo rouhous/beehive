@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T17:49:21+04:00",
+ "updated_at": "2026-12-21T18:20:14+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T13:20:08Z"
+   "changed_at": "2026-12-21T13:57:30Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T13:49:08Z"
+   "changed_at": "2026-12-21T14:17:00Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -146,15 +146,6 @@
    "changed_at": "2026-12-21T05:33:09Z"
   },
   {
-   "agent_id": "agent-01MAA0FZ1R0KJ6AA6M56XNGBWK",
-   "name": "كتب الإنجليزي في المكتبة",
-   "grade": null,
-   "subject": null,
-   "task": "يحط كتب الإنجليزي في المكتبة",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
    "name": "متابعة Uptodown",
    "grade": null,
@@ -179,7 +170,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-21T13:48:26Z"
+   "changed_at": "2026-12-21T14:20:10Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

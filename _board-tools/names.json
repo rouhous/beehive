@@ -378,5 +378,9 @@
   "APK downloads to GitHub Releases": {
     "name": "تنزيل التطبيقات من GitHub",
     "task": "ينقل تنزيل الحزم لـGitHub Releases"
+  },
+  "library link check": {
+    "name": "فحص روابط المكتبة",
+    "task": "يفحص روابط الكتب في المكتبة"
   }
 }

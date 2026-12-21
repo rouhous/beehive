@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T21:55:24+04:00",
+ "updated_at": "2026-12-21T22:26:16+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T17:53:07Z"
+   "changed_at": "2026-12-21T18:23:33Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T17:54:06Z"
+   "changed_at": "2026-12-21T18:17:04Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -110,15 +110,6 @@
    "changed_at": "2026-12-21T17:53:55Z"
   },
   {
-   "agent_id": "agent-01MAAAR5MJ1HD4TXW9NZERR22Y",
-   "name": "خلفية عمانية للصفحة الرئيسية",
-   "grade": null,
-   "subject": null,
-   "task": "يجيب صورة جوية عمانية للخلفية",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
    "name": "دفتر المدرسة: إصلاح الأعطال",
    "grade": null,
@@ -152,7 +143,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T14:58:02Z"
+   "changed_at": "2026-12-21T17:58:07Z"
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",
@@ -170,7 +161,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-21T17:54:45Z"
+   "changed_at": "2026-12-21T18:16:17Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

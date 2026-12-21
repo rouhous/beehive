@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T06:02:09+04:00",
+ "updated_at": "2026-12-21T07:03:40+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T01:47:36Z"
+   "changed_at": "2026-12-21T02:48:25Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -47,13 +47,22 @@
    "changed_at": "2026-12-14T21:44:09Z"
   },
   {
+   "agent_id": "agent-01MAB8QRYGF2T1KBRMW6VF9XGT",
+   "name": "استيراد الدرجات من صورة",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-21T03:02:16Z"
+  },
+  {
    "agent_id": "agent-01MA9THRC77RJF86VY1SAXTR02",
    "name": "الصفحة الرئيسية الجديدة",
    "grade": null,
    "subject": null,
    "task": "يدمج الصفحة الرئيسية الجديدة",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-21T02:55:23Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -152,7 +161,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T23:57:37Z"
+   "changed_at": "2026-12-21T02:57:39Z"
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",
@@ -170,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-21T00:32:07Z"
+   "changed_at": "2026-12-21T02:33:21Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

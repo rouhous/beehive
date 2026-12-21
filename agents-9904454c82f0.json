@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T23:27:45+04:00",
+ "updated_at": "2026-12-21T23:58:27+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T19:24:08Z"
+   "changed_at": "2026-12-21T19:54:27Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T18:48:10Z"
+   "changed_at": "2026-12-21T19:57:53Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -108,6 +108,15 @@
    "task": "يجهّز منشورات وبوسترات للترويج للموقع والتطبيقات بروابط تنزيل مباشرة.",
    "waiting_on": null,
    "changed_at": "2026-12-21T17:53:55Z"
+  },
+  {
+   "agent_id": "agent-01MAD21PND1B0HPFPXYH5B08MY",
+   "name": "دعم جاهز لنور داخل الإضافة",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-21T19:56:06Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -161,7 +170,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-21T19:20:21Z"
+   "changed_at": "2026-12-21T19:52:24Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

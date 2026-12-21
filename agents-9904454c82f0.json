@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T03:59:01+04:00",
+ "updated_at": "2026-12-21T04:29:46+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T23:46:19Z"
+   "changed_at": "2026-12-21T00:12:07Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -70,15 +70,6 @@
    "grade": null,
    "subject": null,
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MA8C9FQT8XYV0MNTYH7AD4QC",
-   "name": "تجديد صفحة الموارد",
-   "grade": null,
-   "subject": null,
-   "task": "يحدّث صفحة الموارد في الموقع",
    "waiting_on": null,
    "changed_at": null
   },
@@ -189,15 +180,6 @@
    "task": "يطابق أوراق العربي للصفوف 5-12 على وثيقة 2026، صف بصف، ويبلغك قبل ما يبدل كل صف.",
    "waiting_on": null,
    "changed_at": "2026-12-14T20:14:13Z"
-  },
-  {
-   "agent_id": "agent-01MA8C1GTK3WWH5AXWDJVBZ24P",
-   "name": "نقل الموقع لـCloudflare",
-   "grade": null,
-   "subject": null,
-   "task": "ينقل الصفحات وحزم التطبيقات لـCloudflare",
-   "waiting_on": null,
-   "changed_at": null
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

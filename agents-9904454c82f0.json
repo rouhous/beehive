@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T14:14:12+04:00",
+ "updated_at": "2026-12-21T14:44:48+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T09:54:12Z"
+   "changed_at": "2026-12-21T10:18:18Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -61,8 +61,8 @@
    "grade": null,
    "subject": null,
    "task": "يدمج الصفحة الرئيسية الجديدة",
-   "waiting_on": null,
-   "changed_at": "2026-12-21T06:50:36Z"
+   "waiting_on": "ينتظر جهة خارجية",
+   "changed_at": "2026-12-21T10:23:04Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T10:13:44Z"
+   "changed_at": "2026-12-21T10:44:19Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -188,7 +188,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-21T10:14:05Z"
+   "changed_at": "2026-12-21T10:36:07Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

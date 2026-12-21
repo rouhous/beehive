@@ -374,5 +374,9 @@
   "Omani drone home background": {
     "name": "خلفية عمانية للصفحة الرئيسية",
     "task": "يجيب صورة جوية عمانية للخلفية"
+  },
+  "APK downloads to GitHub Releases": {
+    "name": "تنزيل التطبيقات من GitHub",
+    "task": "ينقل تنزيل الحزم لـGitHub Releases"
   }
 }

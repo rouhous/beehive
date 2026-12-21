@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T23:58:27+04:00",
+ "updated_at": "2026-12-22T00:29:16+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T19:54:27Z"
+   "changed_at": "2026-12-21T20:24:51Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T15:07:56Z"
+   "changed_at": "2026-12-15T02:26:31Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-21T04:24:13Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T19:57:53Z"
+   "changed_at": "2026-12-21T20:21:34Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "ينقل تنزيل الحزم لـGitHub Releases",
    "waiting_on": null,
-   "changed_at": "2026-12-21T06:52:55Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MACPD2WE455N4GQEXN5PETSJ",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-21T16:45:46Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
@@ -107,7 +107,7 @@
    "subject": null,
    "task": "يجهّز منشورات وبوسترات للترويج للموقع والتطبيقات بروابط تنزيل مباشرة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T17:53:55Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MAD21PND1B0HPFPXYH5B08MY",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-21T19:56:06Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T04:18:37Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MABN8E0TYWJ3N4WB0RNPM28J",
@@ -134,7 +134,16 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-21T15:55:40Z"
+   "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MAD40M3ZPHF6D8PF2HFZMC65",
+   "name": "فحص روابط المكتبة",
+   "grade": null,
+   "subject": null,
+   "task": "يفحص روابط الكتب في المكتبة",
+   "waiting_on": null,
+   "changed_at": "2026-12-21T20:28:57Z"
   },
   {
    "agent_id": "agent-01MABFTTW7M38R32DZA09FAM3T",
@@ -143,7 +152,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-21T05:33:09Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
@@ -152,7 +161,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T17:58:07Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",
@@ -161,7 +170,7 @@
    "subject": null,
    "task": "يكمّل مراجعة أوراق الإنجليزي على وثيقة الوزارة ويصلّح الباقي.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T17:44:27Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -170,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-21T19:52:24Z"
+   "changed_at": "2026-12-21T20:24:42Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

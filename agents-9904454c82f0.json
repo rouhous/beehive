@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T10:39:20+04:00",
+ "updated_at": "2026-12-21T11:10:14+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T06:15:45Z"
+   "changed_at": "2026-12-21T06:51:43Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "يدمج الصفحة الرئيسية الجديدة",
    "waiting_on": null,
-   "changed_at": "2026-12-21T02:55:23Z"
+   "changed_at": "2026-12-21T06:50:36Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -81,6 +81,15 @@
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MABNGK9J4KE052P772AHB1Q0",
+   "name": "تنزيل التطبيقات من GitHub",
+   "grade": null,
+   "subject": null,
+   "task": "ينقل تنزيل الحزم لـGitHub Releases",
+   "waiting_on": null,
+   "changed_at": "2026-12-21T06:52:55Z"
   },
   {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
@@ -117,6 +126,15 @@
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
    "changed_at": "2026-12-21T04:18:37Z"
+  },
+  {
+   "agent_id": "agent-01MABN8E0TYWJ3N4WB0RNPM28J",
+   "name": "ص10: خيار رابع في المفردات",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-21T07:09:59Z"
   },
   {
    "agent_id": "agent-01MAA7439KWVW45VATMNGA346X",
@@ -170,7 +188,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-21T06:35:14Z"
+   "changed_at": "2026-12-21T07:01:33Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

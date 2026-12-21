@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T09:37:54+04:00",
+ "updated_at": "2026-12-21T10:08:25+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T05:15:08Z"
+   "changed_at": "2026-12-21T05:50:53Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T05:37:41Z"
+   "changed_at": "2026-12-21T05:45:06Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -79,15 +79,6 @@
    "grade": null,
    "subject": null,
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MA90W8EXFWGNSY228VZ6JVHV",
-   "name": "تجهيز Slack",
-   "grade": null,
-   "subject": null,
-   "task": "يجهّز قناة Slack والتنبيهات",
    "waiting_on": null,
    "changed_at": null
   },
@@ -161,7 +152,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T02:57:39Z"
+   "changed_at": "2026-12-21T05:57:41Z"
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",
@@ -170,7 +161,7 @@
    "subject": null,
    "task": "يكمّل مراجعة أوراق الإنجليزي على وثيقة الوزارة ويصلّح الباقي.",
    "waiting_on": null,
-   "changed_at": "2026-12-20T23:43:19Z"
+   "changed_at": "2026-12-21T05:44:10Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",

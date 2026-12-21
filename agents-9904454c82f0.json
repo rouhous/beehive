@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T07:03:40+04:00",
+ "updated_at": "2026-12-21T07:34:26+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T02:48:25Z"
+   "changed_at": "2026-12-21T03:13:58Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:26:31Z"
+   "changed_at": "2026-12-21T03:07:07Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -124,15 +124,6 @@
    "grade": null,
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MA8PQZTPWE51SC1NR46JZ8J1",
-   "name": "ص9 نماذج الكتابة + القواعد و المفردات",
-   "grade": null,
-   "subject": null,
-   "task": "—",
    "waiting_on": null,
    "changed_at": null
   },

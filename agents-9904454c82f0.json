@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T20:53:55+04:00",
+ "updated_at": "2026-12-21T21:24:42+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T16:52:29Z"
+   "changed_at": "2026-12-21T17:22:48Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T16:48:05Z"
+   "changed_at": "2026-12-21T17:20:00Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -137,15 +137,6 @@
    "changed_at": "2026-12-21T15:55:40Z"
   },
   {
-   "agent_id": "agent-01MAA7439KWVW45VATMNGA346X",
-   "name": "فحص جاهزية AdSense",
-   "grade": null,
-   "subject": null,
-   "task": "يفحص حساب الإعلانات وجاهزيته",
-   "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": null
-  },
-  {
    "agent_id": "agent-01MABFTTW7M38R32DZA09FAM3T",
    "name": "قياس قراية الأرقام محليًا",
    "grade": null,
@@ -179,7 +170,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-21T16:50:29Z"
+   "changed_at": "2026-12-21T17:22:39Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

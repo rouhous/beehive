@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T08:36:14+04:00",
+ "updated_at": "2026-12-21T09:37:54+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T04:14:34Z"
+   "changed_at": "2026-12-21T05:15:08Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T04:36:06Z"
+   "changed_at": "2026-12-21T05:37:41Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -135,6 +135,15 @@
    "task": "يفحص حساب الإعلانات وجاهزيته",
    "waiting_on": "ينتظر جهة خارجية",
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MABFTTW7M38R32DZA09FAM3T",
+   "name": "قياس قراية الأرقام محليًا",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-21T05:33:09Z"
   },
   {
    "agent_id": "agent-01MAA0FZ1R0KJ6AA6M56XNGBWK",

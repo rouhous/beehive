@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T12:53:36+04:00",
+ "updated_at": "2026-12-22T13:25:00+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-22T08:39:53Z"
+   "changed_at": "2026-12-22T09:18:39Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -107,7 +107,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-22T08:53:25Z"
+   "changed_at": "2026-12-22T09:21:12Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-22T06:00:17Z"
+   "changed_at": "2026-12-22T09:00:46Z"
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-22T08:50:41Z"
+   "changed_at": "2026-12-22T09:23:19Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

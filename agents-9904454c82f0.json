@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:12:22+04:00",
+ "updated_at": "2026-12-22T20:43:18+04:00",
  "agents": [
   {
    "agent_id": "agent-01MAF20S9CJRRSGVK9H85WJDKH",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-22T15:50:30Z"
+   "changed_at": "2026-12-22T16:27:17Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-22T15:37:54Z"
+   "changed_at": "2026-12-22T16:38:27Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -99,6 +99,15 @@
    "task": "—",
    "waiting_on": null,
    "changed_at": "2026-12-22T02:50:43Z"
+  },
+  {
+   "agent_id": "agent-01MAF8WH6RTQXBR27D1RK6K1GV",
+   "name": "جرد المستودعات: عام أم خاص",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-22T16:25:35Z"
   },
   {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
@@ -125,7 +134,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-22T16:08:06Z"
+   "changed_at": "2026-12-22T16:41:50Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -137,13 +146,13 @@
    "changed_at": "2026-12-22T13:46:56Z"
   },
   {
-   "agent_id": "agent-01MAD40M3ZPHF6D8PF2HFZMC65",
-   "name": "فحص روابط المكتبة",
+   "agent_id": "agent-01MAF90R5XK78FHZR1MNBTXQ20",
+   "name": "عداد زيارات للموقع الرئيسي",
    "grade": null,
    "subject": null,
-   "task": "يفحص روابط الكتب في المكتبة",
+   "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-22T01:45:37Z"
+   "changed_at": "2026-12-22T16:31:39Z"
   },
   {
    "agent_id": "agent-01MAF3EEMM4F1J6SD4X5M3PTCQ",
@@ -155,31 +164,13 @@
    "changed_at": "2026-12-22T15:03:23Z"
   },
   {
-   "agent_id": "agent-01M9ZGPFKRS73P0K6FX11AQJEM",
-   "name": "متابعة Uptodown",
-   "grade": null,
-   "subject": null,
-   "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
-   "waiting_on": null,
-   "changed_at": "2026-12-22T15:01:59Z"
-  },
-  {
-   "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",
-   "name": "مراجعة أوراق الإنجليزي (متابعة)",
-   "grade": null,
-   "subject": null,
-   "task": "يكمّل مراجعة أوراق الإنجليزي على وثيقة الوزارة ويصلّح الباقي.",
-   "waiting_on": null,
-   "changed_at": "2026-12-22T11:46:35Z"
-  },
-  {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
    "name": "مراقب قناة Slack",
    "grade": null,
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-22T16:08:44Z"
+   "changed_at": "2026-12-22T16:40:20Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -189,6 +180,15 @@
    "task": "يطابق أوراق العربي للصفوف 5-12 على وثيقة 2026، صف بصف، ويبلغك قبل ما يبدل كل صف.",
    "waiting_on": null,
    "changed_at": "2026-12-14T20:14:13Z"
+  },
+  {
+   "agent_id": "agent-01MAF9WMEXY22QGW46YF25S276",
+   "name": "نقل المستودعات إلى خاصة",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-22T16:43:01Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

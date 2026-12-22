@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:43:18+04:00",
+ "updated_at": "2026-12-22T21:14:02+04:00",
  "agents": [
   {
    "agent_id": "agent-01MAF20S9CJRRSGVK9H85WJDKH",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-22T16:27:17Z"
+   "changed_at": "2026-12-22T16:51:33Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -56,15 +56,6 @@
    "changed_at": "2026-12-14T21:44:09Z"
   },
   {
-   "agent_id": "agent-01MAF4Q3KP00G63GHPT30ZBPZ7",
-   "name": "إصلاح نشر الموقع (Pages)",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-22T15:14:47Z"
-  },
-  {
    "agent_id": "agent-01MAE7SGQXHS4M72KRGS7FHM2A",
    "name": "اختبارات تجريبية 5-8: مراجعة و قوالب كتابة",
    "grade": null,
@@ -101,15 +92,6 @@
    "changed_at": "2026-12-22T02:50:43Z"
   },
   {
-   "agent_id": "agent-01MAF8WH6RTQXBR27D1RK6K1GV",
-   "name": "جرد المستودعات: عام أم خاص",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-22T16:25:35Z"
-  },
-  {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
    "name": "جسر التميز ص1 ث1",
    "grade": null,
@@ -134,7 +116,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-22T16:41:50Z"
+   "changed_at": "2026-12-22T17:13:11Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -144,6 +126,15 @@
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
    "changed_at": "2026-12-22T13:46:56Z"
+  },
+  {
+   "agent_id": "agent-01MAFAMDTHKH8QXS0YC4TH4YJA",
+   "name": "رابط خزنة لرموز GitHub",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-22T16:51:46Z"
   },
   {
    "agent_id": "agent-01MAF90R5XK78FHZR1MNBTXQ20",
@@ -170,7 +161,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-22T16:40:20Z"
+   "changed_at": "2026-12-22T17:13:37Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -188,7 +179,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-22T16:43:01Z"
+   "changed_at": "2026-12-22T17:11:04Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

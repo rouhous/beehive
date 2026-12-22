@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T06:38:27+04:00",
+ "updated_at": "2026-12-22T07:10:28+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-22T02:28:45Z"
+   "changed_at": "2026-12-22T03:09:51Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:26:31Z"
+   "changed_at": "2026-12-22T03:09:38Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -45,15 +45,6 @@
    "task": "يحوّل أوراق الوزارة للصف 5 لأوراق تفاعلية على اختباراتي.",
    "waiting_on": null,
    "changed_at": "2026-12-14T21:44:09Z"
-  },
-  {
-   "agent_id": "agent-01MAB8QRYGF2T1KBRMW6VF9XGT",
-   "name": "استيراد الدرجات من صورة",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -89,7 +80,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-22T02:50:43Z"
   },
   {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
@@ -116,7 +107,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-21T20:32:50Z"
+   "changed_at": "2026-12-22T03:08:35Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -161,7 +152,7 @@
    "subject": null,
    "task": "يتابع كونسول Uptodown كل شوية كي تنحل حجب الحزم الأربعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-21T23:58:09Z"
+   "changed_at": "2026-12-22T02:59:16Z"
   },
   {
    "agent_id": "agent-01MA1WYNQ5F2Q4VJBH9QGGB81G",

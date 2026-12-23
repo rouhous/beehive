@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T21:19:48+04:00",
+ "updated_at": "2026-12-23T21:50:37+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-23T17:07:48Z"
+   "changed_at": "2026-12-23T17:48:32Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -56,6 +56,15 @@
    "changed_at": "2026-12-23T10:57:39Z"
   },
   {
+   "agent_id": "agent-01MAJ09V2JSMQM0SJCAF0VXY0C",
+   "name": "بنك صف 5 إنجليزي فصل 2",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-23T17:49:51Z"
+  },
+  {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
    "name": "بوابة المعلم: تطبيق مستقل",
    "grade": null,
@@ -72,15 +81,6 @@
    "task": "—",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-23T13:05:17Z"
-  },
-  {
-   "agent_id": "agent-01MAHFWSD8XXBCQHEKEKR4XESR",
-   "name": "تحاضير إنجليزي 10 — الوحدة 4",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-23T13:09:58Z"
   },
   {
    "agent_id": "agent-01MAHG304WHQVQCRPCG2KFVKS5",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T17:16:46Z"
+   "changed_at": "2026-12-23T17:47:46Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T17:12:54Z"
+   "changed_at": "2026-12-23T17:28:05Z"
   },
   {
    "agent_id": "agent-01MAH6ZS0E8V71F6FM2FBPEPAM",
@@ -155,31 +155,13 @@
    "changed_at": "2026-12-23T11:11:26Z"
   },
   {
-   "agent_id": "agent-01MAHV131SFZ2GJTNQNHWGYMQN",
-   "name": "فحص استيراد التحضير",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-23T16:19:36Z"
-  },
-  {
-   "agent_id": "agent-01MAHVVW4W443F6SEG61THWRDT",
-   "name": "قالب نور و ملف yoyyarou",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-23T16:34:12Z"
-  },
-  {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
    "name": "مراقب قناة Slack",
    "grade": null,
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-23T17:05:05Z"
+   "changed_at": "2026-12-23T17:50:03Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -197,7 +179,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T16:58:37Z"
+   "changed_at": "2026-12-23T17:50:27Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

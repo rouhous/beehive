@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T09:31:53+04:00",
+ "updated_at": "2026-12-23T10:02:40+04:00",
  "agents": [
   {
    "agent_id": "agent-01MAF20S9CJRRSGVK9H85WJDKH",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-23T05:29:20Z"
+   "changed_at": "2026-12-23T05:59:38Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T05:26:42Z"
+   "changed_at": "2026-12-23T05:57:46Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-23T05:19:02Z"
+   "changed_at": "2026-12-23T05:50:00Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

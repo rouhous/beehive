@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T10:02:40+04:00",
+ "updated_at": "2026-12-23T10:33:30+04:00",
  "agents": [
   {
    "agent_id": "agent-01MAF20S9CJRRSGVK9H85WJDKH",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-23T05:59:38Z"
+   "changed_at": "2026-12-23T06:30:02Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -83,6 +83,15 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MAGSG004KCGP791NTEJP7KK0",
+   "name": "تعبئة درجات 9 في Excel",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-23T06:32:18Z"
+  },
+  {
    "agent_id": "agent-01MACPD2WE455N4GQEXN5PETSJ",
    "name": "جاهز للدفتر: نسخة عرض + فيديو",
    "grade": null,
@@ -116,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T05:57:46Z"
+   "changed_at": "2026-12-23T06:32:46Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -161,7 +170,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-23T05:50:00Z"
+   "changed_at": "2026-12-23T06:21:01Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

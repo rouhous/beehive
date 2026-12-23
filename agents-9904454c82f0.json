@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T13:07:05+04:00",
+ "updated_at": "2026-12-23T14:08:39+04:00",
  "agents": [
   {
    "agent_id": "agent-01MAF20S9CJRRSGVK9H85WJDKH",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-23T09:01:37Z"
+   "changed_at": "2026-12-23T10:02:18Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -107,7 +107,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T09:05:43Z"
+   "changed_at": "2026-12-23T10:06:44Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -137,6 +137,15 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MAH5BNJ34X8H3VVQ5JF76KR0",
+   "name": "فحص حالة هواوي (بلا دخول)",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": "ينتظر جهة خارجية",
+   "changed_at": "2026-12-23T09:59:14Z"
+  },
+  {
    "agent_id": "agent-01MAF3EEMM4F1J6SD4X5M3PTCQ",
    "name": "فرض التحديث في التطبيقات الأربعة",
    "grade": null,
@@ -152,7 +161,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-23T09:04:00Z"
+   "changed_at": "2026-12-23T10:03:00Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

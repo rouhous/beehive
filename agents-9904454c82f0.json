@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T14:39:32+04:00",
+ "updated_at": "2026-12-23T15:10:22+04:00",
  "agents": [
   {
    "agent_id": "agent-01MAF20S9CJRRSGVK9H85WJDKH",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-23T10:32:42Z"
+   "changed_at": "2026-12-23T11:03:33Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-23T08:18:06Z"
+   "changed_at": "2026-12-23T10:57:39Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -72,6 +72,24 @@
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MAH7WSJP7RRY02CNNC60NXWY",
+   "name": "بوابة دعم جاهز لنور: الردود الجديدة",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-23T10:53:11Z"
+  },
+  {
+   "agent_id": "agent-01MAH95ADGZ9AH2WC5FTXVP902",
+   "name": "تحاضير إنجليزي 10 فصل 2",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-23T11:10:15Z"
   },
   {
    "agent_id": "agent-01MACPD2WE455N4GQEXN5PETSJ",
@@ -107,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T10:35:59Z"
+   "changed_at": "2026-12-23T11:06:57Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -119,31 +137,13 @@
    "changed_at": "2026-12-23T08:16:07Z"
   },
   {
-   "agent_id": "agent-01MAFAMDTHKH8QXS0YC4TH4YJA",
-   "name": "رابط خزنة لرموز GitHub",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
    "agent_id": "agent-01MAH6ZS0E8V71F6FM2FBPEPAM",
    "name": "عداد حصص جاهز لنور",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T10:39:24Z"
-  },
-  {
-   "agent_id": "agent-01MAF90R5XK78FHZR1MNBTXQ20",
-   "name": "عداد زيارات للموقع الرئيسي",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-23T10:54:18Z"
   },
   {
    "agent_id": "agent-01MAF3EEMM4F1J6SD4X5M3PTCQ",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-23T10:33:08Z"
+   "changed_at": "2026-12-23T11:04:47Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -189,15 +189,6 @@
    "task": "يكمل خطة التسويق والأسعار لجاهز لِنور.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MAGDV02JVZGR85CBGFYKVCSC",
-   "name": "وثائق التقويم: صفوف في العنوان + أدلة 1-4",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-23T04:05:00Z"
   }
  ]
 }

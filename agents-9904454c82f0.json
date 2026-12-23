@@ -1,15 +1,6 @@
 {
- "updated_at": "2026-12-23T16:12:09+04:00",
+ "updated_at": "2026-12-23T17:13:45+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01MAF20S9CJRRSGVK9H85WJDKH",
-   "name": "AdMob: إعلانات جاهز للاختبارات",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-23T12:11:58Z"
-  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -17,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-23T12:04:14Z"
+   "changed_at": "2026-12-23T13:05:07Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -74,22 +65,31 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MAH7WSJP7RRY02CNNC60NXWY",
-   "name": "بوابة دعم جاهز لنور: الردود الجديدة",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-23T12:11:54Z"
-  },
-  {
    "agent_id": "agent-01MAH95ADGZ9AH2WC5FTXVP902",
    "name": "تحاضير إنجليزي 10 فصل 2",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-23T11:16:28Z"
+   "changed_at": "2026-12-23T13:05:17Z"
+  },
+  {
+   "agent_id": "agent-01MAHFWSD8XXBCQHEKEKR4XESR",
+   "name": "تحاضير إنجليزي 10 — الوحدة 4",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-23T13:09:58Z"
+  },
+  {
+   "agent_id": "agent-01MAHG304WHQVQCRPCG2KFVKS5",
+   "name": "تحاضير إنجليزي 12 فصل 2",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-23T13:13:34Z"
   },
   {
    "agent_id": "agent-01MACPD2WE455N4GQEXN5PETSJ",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T12:11:47Z"
+   "changed_at": "2026-12-23T13:10:46Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-23T12:04:11Z"
+   "changed_at": "2026-12-23T13:05:22Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

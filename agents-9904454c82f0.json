@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T23:22:50+04:00",
+ "updated_at": "2026-12-23T23:53:40+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-23T19:09:01Z"
+   "changed_at": "2026-12-23T19:49:59Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T18:52:12Z"
+   "changed_at": "2026-12-23T19:53:30Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -128,15 +128,6 @@
    "changed_at": "2026-12-23T18:48:05Z"
   },
   {
-   "agent_id": "agent-01MAJ5M584X8RJ6DR66N45D422",
-   "name": "عداد تنزيلات لكل تطبيق في الموقع",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-23T19:22:41Z"
-  },
-  {
    "agent_id": "agent-01MAH6ZS0E8V71F6FM2FBPEPAM",
    "name": "عداد حصص جاهز لنور",
    "grade": null,
@@ -161,7 +152,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-23T19:17:03Z"
+   "changed_at": "2026-12-23T19:50:02Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -180,15 +171,6 @@
    "task": "—",
    "waiting_on": null,
    "changed_at": "2026-12-23T17:51:03Z"
-  },
-  {
-   "agent_id": "agent-01MAJ54K21VF9HV68NWRBBJ5Z5",
-   "name": "نقل كتب الفصل الثاني و ربط البطاقات",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-23T19:22:39Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

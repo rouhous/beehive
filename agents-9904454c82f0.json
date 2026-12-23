@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T21:50:37+04:00",
+ "updated_at": "2026-12-23T22:21:26+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-23T17:48:32Z"
+   "changed_at": "2026-12-23T18:08:36Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T17:49:51Z"
+   "changed_at": "2026-12-23T18:21:04Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T17:47:46Z"
+   "changed_at": "2026-12-23T18:15:44Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T17:28:05Z"
+   "changed_at": "2026-12-23T18:16:40Z"
   },
   {
    "agent_id": "agent-01MAH6ZS0E8V71F6FM2FBPEPAM",
@@ -155,13 +155,22 @@
    "changed_at": "2026-12-23T11:11:26Z"
   },
   {
+   "agent_id": "agent-01MAJ1VWZNWT1BJTZ300XY1BNE",
+   "name": "قياس المكتبة الصوتية ICT",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-23T18:21:11Z"
+  },
+  {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
    "name": "مراقب قناة Slack",
    "grade": null,
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-23T17:50:03Z"
+   "changed_at": "2026-12-23T18:20:01Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -179,7 +188,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T17:50:27Z"
+   "changed_at": "2026-12-23T17:51:03Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T05:26:00+04:00",
+ "updated_at": "2026-12-23T05:57:52+04:00",
  "agents": [
   {
    "agent_id": "agent-01MAF20S9CJRRSGVK9H85WJDKH",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-23T00:33:49Z"
+   "changed_at": "2026-12-23T01:57:13Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -144,6 +144,15 @@
    "task": "—",
    "waiting_on": null,
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MAG8XSH82B4PT3ZHEHF11W84",
+   "name": "فحص حالة مراجعة هواوي",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-23T01:43:36Z"
   },
   {
    "agent_id": "agent-01MAF3EEMM4F1J6SD4X5M3PTCQ",

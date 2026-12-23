@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T22:52:06+04:00",
+ "updated_at": "2026-12-23T23:22:50+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-23T18:49:09Z"
+   "changed_at": "2026-12-23T19:09:01Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T18:50:45Z"
+   "changed_at": "2026-12-23T18:52:12Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -72,24 +72,6 @@
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
    "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MAH95ADGZ9AH2WC5FTXVP902",
-   "name": "تحاضير إنجليزي 10 فصل 2",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-23T13:05:17Z"
-  },
-  {
-   "agent_id": "agent-01MAHG304WHQVQCRPCG2KFVKS5",
-   "name": "تحاضير إنجليزي 12 فصل 2",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-23T16:17:04Z"
   },
   {
    "agent_id": "agent-01MACPD2WE455N4GQEXN5PETSJ",
@@ -125,7 +107,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-23T18:51:44Z"
+   "changed_at": "2026-12-23T18:55:50Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -146,6 +128,15 @@
    "changed_at": "2026-12-23T18:48:05Z"
   },
   {
+   "agent_id": "agent-01MAJ5M584X8RJ6DR66N45D422",
+   "name": "عداد تنزيلات لكل تطبيق في الموقع",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-23T19:22:41Z"
+  },
+  {
    "agent_id": "agent-01MAH6ZS0E8V71F6FM2FBPEPAM",
    "name": "عداد حصص جاهز لنور",
    "grade": null,
@@ -153,15 +144,6 @@
    "task": "—",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-23T11:11:26Z"
-  },
-  {
-   "agent_id": "agent-01MAJ1VWZNWT1BJTZ300XY1BNE",
-   "name": "قياس المكتبة الصوتية ICT",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-23T18:23:29Z"
   },
   {
    "agent_id": "agent-01MAJ2KZVNR8HZX6QERM8PJYXK",
@@ -179,7 +161,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-23T18:51:03Z"
+   "changed_at": "2026-12-23T19:17:03Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -198,6 +180,15 @@
    "task": "—",
    "waiting_on": null,
    "changed_at": "2026-12-23T17:51:03Z"
+  },
+  {
+   "agent_id": "agent-01MAJ54K21VF9HV68NWRBBJ5Z5",
+   "name": "نقل كتب الفصل الثاني و ربط البطاقات",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-23T19:22:39Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

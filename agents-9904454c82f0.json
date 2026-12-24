@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T06:33:16+04:00",
+ "updated_at": "2026-12-24T07:04:51+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T02:13:18Z"
+   "changed_at": "2026-12-24T02:55:48Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -56,13 +56,22 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MAJYTHMK6WZMCHPYRDDDFXAP",
+   "name": "بنك تحاضير العربية فصل 2",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-24T02:58:22Z"
+  },
+  {
    "agent_id": "agent-01MAJ09V2JSMQM0SJCAF0VXY0C",
    "name": "بنك صف 5 إنجليزي فصل 2",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T01:43:57Z"
+   "changed_at": "2026-12-24T02:44:48Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -107,7 +116,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-24T03:02:45Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -125,7 +134,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T01:43:28Z"
+   "changed_at": "2026-12-24T02:46:38Z"
   },
   {
    "agent_id": "agent-01MAH6ZS0E8V71F6FM2FBPEPAM",
@@ -152,7 +161,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-24T02:18:03Z"
+   "changed_at": "2026-12-24T02:46:58Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

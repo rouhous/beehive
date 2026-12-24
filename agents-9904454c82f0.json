@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T23:27:54+04:00",
+ "updated_at": "2026-12-24T23:58:39+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T19:24:00Z"
+   "changed_at": "2026-12-24T19:54:23Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق الوزارة لبقية مواد الصف 12 لأوراق تفاعلية على اختباراتي، مادة مادة على ترتيب جدول الاختبار.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T17:56:17Z"
+   "changed_at": "2026-12-24T19:50:08Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T19:20:54Z"
+   "changed_at": "2026-12-24T19:56:16Z"
   },
   {
    "agent_id": "agent-01MAMPZ20X9ED9HKTPYNW0C2P1",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T19:27:48Z"
+   "changed_at": "2026-12-24T19:58:26Z"
   },
   {
    "agent_id": "agent-01MAMPZ2SKTZ0W482GNTCNAZ1M",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T19:27:21Z"
+   "changed_at": "2026-12-24T19:45:38Z"
   },
   {
    "agent_id": "agent-01MAMPYR1AY5AGBFM4G2FC8WAZ",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T19:13:59Z"
+   "changed_at": "2026-12-24T19:58:23Z"
   },
   {
    "agent_id": "agent-01MAK5RAZW5BFJCZPM60N4XY87",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T19:25:03Z"
+   "changed_at": "2026-12-24T19:55:58Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-24T19:17:06Z"
+   "changed_at": "2026-12-24T19:49:04Z"
   },
   {
    "agent_id": "agent-01MAMQW236BV34QS1R2GSJSFQ9",
@@ -179,7 +179,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T19:27:36Z"
+   "changed_at": "2026-12-24T19:51:49Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

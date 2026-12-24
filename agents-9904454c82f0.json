@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T20:23:21+04:00",
+ "updated_at": "2026-12-24T20:54:06+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,16 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T16:22:20Z"
+   "changed_at": "2026-12-24T16:52:43Z"
+  },
+  {
+   "agent_id": "agent-01MAME39VCCJK7AHP67R606N4D",
+   "name": "Promo video: جاهز للدفتر (9:16)",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-24T16:44:24Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -36,24 +45,6 @@
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
    "changed_at": "2026-12-24T15:14:07Z"
-  },
-  {
-   "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
-   "name": "أوراق العلوم الوزارية (متابعة)",
-   "grade": null,
-   "subject": null,
-   "task": "يكمّل تحويل أوراق الأحياء والفيزياء والكيمياء الوزارية للصفوف 8-12 لأوراق تفاعلية على اختباراتي.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T20:38:20Z"
-  },
-  {
-   "agent_id": "agent-01M9TG4GNB6EAW15Z1FRSJ4XJM",
-   "name": "أوراق الوزارة: الصف 5",
-   "grade": null,
-   "subject": null,
-   "task": "يحوّل أوراق الوزارة للصف 5 لأوراق تفاعلية على اختباراتي.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T21:44:09Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -134,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T16:10:45Z"
+   "changed_at": "2026-12-24T16:51:43Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -161,7 +152,7 @@
    "subject": null,
    "task": "يصلّح صفحة الاختبارات السابقة لإنجليزي صف 12 باش توري كل السنين المنشورة، ماشي 2025/2026 برك.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T16:23:09Z"
+   "changed_at": "2026-12-24T16:31:04Z"
   },
   {
    "agent_id": "agent-01MAM5YV82VYE4Y24RDERBT11A",
@@ -173,31 +164,13 @@
    "changed_at": "2026-12-24T15:02:26Z"
   },
   {
-   "agent_id": "agent-01MAJ2KZVNR8HZX6QERM8PJYXK",
-   "name": "متصفح PDF: صفحتين + رقم صفحة + سحب",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
    "name": "مراقب قناة Slack",
    "grade": null,
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-24T16:21:06Z"
-  },
-  {
-   "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
-   "name": "مطابقة العربي 5-12 على نسخة 2026",
-   "grade": null,
-   "subject": null,
-   "task": "يطابق أوراق العربي للصفوف 5-12 على وثيقة 2026، صف بصف، ويبلغك قبل ما يبدل كل صف.",
-   "waiting_on": null,
-   "changed_at": "2026-12-14T20:14:13Z"
+   "changed_at": "2026-12-24T16:51:03Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

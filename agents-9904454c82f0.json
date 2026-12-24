@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T12:11:32+04:00",
+ "updated_at": "2026-12-24T12:42:15+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T07:46:55Z"
+   "changed_at": "2026-12-24T08:17:10Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T08:11:24Z"
+   "changed_at": "2026-12-24T08:42:05Z"
   },
   {
    "agent_id": "agent-01MAK5RAZW5BFJCZPM60N4XY87",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T08:08:04Z"
+   "changed_at": "2026-12-24T08:41:12Z"
   },
   {
    "agent_id": "agent-01MAJ09V2JSMQM0SJCAF0VXY0C",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T08:07:43Z"
+   "changed_at": "2026-12-24T08:40:50Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T08:02:39Z"
+   "changed_at": "2026-12-24T08:26:27Z"
   },
   {
    "agent_id": "agent-01MAJ2KZVNR8HZX6QERM8PJYXK",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-24T08:02:02Z"
+   "changed_at": "2026-12-24T08:35:03Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -180,6 +180,15 @@
    "task": "يطابق أوراق العربي للصفوف 5-12 على وثيقة 2026، صف بصف، ويبلغك قبل ما يبدل كل صف.",
    "waiting_on": null,
    "changed_at": "2026-12-14T20:14:13Z"
+  },
+  {
+   "agent_id": "agent-01MAKJQA7V6W6QCAT6BP674298",
+   "name": "مكتبة الموقع: فتح الكتاب في العارض",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-24T08:41:44Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

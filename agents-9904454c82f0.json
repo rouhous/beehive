@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T09:37:52+04:00",
+ "updated_at": "2026-12-24T10:39:27+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T05:15:20Z"
+   "changed_at": "2026-12-24T06:15:57Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T05:36:48Z"
+   "changed_at": "2026-12-24T06:39:08Z"
   },
   {
    "agent_id": "agent-01MAK5RAZW5BFJCZPM60N4XY87",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T05:37:38Z"
+   "changed_at": "2026-12-24T05:45:38Z"
   },
   {
    "agent_id": "agent-01MAJYTHMK6WZMCHPYRDDDFXAP",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T05:33:58Z"
+   "changed_at": "2026-12-24T06:39:17Z"
   },
   {
    "agent_id": "agent-01MAJ09V2JSMQM0SJCAF0VXY0C",
@@ -110,6 +110,15 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MAKBCZ7RH73XTF2H0QG0RMHT",
+   "name": "جلب أدلة العربية فصل 2 (7، 9–12)",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-24T06:33:32Z"
+  },
+  {
    "agent_id": "agent-01M9Z3BV4K8VKDZ5VYCA5PS3E1",
    "name": "حزمة ترويج للموقع والتطبيقات",
    "grade": null,
@@ -125,7 +134,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T05:35:43Z"
+   "changed_at": "2026-12-24T06:30:44Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -143,7 +152,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T05:36:32Z"
+   "changed_at": "2026-12-24T06:39:17Z"
   },
   {
    "agent_id": "agent-01MAJ2KZVNR8HZX6QERM8PJYXK",
@@ -161,7 +170,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-24T05:35:03Z"
+   "changed_at": "2026-12-24T06:33:01Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

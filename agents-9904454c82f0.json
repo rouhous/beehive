@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T19:52:30+04:00",
+ "updated_at": "2026-12-24T20:23:21+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T15:51:49Z"
+   "changed_at": "2026-12-24T16:22:20Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق الوزارة لبقية مواد الصف 12 لأوراق تفاعلية على اختباراتي، مادة مادة على ترتيب جدول الاختبار.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T13:26:33Z"
+   "changed_at": "2026-12-24T16:17:58Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T15:51:45Z"
+   "changed_at": "2026-12-24T16:10:45Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -152,7 +152,16 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T14:32:20Z"
+   "changed_at": "2026-12-24T16:03:02Z"
+  },
+  {
+   "agent_id": "agent-01MAMD63T1734FJQEPGDYBE0VX",
+   "name": "سنين ناقصة في صفحة الاختبارات السابقة",
+   "grade": null,
+   "subject": null,
+   "task": "يصلّح صفحة الاختبارات السابقة لإنجليزي صف 12 باش توري كل السنين المنشورة، ماشي 2025/2026 برك.",
+   "waiting_on": null,
+   "changed_at": "2026-12-24T16:23:09Z"
   },
   {
    "agent_id": "agent-01MAM5YV82VYE4Y24RDERBT11A",
@@ -179,7 +188,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-24T15:50:04Z"
+   "changed_at": "2026-12-24T16:21:06Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

@@ -410,5 +410,9 @@
   "Verify: OPPO / Xiaomi store requirements for an individual (Oman)": {
     "name": "شروط OPPO و Xiaomi لمطوّر فرد في عُمان",
     "task": "يتأكد من المصادر الرسمية واش مطوّر فرد في عُمان يقدر ينشر على متجر OPPO و Xiaomi."
+  },
+  "Support: WhatsApp button + auto-reply tree": {
+    "name": "زر «تواصل معنا» على واتساب + شجرة إجابات",
+    "task": "يبدّل زر الشات في كل المنتجات بزر «تواصل معنا» يفتح واتساب بيزنس، و يجهّز شجرة إجابات تلقائية."
   }
 }

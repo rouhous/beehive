@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T18:51:04+04:00",
+ "updated_at": "2026-12-24T19:21:53+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T14:51:00Z"
+   "changed_at": "2026-12-24T15:21:36Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T03:13:19Z"
+   "changed_at": "2026-12-24T15:14:07Z"
   },
   {
    "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T14:47:49Z"
+   "changed_at": "2026-12-24T15:21:44Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "يتأكد من صفحة متابعة الطلاب في بوابة المعلم على english.rouhous.com و يرجّعها تفتح.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T14:51:00Z"
+   "changed_at": "2026-12-24T15:02:26Z"
   },
   {
    "agent_id": "agent-01MAJ2KZVNR8HZX6QERM8PJYXK",
@@ -179,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-24T14:48:04Z"
+   "changed_at": "2026-12-24T15:18:03Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

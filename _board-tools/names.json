@@ -398,5 +398,9 @@
   "Rihlati teacher portal: dashboard page down": {
     "name": "صفحة متابعة الطلاب في رحلتي طايحة",
     "task": "يتأكد من صفحة متابعة الطلاب في بوابة المعلم على english.rouhous.com و يرجّعها تفتح."
+  },
+  "My Exams: past-exams page missing years (G12 English)": {
+    "name": "سنين ناقصة في صفحة الاختبارات السابقة",
+    "task": "يصلّح صفحة الاختبارات السابقة لإنجليزي صف 12 باش توري كل السنين المنشورة، ماشي 2025/2026 برك."
   }
 }

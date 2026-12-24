@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T00:29:24+04:00",
+ "updated_at": "2026-12-25T01:00:03+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T20:24:39Z"
+   "changed_at": "2026-12-24T20:54:57Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق الوزارة لبقية مواد الصف 12 لأوراق تفاعلية على اختباراتي، مادة مادة على ترتيب جدول الاختبار.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-24T20:59:30Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T20:29:18Z"
+   "changed_at": "2026-12-24T20:56:25Z"
   },
   {
    "agent_id": "agent-01MAMPZ20X9ED9HKTPYNW0C2P1",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T20:29:20Z"
+   "changed_at": "2026-12-24T20:59:26Z"
   },
   {
    "agent_id": "agent-01MAMPZ2SKTZ0W482GNTCNAZ1M",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T20:28:18Z"
+   "changed_at": "2026-12-24T20:54:29Z"
   },
   {
    "agent_id": "agent-01MAMPYR1AY5AGBFM4G2FC8WAZ",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T20:29:06Z"
+   "changed_at": "2026-12-24T20:47:09Z"
   },
   {
    "agent_id": "agent-01MAK5RAZW5BFJCZPM60N4XY87",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T20:26:22Z"
+   "changed_at": "2026-12-24T20:42:15Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",

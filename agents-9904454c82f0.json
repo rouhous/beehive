@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T22:57:16+04:00",
+ "updated_at": "2026-12-24T23:27:54+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,16 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T18:53:47Z"
-  },
-  {
-   "agent_id": "agent-01MAME39VCCJK7AHP67R606N4D",
-   "name": "Promo video: جاهز للدفتر (9:16)",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-24T16:44:24Z"
+   "changed_at": "2026-12-24T19:24:00Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -53,7 +44,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T18:57:09Z"
+   "changed_at": "2026-12-24T19:13:12Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -62,16 +53,34 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T18:54:56Z"
+   "changed_at": "2026-12-24T19:20:54Z"
   },
   {
-   "agent_id": "agent-01MAK5R8KEBSW6S452T8MTJQ5E",
-   "name": "بنك تحاضير الإسلامية",
+   "agent_id": "agent-01MAMPZ20X9ED9HKTPYNW0C2P1",
+   "name": "بنك التحاضير: الاجتماعيات والمهارات وتقنية المعلومات",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T09:52:42Z"
+   "changed_at": "2026-12-24T19:27:48Z"
+  },
+  {
+   "agent_id": "agent-01MAMPZ2SKTZ0W482GNTCNAZ1M",
+   "name": "بنك التحاضير: الرياضيات والعربي والإنجليزي والإسلامية (الفجوات)",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-24T19:27:21Z"
+  },
+  {
+   "agent_id": "agent-01MAMPYR1AY5AGBFM4G2FC8WAZ",
+   "name": "بنك التحاضير: العلوم والفيزياء والكيمياء والأحياء",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-24T19:13:59Z"
   },
   {
    "agent_id": "agent-01MAK5RAZW5BFJCZPM60N4XY87",
@@ -81,15 +90,6 @@
    "task": "—",
    "waiting_on": null,
    "changed_at": "2026-12-24T05:45:38Z"
-  },
-  {
-   "agent_id": "agent-01MAJYTHMK6WZMCHPYRDDDFXAP",
-   "name": "بنك تحاضير العربية فصل 2",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-24T17:07:02Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -143,25 +143,7 @@
    "subject": null,
    "task": "يبدّل زر الشات في كل المنتجات بزر «تواصل معنا» يفتح واتساب بيزنس، و يجهّز شجرة إجابات تلقائية.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T18:54:38Z"
-  },
-  {
-   "agent_id": "agent-01MAMD63T1734FJQEPGDYBE0VX",
-   "name": "سنين ناقصة في صفحة الاختبارات السابقة",
-   "grade": null,
-   "subject": null,
-   "task": "يصلّح صفحة الاختبارات السابقة لإنجليزي صف 12 باش توري كل السنين المنشورة، ماشي 2025/2026 برك.",
-   "waiting_on": null,
-   "changed_at": "2026-12-24T16:31:04Z"
-  },
-  {
-   "agent_id": "agent-01MAMGWX5FCBKZDNJB642J46WE",
-   "name": "شروط OPPO و Xiaomi لمطوّر فرد في عُمان",
-   "grade": null,
-   "subject": null,
-   "task": "يتأكد من المصادر الرسمية واش مطوّر فرد في عُمان يقدر ينشر على متجر OPPO و Xiaomi.",
-   "waiting_on": null,
-   "changed_at": "2026-12-24T17:20:50Z"
+   "changed_at": "2026-12-24T19:20:05Z"
   },
   {
    "agent_id": "agent-01MAM5YV82VYE4Y24RDERBT11A",
@@ -173,13 +155,13 @@
    "changed_at": "2026-12-24T15:02:26Z"
   },
   {
-   "agent_id": "agent-01MAMFV56W2G8P0XYV4KT456PW",
-   "name": "علامة «من وين دخل» + عدّاد الحصص على السيرفر",
+   "agent_id": "agent-01MAMQQF0APS41SR5X16GB0WN9",
+   "name": "مراجعة دفعة رياضيات ١٠ (yoyyarou)",
    "grade": null,
    "subject": null,
-   "task": "يزيد في السيرفر علامة من وين دخل المعلم (جاهز للدفتر ولا جاهز لنور) و يوحّد عدّاد الحصص على السيرفر.",
+   "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T17:10:16Z"
+   "changed_at": "2026-12-24T19:25:03Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -188,7 +170,16 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-24T18:51:00Z"
+   "changed_at": "2026-12-24T19:17:06Z"
+  },
+  {
+   "agent_id": "agent-01MAMQW236BV34QS1R2GSJSFQ9",
+   "name": "مقارنة جيميناي مع تحاضير البنك (صف ١١)",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-24T19:27:36Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

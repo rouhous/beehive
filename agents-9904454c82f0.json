@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T07:34:51+04:00",
+ "updated_at": "2026-12-24T08:05:36+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T03:13:52Z"
+   "changed_at": "2026-12-24T03:56:40Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T02:58:22Z"
+   "changed_at": "2026-12-24T04:05:25Z"
   },
   {
    "agent_id": "agent-01MAJ09V2JSMQM0SJCAF0VXY0C",
@@ -92,6 +92,15 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MAK3JP7FH70NWZWJBF674E57",
+   "name": "جرد أدلة المعلم الفصل الثاني",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-24T04:05:28Z"
+  },
+  {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
    "name": "جسر التميز ص1 ث1",
    "grade": null,
@@ -116,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T03:22:43Z"
+   "changed_at": "2026-12-24T03:50:51Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -161,7 +170,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-24T03:34:44Z"
+   "changed_at": "2026-12-24T04:02:59Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",

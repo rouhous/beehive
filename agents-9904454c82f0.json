@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T08:05:36+04:00",
+ "updated_at": "2026-12-24T09:07:03+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T03:56:40Z"
+   "changed_at": "2026-12-24T04:57:36Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -56,13 +56,31 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MAK5R8KEBSW6S452T8MTJQ5E",
+   "name": "بنك تحاضير الإسلامية",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-24T05:05:25Z"
+  },
+  {
+   "agent_id": "agent-01MAK5RAZW5BFJCZPM60N4XY87",
+   "name": "بنك تحاضير الرياضيات",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-24T04:55:35Z"
+  },
+  {
    "agent_id": "agent-01MAJYTHMK6WZMCHPYRDDDFXAP",
    "name": "بنك تحاضير العربية فصل 2",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T04:05:25Z"
+   "changed_at": "2026-12-24T05:06:52Z"
   },
   {
    "agent_id": "agent-01MAJ09V2JSMQM0SJCAF0VXY0C",
@@ -81,24 +99,6 @@
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
    "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MACPD2WE455N4GQEXN5PETSJ",
-   "name": "جاهز للدفتر: نسخة عرض + فيديو",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MAK3JP7FH70NWZWJBF674E57",
-   "name": "جرد أدلة المعلم الفصل الثاني",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-24T04:05:28Z"
   },
   {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T03:50:51Z"
+   "changed_at": "2026-12-24T05:00:51Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -143,16 +143,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T02:46:38Z"
-  },
-  {
-   "agent_id": "agent-01MAH6ZS0E8V71F6FM2FBPEPAM",
-   "name": "عداد حصص جاهز لنور",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
+   "changed_at": "2026-12-24T05:02:32Z"
   },
   {
    "agent_id": "agent-01MAJ2KZVNR8HZX6QERM8PJYXK",
@@ -170,7 +161,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-24T04:02:59Z"
+   "changed_at": "2026-12-24T05:06:03Z"
   },
   {
    "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
@@ -180,15 +171,6 @@
    "task": "يطابق أوراق العربي للصفوف 5-12 على وثيقة 2026، صف بصف، ويبلغك قبل ما يبدل كل صف.",
    "waiting_on": null,
    "changed_at": "2026-12-14T20:14:13Z"
-  },
-  {
-   "agent_id": "agent-01MAHWCHP429NDVM5PSQRMJMPJ",
-   "name": "ملف تجربة استيراد نور",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": null
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

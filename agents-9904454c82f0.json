@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T21:24:51+04:00",
+ "updated_at": "2026-12-24T22:57:16+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T17:22:54Z"
+   "changed_at": "2026-12-24T18:53:47Z"
   },
   {
    "agent_id": "agent-01MAME39VCCJK7AHP67R606N4D",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "يحوّل أوراق الوزارة لبقية مواد الصف 12 لأوراق تفاعلية على اختباراتي، مادة مادة على ترتيب جدول الاختبار.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T16:17:58Z"
+   "changed_at": "2026-12-24T17:56:17Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -47,13 +47,22 @@
    "changed_at": "2026-12-24T15:14:07Z"
   },
   {
+   "agent_id": "agent-01MAMP6WFHPCPMP839290DRBJN",
+   "name": "استيراد التحاضير في الإضافة",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-24T18:57:09Z"
+  },
+  {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
    "name": "بناء تطبيقات: الاختبارات ورحلتي",
    "grade": null,
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-24T18:54:56Z"
   },
   {
    "agent_id": "agent-01MAK5R8KEBSW6S452T8MTJQ5E",
@@ -83,15 +92,6 @@
    "changed_at": "2026-12-24T17:07:02Z"
   },
   {
-   "agent_id": "agent-01MAJ09V2JSMQM0SJCAF0VXY0C",
-   "name": "بنك صف 5 إنجليزي فصل 2",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-24T12:49:23Z"
-  },
-  {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
    "name": "بوابة المعلم: تطبيق مستقل",
    "grade": null,
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "يجهّز منشورات وبوسترات للترويج للموقع والتطبيقات بروابط تنزيل مباشرة.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-24T18:54:42Z"
   },
   {
    "agent_id": "agent-01MAD21PND1B0HPFPXYH5B08MY",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T17:22:45Z"
+   "changed_at": "2026-12-24T18:56:43Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -135,6 +135,15 @@
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MAMJP3PMBBBJW8EKDEVNZ5WZ",
+   "name": "زر «تواصل معنا» على واتساب + شجرة إجابات",
+   "grade": null,
+   "subject": null,
+   "task": "يبدّل زر الشات في كل المنتجات بزر «تواصل معنا» يفتح واتساب بيزنس، و يجهّز شجرة إجابات تلقائية.",
+   "waiting_on": null,
+   "changed_at": "2026-12-24T18:54:38Z"
   },
   {
    "agent_id": "agent-01MAMD63T1734FJQEPGDYBE0VX",
@@ -179,7 +188,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-24T17:18:55Z"
+   "changed_at": "2026-12-24T18:51:00Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

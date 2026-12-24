@@ -402,5 +402,13 @@
   "My Exams: past-exams page missing years (G12 English)": {
     "name": "سنين ناقصة في صفحة الاختبارات السابقة",
     "task": "يصلّح صفحة الاختبارات السابقة لإنجليزي صف 12 باش توري كل السنين المنشورة، ماشي 2025/2026 برك."
+  },
+  "Extension: platform marker + unified server quota": {
+    "name": "علامة «من وين دخل» + عدّاد الحصص على السيرفر",
+    "task": "يزيد في السيرفر علامة من وين دخل المعلم (جاهز للدفتر ولا جاهز لنور) و يوحّد عدّاد الحصص على السيرفر."
+  },
+  "Verify: OPPO / Xiaomi store requirements for an individual (Oman)": {
+    "name": "شروط OPPO و Xiaomi لمطوّر فرد في عُمان",
+    "task": "يتأكد من المصادر الرسمية واش مطوّر فرد في عُمان يقدر ينشر على متجر OPPO و Xiaomi."
   }
 }

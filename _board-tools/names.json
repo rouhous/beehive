@@ -394,5 +394,9 @@
   "My Exams: G12 other subjects past papers by exam order": {
     "name": "أوراق 12 بقية المواد على ترتيب الاختبار",
     "task": "يحوّل أوراق الوزارة لبقية مواد الصف 12 لأوراق تفاعلية على اختباراتي، مادة مادة على ترتيب جدول الاختبار."
+  },
+  "Rihlati teacher portal: dashboard page down": {
+    "name": "صفحة متابعة الطلاب في رحلتي طايحة",
+    "task": "يتأكد من صفحة متابعة الطلاب في بوابة المعلم على english.rouhous.com و يرجّعها تفتح."
   }
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T20:54:06+04:00",
+ "updated_at": "2026-12-24T21:24:51+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T16:52:43Z"
+   "changed_at": "2026-12-24T17:22:54Z"
   },
   {
    "agent_id": "agent-01MAME39VCCJK7AHP67R606N4D",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T14:29:34Z"
+   "changed_at": "2026-12-24T17:07:02Z"
   },
   {
    "agent_id": "agent-01MAJ09V2JSMQM0SJCAF0VXY0C",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-24T16:51:43Z"
+   "changed_at": "2026-12-24T17:22:45Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -137,15 +137,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MAHXKHM99ZCF2QD4GB044BZP",
-   "name": "دفتر نور: استيراد تحضير + تعديل بجيمناي",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-24T16:03:02Z"
-  },
-  {
    "agent_id": "agent-01MAMD63T1734FJQEPGDYBE0VX",
    "name": "سنين ناقصة في صفحة الاختبارات السابقة",
    "grade": null,
@@ -153,6 +144,15 @@
    "task": "يصلّح صفحة الاختبارات السابقة لإنجليزي صف 12 باش توري كل السنين المنشورة، ماشي 2025/2026 برك.",
    "waiting_on": null,
    "changed_at": "2026-12-24T16:31:04Z"
+  },
+  {
+   "agent_id": "agent-01MAMGWX5FCBKZDNJB642J46WE",
+   "name": "شروط OPPO و Xiaomi لمطوّر فرد في عُمان",
+   "grade": null,
+   "subject": null,
+   "task": "يتأكد من المصادر الرسمية واش مطوّر فرد في عُمان يقدر ينشر على متجر OPPO و Xiaomi.",
+   "waiting_on": null,
+   "changed_at": "2026-12-24T17:20:50Z"
   },
   {
    "agent_id": "agent-01MAM5YV82VYE4Y24RDERBT11A",
@@ -164,13 +164,22 @@
    "changed_at": "2026-12-24T15:02:26Z"
   },
   {
+   "agent_id": "agent-01MAMFV56W2G8P0XYV4KT456PW",
+   "name": "علامة «من وين دخل» + عدّاد الحصص على السيرفر",
+   "grade": null,
+   "subject": null,
+   "task": "يزيد في السيرفر علامة من وين دخل المعلم (جاهز للدفتر ولا جاهز لنور) و يوحّد عدّاد الحصص على السيرفر.",
+   "waiting_on": null,
+   "changed_at": "2026-12-24T17:10:16Z"
+  },
+  {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
    "name": "مراقب قناة Slack",
    "grade": null,
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-24T16:51:03Z"
+   "changed_at": "2026-12-24T17:18:55Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

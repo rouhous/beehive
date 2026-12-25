@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T08:41:15+04:00",
+ "updated_at": "2026-12-25T09:12:03+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-25T04:29:35Z"
+   "changed_at": "2026-12-25T05:00:12Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق الوزارة لبقية مواد الصف 12 لأوراق تفاعلية على اختباراتي، مادة مادة على ترتيب جدول الاختبار.",
    "waiting_on": null,
-   "changed_at": "2026-12-25T04:39:07Z"
+   "changed_at": "2026-12-25T05:01:06Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T04:37:00Z"
+   "changed_at": "2026-12-25T05:05:42Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -92,15 +92,6 @@
    "changed_at": "2026-12-24T20:47:09Z"
   },
   {
-   "agent_id": "agent-01MAK5RAZW5BFJCZPM60N4XY87",
-   "name": "بنك تحاضير الرياضيات",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
    "name": "بوابة المعلم: تطبيق مستقل",
    "grade": null,
@@ -134,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T04:37:44Z"
+   "changed_at": "2026-12-25T05:10:43Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -179,7 +170,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-25T04:35:09Z"
+   "changed_at": "2026-12-25T05:06:09Z"
   },
   {
    "agent_id": "agent-01MAMQW236BV34QS1R2GSJSFQ9",

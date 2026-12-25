@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T23:02:05+04:00",
+ "updated_at": "2026-12-25T23:32:52+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-25T18:38:26Z"
+   "changed_at": "2026-12-25T19:08:50Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -92,33 +92,6 @@
    "changed_at": "2026-12-25T07:04:14Z"
   },
   {
-   "agent_id": "agent-01MAMPZ20X9ED9HKTPYNW0C2P1",
-   "name": "بنك التحاضير: الاجتماعيات والمهارات وتقنية المعلومات",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-25T18:03:31Z"
-  },
-  {
-   "agent_id": "agent-01MAMPZ2SKTZ0W482GNTCNAZ1M",
-   "name": "بنك التحاضير: الرياضيات والعربي والإنجليزي والإسلامية (الفجوات)",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-25T18:03:20Z"
-  },
-  {
-   "agent_id": "agent-01MAMPYR1AY5AGBFM4G2FC8WAZ",
-   "name": "بنك التحاضير: العلوم والفيزياء والكيمياء والأحياء",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-25T18:03:38Z"
-  },
-  {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
    "name": "بوابة المعلم: تطبيق مستقل",
    "grade": null,
@@ -179,7 +152,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-25T18:46:14Z"
+   "changed_at": "2026-12-25T19:32:36Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

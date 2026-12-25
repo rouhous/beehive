@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T06:07:35+04:00",
+ "updated_at": "2026-12-25T06:38:16+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-25T01:58:01Z"
+   "changed_at": "2026-12-25T02:28:21Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-24T22:21:28Z"
+   "changed_at": "2026-12-25T02:37:01Z"
   },
   {
    "agent_id": "agent-01MAMPZ20X9ED9HKTPYNW0C2P1",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يبدّل زر الشات في كل المنتجات بزر «تواصل معنا» يفتح واتساب بيزنس، و يجهّز شجرة إجابات تلقائية.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-25T02:30:58Z"
   },
   {
    "agent_id": "agent-01MAM5YV82VYE4Y24RDERBT11A",
@@ -153,6 +153,15 @@
    "task": "يتأكد من صفحة متابعة الطلاب في بوابة المعلم على english.rouhous.com و يرجّعها تفتح.",
    "waiting_on": null,
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MANGSSA0TSX3AZJAVGXHC9KD",
+   "name": "مراجعات العلوم صف 6",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-25T02:37:48Z"
   },
   {
    "agent_id": "agent-01MAMQQF0APS41SR5X16GB0WN9",
@@ -170,16 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-25T02:02:15Z"
-  },
-  {
-   "agent_id": "agent-01MAN0NMSKYXQ0ZE69K3Q4RADA",
-   "name": "مزوّد واتساب بزنس API",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-24T21:54:36Z"
+   "changed_at": "2026-12-25T02:36:07Z"
   },
   {
    "agent_id": "agent-01MAMQW236BV34QS1R2GSJSFQ9",

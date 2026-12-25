@@ -5,9 +5,14 @@ put() {
   P="$1"; F="$2"
   U=https://api.github.com/repos/rouhous/beehive/contents/$P
   SHA=$(curl -s -H "Authorization: Bearer $T" "$U" | jq -r '.sha // empty')
-  B=$(base64 -w0 "$F")
-  jq -n --arg m "status update" --arg c "$B" --arg s "$SHA" '{message:$m,content:$c,branch:"main"}+(if $s!="" then {sha:$s} else {} end)' > /tmp/body_$$.json
-  curl -s -X PUT -H "Authorization: Bearer $T" -d @/tmp/body_$$.json "$U" | jq -c '{ok:(.commit.sha!=null),msg:.message}'
+  python3 - "$F" "$SHA" > /tmp/body_$$.json <<'PYEOF'
+import base64,json,sys
+f,sha=sys.argv[1],sys.argv[2]
+d={'message':'status update','content':base64.b64encode(open(f,'rb').read()).decode(),'branch':'main'}
+if sha: d['sha']=sha
+print(json.dumps(d))
+PYEOF
+  curl -s -X PUT -H "Authorization: Bearer $T" -H "Content-Type: application/json" -d @/tmp/body_$$.json "$U" | jq -c '{ok:(.commit.sha!=null),msg:.message}'
   rm -f /tmp/body_$$.json
 }
 python3 - "$@" <<'PY'

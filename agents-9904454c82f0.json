@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T06:38:16+04:00",
+ "updated_at": "2026-12-25T07:10:36+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-25T02:28:21Z"
+   "changed_at": "2026-12-25T02:58:42Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -45,6 +45,15 @@
    "task": "—",
    "waiting_on": null,
    "changed_at": "2026-12-24T20:12:39Z"
+  },
+  {
+   "agent_id": "agent-01MANJ09AR52A1CMTXS47FXY21",
+   "name": "العلوم صف 6: الملف الشامل و الاختبارات",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-25T03:03:53Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -125,7 +134,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-25T03:06:45Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -155,15 +164,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MANGSSA0TSX3AZJAVGXHC9KD",
-   "name": "مراجعات العلوم صف 6",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-25T02:37:48Z"
-  },
-  {
    "agent_id": "agent-01MAMQQF0APS41SR5X16GB0WN9",
    "name": "مراجعة دفعة رياضيات ١٠ (yoyyarou)",
    "grade": null,
@@ -179,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-25T02:36:07Z"
+   "changed_at": "2026-12-25T03:05:08Z"
   },
   {
    "agent_id": "agent-01MAMQW236BV34QS1R2GSJSFQ9",

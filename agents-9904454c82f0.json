@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T14:50:11+04:00",
+ "updated_at": "2026-12-25T15:21:04+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-25T10:37:38Z"
+   "changed_at": "2026-12-25T11:04:46Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,16 @@
    "subject": null,
    "task": "يحوّل أوراق الوزارة لبقية مواد الصف 12 لأوراق تفاعلية على اختباراتي، مادة مادة على ترتيب جدول الاختبار.",
    "waiting_on": null,
-   "changed_at": "2026-12-25T10:44:26Z"
+   "changed_at": "2026-12-25T11:20:56Z"
+  },
+  {
+   "agent_id": "agent-01MAPEN8P1TXA4GXFS0A5V4ZM8",
+   "name": "أوراق 12 بقية المواد — وكيل جديد",
+   "grade": null,
+   "subject": null,
+   "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
+   "waiting_on": null,
+   "changed_at": "2026-12-25T11:19:40Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -53,7 +62,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T10:50:01Z"
+   "changed_at": "2026-12-25T11:20:30Z"
   },
   {
    "agent_id": "agent-01MANYD3PA87DTAX5WCTYP8ZRJ",
@@ -62,7 +71,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T10:49:55Z"
+   "changed_at": "2026-12-25T10:58:13Z"
   },
   {
    "agent_id": "agent-01MANYCHKSDR4CWGS5G3QTMS3M",
@@ -71,16 +80,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T10:48:49Z"
-  },
-  {
-   "agent_id": "agent-01MANYC35JBSJ494FANG2P0SVE",
-   "name": "الفيزياء صف ٩: مراجعة + اختبارات تجريبية",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-25T10:50:02Z"
+   "changed_at": "2026-12-25T10:59:21Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T10:47:51Z"
+   "changed_at": "2026-12-25T11:12:53Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -188,7 +188,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-25T10:47:29Z"
+   "changed_at": "2026-12-25T11:20:12Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T10:13:26+04:00",
+ "updated_at": "2026-12-25T10:44:12+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-25T06:00:55Z"
+   "changed_at": "2026-12-25T06:31:04Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يحوّل أوراق الوزارة لبقية مواد الصف 12 لأوراق تفاعلية على اختباراتي، مادة مادة على ترتيب جدول الاختبار.",
    "waiting_on": null,
-   "changed_at": "2026-12-25T05:01:06Z"
+   "changed_at": "2026-12-25T06:31:42Z"
   },
   {
    "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
@@ -53,7 +53,34 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T06:13:14Z"
+   "changed_at": "2026-12-25T06:40:01Z"
+  },
+  {
+   "agent_id": "agent-01MANYD3PA87DTAX5WCTYP8ZRJ",
+   "name": "العلوم صف ٧ ثم ٨: مراجعة + اختبارات تجريبية",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-25T06:43:36Z"
+  },
+  {
+   "agent_id": "agent-01MANYCHKSDR4CWGS5G3QTMS3M",
+   "name": "الفيزياء صف ١٠: مراجعة + اختبارات تجريبية",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-25T06:42:55Z"
+  },
+  {
+   "agent_id": "agent-01MANYC35JBSJ494FANG2P0SVE",
+   "name": "الفيزياء صف ٩: مراجعة + اختبارات تجريبية",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-25T06:43:42Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -155,31 +182,13 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MAMQQF0APS41SR5X16GB0WN9",
-   "name": "مراجعة دفعة رياضيات ١٠ (yoyyarou)",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-24T20:42:15Z"
-  },
-  {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
    "name": "مراقب قناة Slack",
    "grade": null,
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-25T06:03:09Z"
-  },
-  {
-   "agent_id": "agent-01MAMQW236BV34QS1R2GSJSFQ9",
-   "name": "مقارنة جيميناي مع تحاضير البنك (صف ١١)",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-24T20:19:23Z"
+   "changed_at": "2026-12-25T06:33:25Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

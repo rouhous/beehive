@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T17:23:59+04:00",
+ "updated_at": "2026-12-25T17:54:38+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-25T13:16:45Z"
+   "changed_at": "2026-12-25T13:49:41Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T13:22:42Z"
+   "changed_at": "2026-12-25T13:41:59Z"
   },
   {
    "agent_id": "agent-01MANYD3PA87DTAX5WCTYP8ZRJ",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T13:17:44Z"
+   "changed_at": "2026-12-25T13:54:30Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T13:13:23Z"
+   "changed_at": "2026-12-25T13:52:01Z"
   },
   {
    "agent_id": "agent-01MANYCHKSDR4CWGS5G3QTMS3M",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T13:23:54Z"
+   "changed_at": "2026-12-25T13:51:29Z"
   },
   {
    "agent_id": "agent-01MAPNVDWRJS5T4KBESST4ACC8",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T13:23:54Z"
+   "changed_at": "2026-12-25T13:54:23Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T13:11:48Z"
+   "changed_at": "2026-12-25T13:50:44Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -188,7 +188,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-25T13:17:11Z"
+   "changed_at": "2026-12-25T13:50:11Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

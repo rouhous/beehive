@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T22:31:25+04:00",
+ "updated_at": "2026-12-25T23:02:05+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-25T18:08:08Z"
+   "changed_at": "2026-12-25T18:38:26Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -36,15 +36,6 @@
    "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
    "waiting_on": null,
    "changed_at": "2026-12-25T03:14:57Z"
-  },
-  {
-   "agent_id": "agent-01MAMP6WFHPCPMP839290DRBJN",
-   "name": "استيراد التحاضير في الإضافة",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-24T20:12:39Z"
   },
   {
    "agent_id": "agent-01MANJ09AR52A1CMTXS47FXY21",
@@ -161,7 +152,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T18:25:43Z"
+   "changed_at": "2026-12-25T18:57:53Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -188,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-25T18:21:10Z"
+   "changed_at": "2026-12-25T18:46:14Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

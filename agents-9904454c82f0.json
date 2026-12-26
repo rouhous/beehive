@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T08:46:24+04:00",
+ "updated_at": "2026-12-26T09:17:28+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T04:44:38Z"
+   "changed_at": "2026-12-26T05:15:00Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T04:45:06Z"
+   "changed_at": "2026-12-26T05:16:14Z"
   },
   {
    "agent_id": "agent-01MAPNVDWRJS5T4KBESST4ACC8",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T04:46:08Z"
+   "changed_at": "2026-12-26T05:11:05Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T04:46:05Z"
+   "changed_at": "2026-12-26T05:13:29Z"
   },
   {
    "agent_id": "agent-01MAR6DB0VNW73K3V31H1X3R6C",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T04:42:12Z"
+   "changed_at": "2026-12-26T05:13:36Z"
   },
   {
    "agent_id": "agent-01MAR8F4N7R9HF4FE3AWA2Y558",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T04:11:16Z"
+   "changed_at": "2026-12-26T05:11:38Z"
   },
   {
    "agent_id": "agent-01MAR66PJMRM8TSCF63HCDA2K3",
@@ -188,7 +188,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T04:32:35Z"
+   "changed_at": "2026-12-26T05:17:13Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:58:09+04:00",
+ "updated_at": "2026-12-26T17:29:00+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T12:58:03Z"
+   "changed_at": "2026-12-26T13:28:54Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T12:45:52Z"
+   "changed_at": "2026-12-26T13:28:55Z"
   },
   {
    "agent_id": "agent-01MANJ09AR52A1CMTXS47FXY21",
@@ -92,6 +92,15 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MAS801AN6S8C41QCT7JNHMM6",
+   "name": "تقرير المنصات العمانية: PDF",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-26T13:26:37Z"
+  },
+  {
    "agent_id": "agent-01MARV634VQMNKZYKTHP2CW98Y",
    "name": "تقييم PaddleOCR على أوراق الوزارة",
    "grade": null,
@@ -125,7 +134,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T12:56:12Z"
+   "changed_at": "2026-12-26T13:26:07Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -152,7 +161,7 @@
    "subject": null,
    "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T12:55:33Z"
+   "changed_at": "2026-12-26T13:27:14Z"
   },
   {
    "agent_id": "agent-01MARFX1P6J8VXJ07S4GGCTRQF",
@@ -179,7 +188,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T12:47:35Z"
+   "changed_at": "2026-12-26T13:17:34Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

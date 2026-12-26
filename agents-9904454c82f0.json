@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T17:29:00+04:00",
+ "updated_at": "2026-12-26T17:59:40+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T13:28:54Z"
+   "changed_at": "2026-12-26T13:39:06Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T13:28:55Z"
+   "changed_at": "2026-12-26T13:59:03Z"
   },
   {
    "agent_id": "agent-01MANJ09AR52A1CMTXS47FXY21",
@@ -92,15 +92,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MAS801AN6S8C41QCT7JNHMM6",
-   "name": "تقرير المنصات العمانية: PDF",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-26T13:26:37Z"
-  },
-  {
    "agent_id": "agent-01MARV634VQMNKZYKTHP2CW98Y",
    "name": "تقييم PaddleOCR على أوراق الوزارة",
    "grade": null,
@@ -128,13 +119,22 @@
    "changed_at": "2026-12-26T09:36:46Z"
   },
   {
+   "agent_id": "agent-01MAS9ADHZA6TS3VXXNDF284XX",
+   "name": "خلاصة التقارير الثلاثة وخطة التطوير",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-26T13:45:31Z"
+  },
+  {
    "agent_id": "agent-01MAD21PND1B0HPFPXYH5B08MY",
    "name": "دعم جاهز لنور داخل الإضافة",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T13:26:07Z"
+   "changed_at": "2026-12-26T13:56:10Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T13:27:14Z"
+   "changed_at": "2026-12-26T13:59:06Z"
   },
   {
    "agent_id": "agent-01MARFX1P6J8VXJ07S4GGCTRQF",
@@ -173,22 +173,13 @@
    "changed_at": "2026-12-26T06:25:38Z"
   },
   {
-   "agent_id": "agent-01MAR69GYG8Y1J1J4MEDRACYX5",
-   "name": "فيزياء ٩: مقارنة الأربعة وتوحيدها",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-26T06:21:37Z"
-  },
-  {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
    "name": "مراقب قناة Slack",
    "grade": null,
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T13:17:34Z"
+   "changed_at": "2026-12-26T13:47:34Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

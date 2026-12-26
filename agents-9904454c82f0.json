@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T09:47:43+04:00",
+ "updated_at": "2026-12-26T10:18:34+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T05:45:16Z"
+   "changed_at": "2026-12-26T06:16:11Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -18,6 +18,15 @@
    "task": "—",
    "waiting_on": null,
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MAREQ6MZ7GC7CWB6E6VHJRFZ",
+   "name": "أغلفة وفهارس الملفات الشاملة",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-26T06:06:03Z"
   },
   {
    "agent_id": "agent-01MAPEN8P1TXA4GXFS0A5V4ZM8",
@@ -38,22 +47,13 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MANYD3PA87DTAX5WCTYP8ZRJ",
-   "name": "العلوم صف ٧ ثم ٨: مراجعة + اختبارات تجريبية",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-26T05:29:23Z"
-  },
-  {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
    "name": "العلوم صف ٨: مراجعة + اختبارات تجريبية",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T05:47:37Z"
+   "changed_at": "2026-12-26T05:54:00Z"
   },
   {
    "agent_id": "agent-01MANYCHKSDR4CWGS5G3QTMS3M",
@@ -62,16 +62,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T05:30:32Z"
-  },
-  {
-   "agent_id": "agent-01MAPNVDWRJS5T4KBESST4ACC8",
-   "name": "الفيزياء صف ٩: مراجعة + اختبارات تجريبية",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-26T05:34:58Z"
+   "changed_at": "2026-12-26T06:18:12Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -116,7 +107,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T05:46:08Z"
+   "changed_at": "2026-12-26T06:16:09Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -143,7 +134,7 @@
    "subject": null,
    "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T05:46:33Z"
+   "changed_at": "2026-12-26T06:18:24Z"
   },
   {
    "agent_id": "agent-01MAR6DB0VNW73K3V31H1X3R6C",
@@ -152,25 +143,16 @@
    "subject": null,
    "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T05:45:16Z"
+   "changed_at": "2026-12-26T06:16:36Z"
   },
   {
-   "agent_id": "agent-01MAR8F4N7R9HF4FE3AWA2Y558",
-   "name": "فيزياء ١٠ اختبار ٢: مراجعة الصور",
+   "agent_id": "agent-01MARFX1P6J8VXJ07S4GGCTRQF",
+   "name": "فيزياء ١١: مراجعة على نمط صف ١٠",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T05:11:38Z"
-  },
-  {
-   "agent_id": "agent-01MAR66PJMRM8TSCF63HCDA2K3",
-   "name": "فيزياء ١١: مقارنة مع الوزاري وتعديل",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-26T05:28:35Z"
+   "changed_at": "2026-12-26T06:18:27Z"
   },
   {
    "agent_id": "agent-01MAR69GYG8Y1J1J4MEDRACYX5",
@@ -179,7 +161,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T05:27:09Z"
+   "changed_at": "2026-12-26T06:18:26Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -188,7 +170,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T05:47:37Z"
+   "changed_at": "2026-12-26T06:17:38Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

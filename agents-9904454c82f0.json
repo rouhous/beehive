@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T21:04:05+04:00",
+ "updated_at": "2026-12-26T21:34:52+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T16:52:38Z"
+   "changed_at": "2026-12-26T17:22:57Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,16 +26,7 @@
    "subject": null,
    "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T17:03:56Z"
-  },
-  {
-   "agent_id": "agent-01MANJ09AR52A1CMTXS47FXY21",
-   "name": "العلوم صف 6: الملف الشامل و الاختبارات",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-26T15:14:19Z"
+   "changed_at": "2026-12-26T17:34:47Z"
   },
   {
    "agent_id": "agent-01MASE92FS669B1DKXPCKKGF85",
@@ -43,7 +34,7 @@
    "grade": null,
    "subject": null,
    "task": "—",
-   "waiting_on": null,
+   "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-26T16:20:59Z"
   },
   {
@@ -125,7 +116,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T16:56:05Z"
+   "changed_at": "2026-12-26T17:31:10Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -152,16 +143,7 @@
    "subject": null,
    "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T17:02:35Z"
-  },
-  {
-   "agent_id": "agent-01MARFX1P6J8VXJ07S4GGCTRQF",
-   "name": "فيزياء ١١: مراجعة على نمط صف ١٠",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-26T16:37:16Z"
+   "changed_at": "2026-12-26T17:34:08Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -170,7 +152,25 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T17:02:37Z"
+   "changed_at": "2026-12-26T17:32:37Z"
+  },
+  {
+   "agent_id": "agent-01MASNDYKV912W206Q9HR6S0KK",
+   "name": "مكتبة المراجعات — الفصل الثاني",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-26T17:23:16Z"
+  },
+  {
+   "agent_id": "agent-01MASP0XV4ZK46J2XBM1P794PT",
+   "name": "نقل صف ١٢ فصل ١",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-26T17:34:46Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

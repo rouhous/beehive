@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:27:22+04:00",
+ "updated_at": "2026-12-26T16:58:09+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T12:27:10Z"
+   "changed_at": "2026-12-26T12:58:03Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T12:18:26Z"
+   "changed_at": "2026-12-26T12:45:52Z"
   },
   {
    "agent_id": "agent-01MANJ09AR52A1CMTXS47FXY21",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T12:27:14Z"
+   "changed_at": "2026-12-26T12:54:49Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T12:26:05Z"
+   "changed_at": "2026-12-26T12:56:12Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -146,22 +146,13 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MAR6DABC68XRDRADZPHS8WRM",
-   "name": "فحص رسائل Pachat (1)",
-   "grade": null,
-   "subject": null,
-   "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
-   "waiting_on": null,
-   "changed_at": "2026-12-26T12:27:05Z"
-  },
-  {
    "agent_id": "agent-01MAR6DB0VNW73K3V31H1X3R6C",
    "name": "فحص رسائل Pachat (2)",
    "grade": null,
    "subject": null,
    "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T12:23:59Z"
+   "changed_at": "2026-12-26T12:55:33Z"
   },
   {
    "agent_id": "agent-01MARFX1P6J8VXJ07S4GGCTRQF",
@@ -188,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T12:17:38Z"
+   "changed_at": "2026-12-26T12:47:35Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

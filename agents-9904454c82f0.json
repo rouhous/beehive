@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T20:33:23+04:00",
+ "updated_at": "2026-12-26T21:04:05+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T16:22:28Z"
+   "changed_at": "2026-12-26T16:52:38Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T16:32:20Z"
+   "changed_at": "2026-12-26T17:03:56Z"
   },
   {
    "agent_id": "agent-01MANJ09AR52A1CMTXS47FXY21",
@@ -97,8 +97,8 @@
    "grade": null,
    "subject": null,
    "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-26T16:32:51Z"
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-26T16:52:23Z"
   },
   {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T16:31:06Z"
+   "changed_at": "2026-12-26T16:56:05Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T16:31:09Z"
+   "changed_at": "2026-12-26T17:02:35Z"
   },
   {
    "agent_id": "agent-01MARFX1P6J8VXJ07S4GGCTRQF",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T16:33:14Z"
+   "changed_at": "2026-12-26T16:37:16Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T16:32:36Z"
+   "changed_at": "2026-12-26T17:02:37Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T06:43:20+04:00",
+ "updated_at": "2026-12-26T07:44:57+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T02:43:15Z"
+   "changed_at": "2026-12-26T03:44:00Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -29,15 +29,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
-   "name": "أوراق الصف 6: عربي وإسلامية تفاعلية",
-   "grade": null,
-   "subject": null,
-   "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
-   "waiting_on": null,
-   "changed_at": "2026-12-25T21:32:23Z"
-  },
-  {
    "agent_id": "agent-01MANJ09AR52A1CMTXS47FXY21",
    "name": "العلوم صف 6: الملف الشامل و الاختبارات",
    "grade": null,
@@ -53,7 +44,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T20:21:46Z"
+   "changed_at": "2026-12-26T03:20:21Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -71,7 +62,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T20:46:48Z"
+   "changed_at": "2026-12-26T03:43:17Z"
   },
   {
    "agent_id": "agent-01MAPNVDWRJS5T4KBESST4ACC8",
@@ -80,7 +71,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-25T20:46:15Z"
+   "changed_at": "2026-12-26T03:26:56Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -125,7 +116,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-26T03:41:05Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -146,13 +137,49 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MAR6DABC68XRDRADZPHS8WRM",
+   "name": "فحص رسائل Pachat (1)",
+   "grade": null,
+   "subject": null,
+   "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
+   "waiting_on": null,
+   "changed_at": "2026-12-26T03:40:13Z"
+  },
+  {
+   "agent_id": "agent-01MAR6DB0VNW73K3V31H1X3R6C",
+   "name": "فحص رسائل Pachat (2)",
+   "grade": null,
+   "subject": null,
+   "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
+   "waiting_on": null,
+   "changed_at": "2026-12-26T03:44:43Z"
+  },
+  {
+   "agent_id": "agent-01MAR66PJMRM8TSCF63HCDA2K3",
+   "name": "فيزياء ١١: مقارنة مع الوزاري وتعديل",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-26T03:39:15Z"
+  },
+  {
+   "agent_id": "agent-01MAR69GYG8Y1J1J4MEDRACYX5",
+   "name": "فيزياء ٩: مقارنة الأربعة وتوحيدها",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-26T03:30:16Z"
+  },
+  {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
    "name": "مراقب قناة Slack",
    "grade": null,
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T02:32:36Z"
+   "changed_at": "2026-12-26T03:32:37Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",
@@ -162,6 +189,15 @@
    "task": "يكمل خطة التسويق والأسعار لجاهز لِنور.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MAR4MVFKX4E5EQDTSZ2Z09QN",
+   "name": "ويدجت جاهز للدفتر: مزامنة الجدول",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-26T03:15:04Z"
   }
  ]
 }

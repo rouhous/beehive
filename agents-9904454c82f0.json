@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T22:05:42+04:00",
+ "updated_at": "2026-12-26T22:36:30+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T17:22:57Z"
+   "changed_at": "2026-12-26T18:25:22Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T18:05:37Z"
+   "changed_at": "2026-12-26T18:15:04Z"
   },
   {
    "agent_id": "agent-01MASE92FS669B1DKXPCKKGF85",
@@ -92,6 +92,15 @@
    "changed_at": "2026-12-26T16:52:23Z"
   },
   {
+   "agent_id": "agent-01MASRGDHZK8E11GBS5TD0S5WC",
+   "name": "جرد الدروس التفاعلية",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-26T18:09:58Z"
+  },
+  {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
    "name": "جسر التميز ص1 ث1",
    "grade": null,
@@ -110,13 +119,31 @@
    "changed_at": "2026-12-26T09:36:46Z"
   },
   {
-   "agent_id": "agent-01MAD21PND1B0HPFPXYH5B08MY",
-   "name": "دعم جاهز لنور داخل الإضافة",
+   "agent_id": "agent-01MASSGQFTV8Q8GRDWMAJF4FFE",
+   "name": "درايف: الصف الخامس (نموذج التسمية)",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T17:56:06Z"
+   "changed_at": "2026-12-26T18:36:07Z"
+  },
+  {
+   "agent_id": "agent-01MASSH59NP5ZJETF05FNMGFEY",
+   "name": "درايف: جرد 6 و 7",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-26T18:34:29Z"
+  },
+  {
+   "agent_id": "agent-01MASSH6D2QBBPZ11DDTWA6079",
+   "name": "درايف: جرد 8 و 9",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-26T18:36:18Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -137,22 +164,13 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MAR6DB0VNW73K3V31H1X3R6C",
-   "name": "فحص رسائل Pachat (2)",
-   "grade": null,
-   "subject": null,
-   "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
-   "waiting_on": null,
-   "changed_at": "2026-12-26T18:05:38Z"
-  },
-  {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
    "name": "مراقب قناة Slack",
    "grade": null,
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T18:02:37Z"
+   "changed_at": "2026-12-26T18:32:39Z"
   },
   {
    "agent_id": "agent-01MASNDYKV912W206Q9HR6S0KK",
@@ -170,7 +188,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T18:04:16Z"
+   "changed_at": "2026-12-26T18:35:58Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

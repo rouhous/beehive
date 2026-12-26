@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T22:36:30+04:00",
+ "updated_at": "2026-12-26T23:07:15+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T18:25:22Z"
+   "changed_at": "2026-12-26T18:53:57Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -92,15 +92,6 @@
    "changed_at": "2026-12-26T16:52:23Z"
   },
   {
-   "agent_id": "agent-01MASRGDHZK8E11GBS5TD0S5WC",
-   "name": "جرد الدروس التفاعلية",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-26T18:09:58Z"
-  },
-  {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
    "name": "جسر التميز ص1 ث1",
    "grade": null,
@@ -119,13 +110,13 @@
    "changed_at": "2026-12-26T09:36:46Z"
   },
   {
-   "agent_id": "agent-01MASSGQFTV8Q8GRDWMAJF4FFE",
-   "name": "درايف: الصف الخامس (نموذج التسمية)",
+   "agent_id": "agent-01MASTN51SPB5Y21A19XACTZK7",
+   "name": "درايف: جرد 11",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T18:36:07Z"
+   "changed_at": "2026-12-26T19:07:09Z"
   },
   {
    "agent_id": "agent-01MASSH59NP5ZJETF05FNMGFEY",
@@ -134,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T18:34:29Z"
+   "changed_at": "2026-12-26T19:06:11Z"
   },
   {
    "agent_id": "agent-01MASSH6D2QBBPZ11DDTWA6079",
@@ -143,7 +134,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T18:36:18Z"
+   "changed_at": "2026-12-26T18:51:47Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -170,7 +161,16 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T18:32:39Z"
+   "changed_at": "2026-12-26T19:02:36Z"
+  },
+  {
+   "agent_id": "agent-01MASTXQ349AEF0ZTD74MWTZV9",
+   "name": "مشاركة مجلد منصات مع Yoyyarou",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-26T19:04:32Z"
   },
   {
    "agent_id": "agent-01MASNDYKV912W206Q9HR6S0KK",
@@ -188,7 +188,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T18:35:58Z"
+   "changed_at": "2026-12-26T19:07:08Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

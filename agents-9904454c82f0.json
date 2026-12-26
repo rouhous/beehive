@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T23:07:15+04:00",
+ "updated_at": "2026-12-26T23:38:02+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T18:53:57Z"
+   "changed_at": "2026-12-26T19:24:00Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -110,24 +110,6 @@
    "changed_at": "2026-12-26T09:36:46Z"
   },
   {
-   "agent_id": "agent-01MASTN51SPB5Y21A19XACTZK7",
-   "name": "درايف: جرد 11",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-26T19:07:09Z"
-  },
-  {
-   "agent_id": "agent-01MASSH59NP5ZJETF05FNMGFEY",
-   "name": "درايف: جرد 6 و 7",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-26T19:06:11Z"
-  },
-  {
    "agent_id": "agent-01MASSH6D2QBBPZ11DDTWA6079",
    "name": "درايف: جرد 8 و 9",
    "grade": null,
@@ -161,7 +143,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T19:02:36Z"
+   "changed_at": "2026-12-26T19:32:38Z"
   },
   {
    "agent_id": "agent-01MASTXQ349AEF0ZTD74MWTZV9",
@@ -188,7 +170,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T19:07:08Z"
+   "changed_at": "2026-12-26T19:36:54Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T09:17:28+04:00",
+ "updated_at": "2026-12-26T09:47:43+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T05:15:00Z"
+   "changed_at": "2026-12-26T05:45:16Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -44,7 +44,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T03:20:21Z"
+   "changed_at": "2026-12-26T05:29:23Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T01:43:19Z"
+   "changed_at": "2026-12-26T05:47:37Z"
   },
   {
    "agent_id": "agent-01MANYCHKSDR4CWGS5G3QTMS3M",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T05:16:14Z"
+   "changed_at": "2026-12-26T05:30:32Z"
   },
   {
    "agent_id": "agent-01MAPNVDWRJS5T4KBESST4ACC8",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T03:47:46Z"
+   "changed_at": "2026-12-26T05:34:58Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T05:11:05Z"
+   "changed_at": "2026-12-26T05:46:08Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T05:13:29Z"
+   "changed_at": "2026-12-26T05:46:33Z"
   },
   {
    "agent_id": "agent-01MAR6DB0VNW73K3V31H1X3R6C",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T05:13:36Z"
+   "changed_at": "2026-12-26T05:45:16Z"
   },
   {
    "agent_id": "agent-01MAR8F4N7R9HF4FE3AWA2Y558",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T03:48:18Z"
+   "changed_at": "2026-12-26T05:28:35Z"
   },
   {
    "agent_id": "agent-01MAR69GYG8Y1J1J4MEDRACYX5",
@@ -179,7 +179,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T04:00:45Z"
+   "changed_at": "2026-12-26T05:27:09Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -188,7 +188,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T05:17:13Z"
+   "changed_at": "2026-12-26T05:47:37Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

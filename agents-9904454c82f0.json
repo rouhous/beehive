@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T19:01:10+04:00",
+ "updated_at": "2026-12-26T19:31:50+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T14:59:31Z"
+   "changed_at": "2026-12-26T15:31:42Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -20,22 +20,13 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MAREQ6MZ7GC7CWB6E6VHJRFZ",
-   "name": "أغلفة وفهارس الملفات الشاملة",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-26T09:36:04Z"
-  },
-  {
    "agent_id": "agent-01MAPEN8P1TXA4GXFS0A5V4ZM8",
    "name": "أوراق 12 بقية المواد — وكيل جديد",
    "grade": null,
    "subject": null,
    "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T14:59:34Z"
+   "changed_at": "2026-12-26T15:31:09Z"
   },
   {
    "agent_id": "agent-01MANJ09AR52A1CMTXS47FXY21",
@@ -43,8 +34,17 @@
    "grade": null,
    "subject": null,
    "task": "—",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-26T15:14:19Z"
+  },
+  {
+   "agent_id": "agent-01MASE92FS669B1DKXPCKKGF85",
+   "name": "العلوم صف ٥: الملف الشامل و الاختبارات",
+   "grade": null,
+   "subject": null,
+   "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T10:16:53Z"
+   "changed_at": "2026-12-26T15:31:45Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T10:14:35Z"
+   "changed_at": "2026-12-26T15:20:02Z"
   },
   {
    "agent_id": "agent-01MANYCHKSDR4CWGS5G3QTMS3M",
@@ -92,15 +92,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MARV634VQMNKZYKTHP2CW98Y",
-   "name": "تقييم PaddleOCR على أوراق الوزارة",
-   "grade": null,
-   "subject": null,
-   "task": "يقيس واش PaddleOCR يعطي نص عربي و صيغ رياضية أدق من مسارنا الحالي، و إلا ما يستحقش نبدلو طريقة الخدمة.",
-   "waiting_on": null,
-   "changed_at": "2026-12-26T11:56:07Z"
-  },
-  {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
    "name": "جسر التميز ص1 ث1",
    "grade": null,
@@ -119,22 +110,13 @@
    "changed_at": "2026-12-26T09:36:46Z"
   },
   {
-   "agent_id": "agent-01MAS9ADHZA6TS3VXXNDF284XX",
-   "name": "خلاصة التقارير الثلاثة وخطة التطوير",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-26T13:45:31Z"
-  },
-  {
    "agent_id": "agent-01MAD21PND1B0HPFPXYH5B08MY",
    "name": "دعم جاهز لنور داخل الإضافة",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T14:51:05Z"
+   "changed_at": "2026-12-26T15:21:10Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -161,7 +143,7 @@
    "subject": null,
    "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T14:56:34Z"
+   "changed_at": "2026-12-26T15:28:03Z"
   },
   {
    "agent_id": "agent-01MARFX1P6J8VXJ07S4GGCTRQF",
@@ -179,7 +161,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T14:47:36Z"
+   "changed_at": "2026-12-26T15:17:35Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T21:34:52+04:00",
+ "updated_at": "2026-12-26T22:05:42+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T17:34:47Z"
+   "changed_at": "2026-12-26T18:05:37Z"
   },
   {
    "agent_id": "agent-01MASE92FS669B1DKXPCKKGF85",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T17:31:10Z"
+   "changed_at": "2026-12-26T17:56:06Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T17:34:08Z"
+   "changed_at": "2026-12-26T18:05:38Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T17:32:37Z"
+   "changed_at": "2026-12-26T18:02:37Z"
   },
   {
    "agent_id": "agent-01MASNDYKV912W206Q9HR6S0KK",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T17:34:46Z"
+   "changed_at": "2026-12-26T18:04:16Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

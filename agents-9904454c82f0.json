@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T13:23:02+04:00",
+ "updated_at": "2026-12-26T13:54:01+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T09:22:30Z"
+   "changed_at": "2026-12-26T09:53:04Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T06:22:28Z"
+   "changed_at": "2026-12-26T09:36:04Z"
   },
   {
    "agent_id": "agent-01MAPEN8P1TXA4GXFS0A5V4ZM8",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T09:22:32Z"
+   "changed_at": "2026-12-26T09:53:51Z"
   },
   {
    "agent_id": "agent-01MANJ09AR52A1CMTXS47FXY21",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-26T09:39:54Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -81,6 +81,15 @@
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MARV634VQMNKZYKTHP2CW98Y",
+   "name": "تقييم PaddleOCR على أوراق الوزارة",
+   "grade": null,
+   "subject": null,
+   "task": "يقيس واش PaddleOCR يعطي نص عربي و صيغ رياضية أدق من مسارنا الحالي، و إلا ما يستحقش نبدلو طريقة الخدمة.",
+   "waiting_on": null,
+   "changed_at": "2026-12-26T09:50:35Z"
   },
   {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
@@ -98,7 +107,7 @@
    "subject": null,
    "task": "يجهّز منشورات وبوسترات للترويج للموقع والتطبيقات بروابط تنزيل مباشرة.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-26T09:36:46Z"
   },
   {
    "agent_id": "agent-01MAD21PND1B0HPFPXYH5B08MY",
@@ -107,7 +116,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T09:16:12Z"
+   "changed_at": "2026-12-26T09:46:09Z"
   },
   {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
@@ -134,7 +143,7 @@
    "subject": null,
    "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T09:15:44Z"
+   "changed_at": "2026-12-26T09:53:06Z"
   },
   {
    "agent_id": "agent-01MAR6DB0VNW73K3V31H1X3R6C",
@@ -143,7 +152,7 @@
    "subject": null,
    "task": "يفحص رسائل Pachat الجديدة كل مرة و يبلّغك باللي فيه جديد.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T09:20:21Z"
+   "changed_at": "2026-12-26T09:52:18Z"
   },
   {
    "agent_id": "agent-01MARFX1P6J8VXJ07S4GGCTRQF",
@@ -170,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T09:17:39Z"
+   "changed_at": "2026-12-26T09:47:36Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",
@@ -188,7 +197,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-26T03:15:04Z"
+   "changed_at": "2026-12-26T09:42:30Z"
   }
  ]
 }

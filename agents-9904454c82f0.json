@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T23:38:02+04:00",
+ "updated_at": "2026-12-27T00:08:39+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T19:36:54Z"
+   "changed_at": "2026-12-26T20:08:16Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

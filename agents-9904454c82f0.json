@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T03:13:13+04:00",
+ "updated_at": "2026-12-27T03:43:51+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-26T22:56:18Z"
+   "changed_at": "2026-12-26T23:26:34Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -155,13 +155,13 @@
    "changed_at": "2026-12-26T17:23:16Z"
   },
   {
-   "agent_id": "agent-01MAT1XJ1M5WG9Q9GCWQGRV3DF",
-   "name": "نقل صف ١١ فصل ١",
+   "agent_id": "agent-01MATB22JK2P19T091E8YE7E7Q",
+   "name": "نقل صف ٩ فصل ١",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T23:13:08Z"
+   "changed_at": "2026-12-26T23:43:19Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

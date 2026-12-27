@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T12:26:34+04:00",
+ "updated_at": "2026-12-27T12:57:23+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T08:02:01Z"
+   "changed_at": "2026-12-27T08:32:15Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-27T08:38:27Z"
   },
   {
    "agent_id": "agent-01MAPEN8P1TXA4GXFS0A5V4ZM8",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T07:08:44Z"
+   "changed_at": "2026-12-27T08:50:10Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -110,6 +110,24 @@
    "changed_at": "2026-12-26T09:36:46Z"
   },
   {
+   "agent_id": "agent-01MAVAERSECB7FPFK88HEPY4GQ",
+   "name": "حزمة صف ١١ اجتماعيات",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-27T08:56:08Z"
+  },
+  {
+   "agent_id": "agent-01MAVAESF623QT3HWW0TK2NARY",
+   "name": "حزمة صف ١١ تقنية معلومات",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-27T08:48:14Z"
+  },
+  {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
    "name": "دفتر المدرسة: إصلاح الأعطال",
    "grade": null,
@@ -134,7 +152,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-27T08:17:37Z"
+   "changed_at": "2026-12-27T08:47:36Z"
   },
   {
    "agent_id": "agent-01MASTXQ349AEF0ZTD74MWTZV9",
@@ -155,13 +173,22 @@
    "changed_at": "2026-12-26T17:23:16Z"
   },
   {
+   "agent_id": "agent-01MAVAB6G4347C4Q3BVQM1PD69",
+   "name": "مواد امتحان الغد ٩ ١٠ ١١",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-27T08:38:58Z"
+  },
+  {
    "agent_id": "agent-01MAV7H1K393YZF4SDXC7FMK97",
    "name": "نقل صف ٦ فصل ١",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T08:26:18Z"
+   "changed_at": "2026-12-27T08:56:10Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

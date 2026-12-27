@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T05:46:58+04:00",
+ "updated_at": "2026-12-27T06:17:36+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T01:27:47Z"
+   "changed_at": "2026-12-27T01:58:08Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-26T19:32:38Z"
+   "changed_at": "2026-12-27T02:17:27Z"
   },
   {
    "agent_id": "agent-01MASTXQ349AEF0ZTD74MWTZV9",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T19:04:32Z"
+   "changed_at": "2026-12-27T02:17:32Z"
   },
   {
    "agent_id": "agent-01MASNDYKV912W206Q9HR6S0KK",
@@ -155,13 +155,13 @@
    "changed_at": "2026-12-26T17:23:16Z"
   },
   {
-   "agent_id": "agent-01MATB22JK2P19T091E8YE7E7Q",
-   "name": "نقل صف ٩ فصل ١",
+   "agent_id": "agent-01MATJZR9TFV99DA391YN3DD9N",
+   "name": "نقل صف ٨ فصل ١",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T01:46:45Z"
+   "changed_at": "2026-12-27T02:16:26Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",
@@ -171,6 +171,15 @@
    "task": "يكمل خطة التسويق والأسعار لجاهز لِنور.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MATKKVTK1D4547HFSPD8V83G",
+   "name": "ويدجت جاهز للدفتر: مزامنة الجدول",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-27T02:13:05Z"
   },
   {
    "agent_id": "agent-01MAR4MVFKX4E5EQDTSZ2Z09QN",

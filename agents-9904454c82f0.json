@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T23:12:19+04:00",
+ "updated_at": "2026-12-27T23:43:02+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T19:09:02Z"
+   "changed_at": "2026-12-27T19:39:25Z"
   },
   {
    "agent_id": "agent-01MAPEN8P1TXA4GXFS0A5V4ZM8",
@@ -17,16 +17,7 @@
    "subject": null,
    "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T19:11:53Z"
-  },
-  {
-   "agent_id": "agent-01MAWDZ2V0GPAS8VP6Y2RKB89N",
-   "name": "اختبار عزل بيانات المعلمين على الخادم",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-27T19:12:12Z"
+   "changed_at": "2026-12-27T19:42:57Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -53,7 +44,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T19:12:10Z"
+   "changed_at": "2026-12-27T19:13:38Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -152,7 +143,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-27T19:05:39Z"
+   "changed_at": "2026-12-27T19:34:41Z"
   },
   {
    "agent_id": "agent-01MAVJ9Y638AK9MNBVJ5RMQM1Q",
@@ -170,7 +161,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T19:10:59Z"
+   "changed_at": "2026-12-27T19:42:31Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

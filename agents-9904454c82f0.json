@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T17:03:20+04:00",
+ "updated_at": "2026-12-27T17:34:03+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T12:35:33Z"
+   "changed_at": "2026-12-27T13:05:21Z"
   },
   {
    "agent_id": "agent-01MAPEN8P1TXA4GXFS0A5V4ZM8",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T12:52:44Z"
+   "changed_at": "2026-12-27T13:33:58Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T13:03:11Z"
+   "changed_at": "2026-12-27T13:33:58Z"
   },
   {
    "agent_id": "agent-01MASHQPYCQ5HH05X8562TYCB8",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-27T12:48:46Z"
+   "changed_at": "2026-12-27T13:20:38Z"
   },
   {
    "agent_id": "agent-01MASTXQ349AEF0ZTD74MWTZV9",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T13:03:05Z"
+   "changed_at": "2026-12-27T13:11:53Z"
   },
   {
    "agent_id": "agent-01MASNDYKV912W206Q9HR6S0KK",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T13:02:09Z"
+   "changed_at": "2026-12-27T13:33:57Z"
   },
   {
    "agent_id": "agent-01MAVJ9XDM2XDQRWPA32ECARW3",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T13:02:46Z"
+   "changed_at": "2026-12-27T13:33:41Z"
   },
   {
    "agent_id": "agent-01MAV7H1K393YZF4SDXC7FMK97",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T13:03:01Z"
+   "changed_at": "2026-12-27T13:33:46Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

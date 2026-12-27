@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T21:40:07+04:00",
+ "updated_at": "2026-12-27T22:10:58+04:00",
  "agents": [
   {
    "agent_id": "agent-01MAW8R2C0JV9PYSQ407F4EK3Y",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T17:39:54Z"
+   "changed_at": "2026-12-27T17:44:53Z"
   },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T17:38:17Z"
+   "changed_at": "2026-12-27T18:08:26Z"
   },
   {
    "agent_id": "agent-01MAPEN8P1TXA4GXFS0A5V4ZM8",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T17:37:57Z"
+   "changed_at": "2026-12-27T18:10:48Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T05:29:26Z"
+   "changed_at": "2026-12-27T18:07:59Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -80,7 +80,16 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T17:39:59Z"
+   "changed_at": "2026-12-27T17:49:08Z"
+  },
+  {
+   "agent_id": "agent-01MAW9J2GA6GVFQ8RFRF9MFS4S",
+   "name": "جاهز: صف ٥ إنجليزي",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-27T18:08:38Z"
   },
   {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
@@ -107,7 +116,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-27T18:08:12Z"
   },
   {
    "agent_id": "agent-01MAMJP3PMBBBJW8EKDEVNZ5WZ",
@@ -134,16 +143,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-27T17:35:38Z"
-  },
-  {
-   "agent_id": "agent-01MASTXQ349AEF0ZTD74MWTZV9",
-   "name": "مشاركة مجلد منصات مع Yoyyarou",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-27T13:11:53Z"
+   "changed_at": "2026-12-27T18:03:41Z"
   },
   {
    "agent_id": "agent-01MAW0DTFGFQYQ6VTGVMHVR96A",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T17:40:01Z"
+   "changed_at": "2026-12-27T18:10:41Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

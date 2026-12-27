@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T10:54:20+04:00",
+ "updated_at": "2026-12-27T11:25:04+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T06:31:01Z"
+   "changed_at": "2026-12-27T07:01:16Z"
   },
   {
    "agent_id": "agent-01M9ZB080VHQGQ9J1S4J8G75A7",
@@ -44,7 +44,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T15:20:02Z"
+   "changed_at": "2026-12-27T07:08:46Z"
   },
   {
    "agent_id": "agent-01MANYCHKSDR4CWGS5G3QTMS3M",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-26T06:18:12Z"
+   "changed_at": "2026-12-27T07:08:44Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-27T06:50:35Z"
+   "changed_at": "2026-12-27T07:20:37Z"
   },
   {
    "agent_id": "agent-01MASTXQ349AEF0ZTD74MWTZV9",
@@ -155,13 +155,13 @@
    "changed_at": "2026-12-26T17:23:16Z"
   },
   {
-   "agent_id": "agent-01MATX0PDG4PHVXNDXTR1DQYZK",
-   "name": "نقل صف ٧ فصل ١",
+   "agent_id": "agent-01MAV51F3H249E14ZCZZ4ZMTYN",
+   "name": "نقل صف ١٠ فصل ١",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T06:54:14Z"
+   "changed_at": "2026-12-27T07:24:20Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

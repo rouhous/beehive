@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T19:37:10+04:00",
+ "updated_at": "2026-12-27T20:07:55+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T15:36:50Z"
+   "changed_at": "2026-12-27T16:07:18Z"
   },
   {
    "agent_id": "agent-01MAPEN8P1TXA4GXFS0A5V4ZM8",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T15:27:33Z"
+   "changed_at": "2026-12-27T16:02:36Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T15:36:55Z"
+   "changed_at": "2026-12-27T15:39:51Z"
   },
   {
    "agent_id": "agent-01MANYCHKSDR4CWGS5G3QTMS3M",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T15:36:13Z"
+   "changed_at": "2026-12-27T16:07:46Z"
   },
   {
    "agent_id": "agent-01MASHQPYCQ5HH05X8562TYCB8",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-27T15:34:37Z"
+   "changed_at": "2026-12-27T16:03:39Z"
   },
   {
    "agent_id": "agent-01MASTXQ349AEF0ZTD74MWTZV9",
@@ -161,16 +161,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T14:23:15Z"
-  },
-  {
-   "agent_id": "agent-01MAVJ9XDM2XDQRWPA32ECARW3",
-   "name": "نقل صف ٥ فصل ١ — رياضيات وعلوم",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-27T15:35:48Z"
+   "changed_at": "2026-12-27T15:55:21Z"
   },
   {
    "agent_id": "agent-01MAV7H1K393YZF4SDXC7FMK97",

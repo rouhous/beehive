@@ -1,15 +1,6 @@
 {
- "updated_at": "2026-12-27T22:41:38+04:00",
+ "updated_at": "2026-12-27T23:12:19+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01MAW8R2C0JV9PYSQ407F4EK3Y",
-   "name": "GitHub Actions: الاستهلاك والحد",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-27T17:44:53Z"
-  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -17,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T18:38:40Z"
+   "changed_at": "2026-12-27T19:09:02Z"
   },
   {
    "agent_id": "agent-01MAPEN8P1TXA4GXFS0A5V4ZM8",
@@ -26,7 +17,16 @@
    "subject": null,
    "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T18:41:21Z"
+   "changed_at": "2026-12-27T19:11:53Z"
+  },
+  {
+   "agent_id": "agent-01MAWDZ2V0GPAS8VP6Y2RKB89N",
+   "name": "اختبار عزل بيانات المعلمين على الخادم",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-27T19:12:12Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T18:19:32Z"
+   "changed_at": "2026-12-27T19:12:10Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -72,6 +72,24 @@
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MAWDJN7J6HY6Q20CW636RT7J",
+   "name": "تجهيز الإضافة لضمها في التطبيق",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-27T19:07:51Z"
+  },
+  {
+   "agent_id": "agent-01MAWDWDD226R21NZPT26TQ1T0",
+   "name": "تحقق زر واتساب الأعمال في النسخ المنشورة",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-27T19:02:11Z"
   },
   {
    "agent_id": "agent-01MAVM0H41DPF09X6WQTN39P9J",
@@ -116,7 +134,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T18:38:05Z"
+   "changed_at": "2026-12-27T18:53:16Z"
   },
   {
    "agent_id": "agent-01MAMJP3PMBBBJW8EKDEVNZ5WZ",
@@ -128,31 +146,13 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MAW820CASJBAMXX0805GQHK6",
-   "name": "فحص تطبيق أبو العريف",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-27T17:17:46Z"
-  },
-  {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
    "name": "مراقب قناة Slack",
    "grade": null,
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-27T18:33:39Z"
-  },
-  {
-   "agent_id": "agent-01MAW0DTFGFQYQ6VTGVMHVR96A",
-   "name": "مقارنة مكتبة Yoyyarou بمكتبتنا",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-27T15:13:38Z"
+   "changed_at": "2026-12-27T19:05:39Z"
   },
   {
    "agent_id": "agent-01MAVJ9Y638AK9MNBVJ5RMQM1Q",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T18:40:21Z"
+   "changed_at": "2026-12-27T19:10:59Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

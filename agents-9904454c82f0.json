@@ -1,6 +1,15 @@
 {
- "updated_at": "2026-12-27T21:09:21+04:00",
+ "updated_at": "2026-12-27T21:40:07+04:00",
  "agents": [
+  {
+   "agent_id": "agent-01MAW8R2C0JV9PYSQ407F4EK3Y",
+   "name": "GitHub Actions: الاستهلاك والحد",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-27T17:39:54Z"
+  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -8,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T17:07:48Z"
+   "changed_at": "2026-12-27T17:38:17Z"
   },
   {
    "agent_id": "agent-01MAPEN8P1TXA4GXFS0A5V4ZM8",
@@ -17,7 +26,7 @@
    "subject": null,
    "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T17:06:16Z"
+   "changed_at": "2026-12-27T17:37:57Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -71,7 +80,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T17:08:40Z"
+   "changed_at": "2026-12-27T17:39:59Z"
   },
   {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
@@ -110,13 +119,22 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MAW820CASJBAMXX0805GQHK6",
+   "name": "فحص تطبيق أبو العريف",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-27T17:17:46Z"
+  },
+  {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
    "name": "مراقب قناة Slack",
    "grade": null,
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-27T17:03:43Z"
+   "changed_at": "2026-12-27T17:35:38Z"
   },
   {
    "agent_id": "agent-01MASTXQ349AEF0ZTD74MWTZV9",
@@ -152,7 +170,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-27T17:09:09Z"
+   "changed_at": "2026-12-27T17:40:01Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

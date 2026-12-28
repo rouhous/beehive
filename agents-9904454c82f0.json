@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T21:14:30+04:00",
+ "updated_at": "2026-12-28T21:45:11+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-28T16:52:28Z"
+   "changed_at": "2026-12-28T17:22:50Z"
   },
   {
    "agent_id": "agent-01MAXD54J2BC788NAM9DF5TGWZ",
@@ -80,20 +80,11 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-28T17:14:02Z"
+   "changed_at": "2026-12-28T17:43:23Z"
   },
   {
    "agent_id": "agent-01MAVM0H41DPF09X6WQTN39P9J",
    "name": "تدقيق أوراق صف ١٢ — بقية المواد",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MAW9J2GA6GVFQ8RFRF9MFS4S",
-   "name": "جاهز: صف ٥ إنجليزي",
    "grade": null,
    "subject": null,
    "task": "—",
@@ -188,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-28T17:04:44Z"
+   "changed_at": "2026-12-28T17:34:43Z"
   },
   {
    "agent_id": "agent-01MAY9BK89ZHTQB0T33QR9Z2C1",

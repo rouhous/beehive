@@ -1,15 +1,6 @@
 {
- "updated_at": "2026-12-28T17:39:11+04:00",
+ "updated_at": "2026-12-28T18:41:02+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01MAXD53GG26R2WGMJ2T5YJ9J7",
-   "name": "AdSense: تفعيل الإعلانات على الموقع",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2026-12-28T04:22:33Z"
-  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -17,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-28T13:20:18Z"
+   "changed_at": "2026-12-28T14:21:00Z"
   },
   {
    "agent_id": "agent-01MAXD54J2BC788NAM9DF5TGWZ",
@@ -27,15 +18,6 @@
    "task": "—",
    "waiting_on": null,
    "changed_at": "2026-12-28T10:25:50Z"
-  },
-  {
-   "agent_id": "agent-01MAPEN8P1TXA4GXFS0A5V4ZM8",
-   "name": "أوراق 12 بقية المواد — وكيل جديد",
-   "grade": null,
-   "subject": null,
-   "task": "يكمّل أوراق الوزارة لصف 12 مادة مادة على ترتيب جدول الامتحانات، يحوّلها تفاعلية و ينشرها، بعد ما يقرا حالة الوكيل اللي قبله.",
-   "waiting_on": null,
-   "changed_at": "2026-12-27T23:20:13Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -61,8 +43,8 @@
    "grade": null,
    "subject": null,
    "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-28T13:37:28Z"
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-28T14:34:27Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -71,7 +53,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-28T12:18:45Z"
+   "changed_at": "2026-12-28T14:18:44Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -98,25 +80,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-28T13:37:27Z"
-  },
-  {
-   "agent_id": "agent-01MAWDJN7J6HY6Q20CW636RT7J",
-   "name": "تجهيز الإضافة لضمها في التطبيق",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MAWDWDD226R21NZPT26TQ1T0",
-   "name": "تحقق زر واتساب الأعمال في النسخ المنشورة",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-28T14:10:16Z"
   },
   {
    "agent_id": "agent-01MAVM0H41DPF09X6WQTN39P9J",
@@ -155,6 +119,15 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MAYEDSHWQRBF5SV1JAPE18FH",
+   "name": "حساب Google Ads معلن",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-28T13:50:58Z"
+  },
+  {
    "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
    "name": "دفتر المدرسة: إصلاح الأعطال",
    "grade": null,
@@ -164,6 +137,24 @@
    "changed_at": "2026-12-28T10:23:52Z"
   },
   {
+   "agent_id": "agent-01MAYEVREY42WRVJW9VPV5YP6R",
+   "name": "رحلتي: إزالة ألعاب الشارات",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-28T14:12:49Z"
+  },
+  {
+   "agent_id": "agent-01MAYFAZ3VCECAAEYWS86AVXGQ",
+   "name": "رحلتي: رمز الطالب الخاص",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-28T14:13:05Z"
+  },
+  {
    "agent_id": "agent-01MAMJP3PMBBBJW8EKDEVNZ5WZ",
    "name": "زر «تواصل معنا» على واتساب + شجرة إجابات",
    "grade": null,
@@ -171,6 +162,15 @@
    "task": "يبدّل زر الشات في كل المنتجات بزر «تواصل معنا» يفتح واتساب بيزنس، و يجهّز شجرة إجابات تلقائية.",
    "waiting_on": null,
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MAYE4XEWX2C8EBSXXB062NFQ",
+   "name": "صفحتان تجريبيتان تفاعليتان",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-28T14:00:00Z"
   },
   {
    "agent_id": "agent-01MAY2YCRM9GAB52BQF7EVZB9E",
@@ -188,7 +188,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-28T13:34:41Z"
+   "changed_at": "2026-12-28T14:35:45Z"
   },
   {
    "agent_id": "agent-01MAY9BK89ZHTQB0T33QR9Z2C1",

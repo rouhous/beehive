@@ -1,6 +1,15 @@
 {
- "updated_at": "2026-12-28T07:54:59+04:00",
+ "updated_at": "2026-12-28T08:25:47+04:00",
  "agents": [
+  {
+   "agent_id": "agent-01MAXD53GG26R2WGMJ2T5YJ9J7",
+   "name": "AdSense: تفعيل الإعلانات على الموقع",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": "ينتظر جهة خارجية",
+   "changed_at": "2026-12-28T04:22:33Z"
+  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -8,7 +17,16 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-28T03:44:18Z"
+   "changed_at": "2026-12-28T04:14:51Z"
+  },
+  {
+   "agent_id": "agent-01MAXD54J2BC788NAM9DF5TGWZ",
+   "name": "Search Console: إصلاح noindex وcanonical",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-28T04:19:14Z"
   },
   {
    "agent_id": "agent-01MAPEN8P1TXA4GXFS0A5V4ZM8",
@@ -44,7 +62,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T19:13:38Z"
+   "changed_at": "2026-12-28T04:24:59Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -125,7 +143,7 @@
    "subject": null,
    "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
    "waiting_on": null,
-   "changed_at": "2026-12-27T18:53:16Z"
+   "changed_at": "2026-12-28T04:23:02Z"
   },
   {
    "agent_id": "agent-01MAMJP3PMBBBJW8EKDEVNZ5WZ",
@@ -143,7 +161,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-28T03:48:43Z"
+   "changed_at": "2026-12-28T04:20:40Z"
   },
   {
    "agent_id": "agent-01MAVJ9Y638AK9MNBVJ5RMQM1Q",

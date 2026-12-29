@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T07:59:59+04:00",
+ "updated_at": "2026-12-29T08:30:44+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,16 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-29T03:59:31Z"
-  },
-  {
-   "agent_id": "agent-01MAXD54J2BC788NAM9DF5TGWZ",
-   "name": "Search Console: إصلاح noindex وcanonical",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-28T15:22:49Z"
+   "changed_at": "2026-12-29T04:30:01Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -53,7 +44,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-29T03:59:52Z"
+   "changed_at": "2026-12-29T04:30:39Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -98,7 +89,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-28T23:44:14Z"
+   "changed_at": "2026-12-29T04:30:31Z"
   },
   {
    "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
@@ -188,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-29T03:49:44Z"
+   "changed_at": "2026-12-29T04:16:42Z"
   },
   {
    "agent_id": "agent-01MAY9BK89ZHTQB0T33QR9Z2C1",

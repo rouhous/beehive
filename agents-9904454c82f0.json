@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T15:10:26+04:00",
+ "updated_at": "2026-12-29T15:41:15+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:09:52Z"
+   "changed_at": "2026-12-29T11:41:10Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:10:20Z"
+   "changed_at": "2026-12-29T11:15:18Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:02:43Z"
+   "changed_at": "2026-12-29T11:35:51Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:10:19Z"
+   "changed_at": "2026-12-29T11:15:10Z"
   },
   {
    "agent_id": "agent-01MB0PAVRH90TG0GTED2DW4356",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:10:19Z"
+   "changed_at": "2026-12-29T11:10:25Z"
   },
   {
    "agent_id": "agent-01MB0PAWFE5Q5ZZW3N599NBQWS",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:10:19Z"
+   "changed_at": "2026-12-29T11:10:32Z"
   },
   {
    "agent_id": "agent-01MB0PBESA6JCBA7S7RNH30D7J",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:10:21Z"
+   "changed_at": "2026-12-29T11:11:10Z"
   },
   {
    "agent_id": "agent-01MB0PBFFW9GB88EPJ126HBGFW",
@@ -179,7 +179,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:10:16Z"
+   "changed_at": "2026-12-29T11:10:51Z"
   },
   {
    "agent_id": "agent-01MB0PBG5FAQ12NY46VGBFJ5C7",
@@ -188,7 +188,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:10:20Z"
+   "changed_at": "2026-12-29T11:11:00Z"
   },
   {
    "agent_id": "agent-01MB0PBGV5EYXXTY6W3RHBBKAP",
@@ -197,7 +197,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:10:11Z"
+   "changed_at": "2026-12-29T11:11:40Z"
   },
   {
    "agent_id": "agent-01MB0PBHJJEZWKHTGEPBHYTAQZ",
@@ -206,7 +206,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:10:17Z"
+   "changed_at": "2026-12-29T11:11:00Z"
   }
  ]
 }

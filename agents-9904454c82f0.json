@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T14:39:46+04:00",
+ "updated_at": "2026-12-29T15:10:26+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-29T10:33:29Z"
+   "changed_at": "2026-12-29T11:09:52Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -101,15 +101,6 @@
    "changed_at": "2026-12-29T08:19:27Z"
   },
   {
-   "agent_id": "agent-01MA7S05WDBEVNKM81VW0YWHRB",
-   "name": "جسر التميز ص1 ث1",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
-  },
-  {
    "agent_id": "agent-01M9Z3BV4K8VKDZ5VYCA5PS3E1",
    "name": "حزمة ترويج للموقع والتطبيقات",
    "grade": null,
@@ -119,49 +110,13 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01M9Y8492YBSFK91HASW0ZWMGB",
-   "name": "دفتر المدرسة: إصلاح الأعطال",
-   "grade": null,
-   "subject": null,
-   "task": "ياخذ دفتر المدرسة من الوكيل اللي قبله ويصلّح الأعطال اللي تجيه وحدة وحدة.",
-   "waiting_on": null,
-   "changed_at": "2026-12-28T10:23:52Z"
-  },
-  {
-   "agent_id": "agent-01MAYEVREY42WRVJW9VPV5YP6R",
-   "name": "رحلتي: إزالة ألعاب الشارات",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-28T14:12:49Z"
-  },
-  {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
    "name": "رياضيات ١٢: مراجعة + وزارية تفاعلية بشرح",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T09:46:37Z"
-  },
-  {
-   "agent_id": "agent-01MAMJP3PMBBBJW8EKDEVNZ5WZ",
-   "name": "زر «تواصل معنا» على واتساب + شجرة إجابات",
-   "grade": null,
-   "subject": null,
-   "task": "يبدّل زر الشات في كل المنتجات بزر «تواصل معنا» يفتح واتساب بيزنس، و يجهّز شجرة إجابات تلقائية.",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MAYE4XEWX2C8EBSXXB062NFQ",
-   "name": "صفحتان تجريبيتان تفاعليتان",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-28T14:50:00Z"
+   "changed_at": "2026-12-29T11:10:20Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -170,7 +125,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-29T10:34:42Z"
+   "changed_at": "2026-12-29T11:02:43Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",
@@ -180,6 +135,78 @@
    "task": "يكمل خطة التسويق والأسعار لجاهز لِنور.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MB0PAV167JSMEQYK3PPN9N7D",
+   "name": "ورقة الرياضيات الأساسية ١٢ — ٢٠٢٣/٢٠٢٤ الدور الأول",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-29T11:10:19Z"
+  },
+  {
+   "agent_id": "agent-01MB0PAVRH90TG0GTED2DW4356",
+   "name": "ورقة الرياضيات الأساسية ١٢ — ٢٠٢٣/٢٠٢٤ الدور الثاني",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-29T11:10:19Z"
+  },
+  {
+   "agent_id": "agent-01MB0PAWFE5Q5ZZW3N599NBQWS",
+   "name": "ورقة الرياضيات الأساسية ١٢ — ٢٠٢٤/٢٠٢٥ الدور الأول",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-29T11:10:19Z"
+  },
+  {
+   "agent_id": "agent-01MB0PBESA6JCBA7S7RNH30D7J",
+   "name": "ورقة الرياضيات الأساسية ١٢ — ٢٠٢٤/٢٠٢٥ الدور الثاني",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-29T11:10:21Z"
+  },
+  {
+   "agent_id": "agent-01MB0PBFFW9GB88EPJ126HBGFW",
+   "name": "ورقة الرياضيات الأساسية ١٢ — ٢٠٢٥/٢٠٢٦ الدور الأول",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-29T11:10:16Z"
+  },
+  {
+   "agent_id": "agent-01MB0PBG5FAQ12NY46VGBFJ5C7",
+   "name": "ورقة الرياضيات الأساسية ١٢ — ٢٠٢٥/٢٠٢٦ الدور الثاني",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-29T11:10:20Z"
+  },
+  {
+   "agent_id": "agent-01MB0PBGV5EYXXTY6W3RHBBKAP",
+   "name": "ورقة الرياضيات المتقدمة ١٢ — ٢٠٢٤/٢٠٢٥ الدور الثاني",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-29T11:10:11Z"
+  },
+  {
+   "agent_id": "agent-01MB0PBHJJEZWKHTGEPBHYTAQZ",
+   "name": "ورقة الرياضيات المتقدمة ١٢ — ٢٠٢٥/٢٠٢٦ الدور الأول",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-29T11:10:17Z"
   }
  ]
 }

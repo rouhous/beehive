@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T16:11:55+04:00",
+ "updated_at": "2026-12-29T16:42:47+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-29T12:09:04Z"
+   "changed_at": "2026-12-29T12:42:34Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -80,7 +80,16 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T12:11:24Z"
+   "changed_at": "2026-12-29T12:41:24Z"
+  },
+  {
+   "agent_id": "agent-01MB0WSF1YYDEY8TAT1XTBZR6M",
+   "name": "بوستر الخريطة الذهنية الترويجية",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-29T12:41:20Z"
   },
   {
    "agent_id": "agent-01MAVM0H41DPF09X6WQTN39P9J",
@@ -116,7 +125,16 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T12:11:39Z"
+   "changed_at": "2026-12-29T12:28:36Z"
+  },
+  {
+   "agent_id": "agent-01MB0VPBTX0C9F89PX7S575TV5",
+   "name": "قصّات قوانين basic 2526-r2",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-29T12:32:46Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -125,7 +143,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-29T12:02:43Z"
+   "changed_at": "2026-12-29T12:35:43Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",
@@ -146,15 +164,6 @@
    "changed_at": "2026-12-29T12:07:25Z"
   },
   {
-   "agent_id": "agent-01MB0PAWFE5Q5ZZW3N599NBQWS",
-   "name": "ورقة الرياضيات الأساسية ١٢ — ٢٠٢٤/٢٠٢٥ الدور الأول",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-29T12:11:17Z"
-  },
-  {
    "agent_id": "agent-01MB0PBESA6JCBA7S7RNH30D7J",
    "name": "ورقة الرياضيات الأساسية ١٢ — ٢٠٢٤/٢٠٢٥ الدور الثاني",
    "grade": null,
@@ -162,24 +171,6 @@
    "task": "—",
    "waiting_on": null,
    "changed_at": "2026-12-29T12:07:41Z"
-  },
-  {
-   "agent_id": "agent-01MB0PBFFW9GB88EPJ126HBGFW",
-   "name": "ورقة الرياضيات الأساسية ١٢ — ٢٠٢٥/٢٠٢٦ الدور الأول",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-29T12:11:39Z"
-  },
-  {
-   "agent_id": "agent-01MB0PBG5FAQ12NY46VGBFJ5C7",
-   "name": "ورقة الرياضيات الأساسية ١٢ — ٢٠٢٥/٢٠٢٦ الدور الثاني",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-29T12:11:29Z"
   },
   {
    "agent_id": "agent-01MB0PBGV5EYXXTY6W3RHBBKAP",

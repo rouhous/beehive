@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T19:16:33+04:00",
+ "updated_at": "2026-12-29T19:47:15+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-29T15:06:11Z"
+   "changed_at": "2026-12-29T15:36:55Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T12:55:14Z"
+   "changed_at": "2026-12-29T15:45:55Z"
   },
   {
    "agent_id": "agent-01MAVM0H41DPF09X6WQTN39P9J",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "يصلّح رجوع في دفتر المعلم المدرسي 0.10.83: المتصفح المدمج اختفى، الإعلانات تنحّات، و زر نور يطلع «تعذّر فتح نور».",
    "waiting_on": null,
-   "changed_at": "2026-12-29T15:16:20Z"
+   "changed_at": "2026-12-29T15:26:06Z"
   },
   {
    "agent_id": "agent-01MB0ZHNB6ERWFRQT26BFGBKSV",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "يصلّح ورقتين وزاريتين في رياضيات 12 أساسية (أزرار القوانين و دوائر التظليل، و ورقة ترجع لتخطيط ورقة الوزارة)، و يزيد وحدات إعلان في صفحات الاختبار و المراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-29T15:08:14Z"
+   "changed_at": "2026-12-29T15:45:56Z"
   },
   {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T15:16:11Z"
+   "changed_at": "2026-12-29T15:39:52Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-29T15:01:43Z"
+   "changed_at": "2026-12-29T15:33:41Z"
   },
   {
    "agent_id": "agent-01MB101MM8AHZCJS38Y4YWS06Z",

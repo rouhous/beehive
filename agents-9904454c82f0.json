@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T18:45:47+04:00",
+ "updated_at": "2026-12-29T19:16:33+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-29T14:35:59Z"
+   "changed_at": "2026-12-29T15:06:11Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "يصغّر صندوق المعلومات في صفحة بوابة الطالب · المكتبة باش البطاقات تبان من أول شاشة، و يخلّي العدّادات أزرار حقيقية تفلتر، و ٤ بطاقات في السطر.",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-29T14:40:30Z"
+   "changed_at": "2026-12-29T14:56:39Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -81,15 +81,6 @@
    "task": "—",
    "waiting_on": null,
    "changed_at": "2026-12-29T12:55:14Z"
-  },
-  {
-   "agent_id": "agent-01MB0WSF1YYDEY8TAT1XTBZR6M",
-   "name": "بوستر الخريطة الذهنية الترويجية",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-29T13:49:51Z"
   },
   {
    "agent_id": "agent-01MAVM0H41DPF09X6WQTN39P9J",
@@ -119,13 +110,22 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MB15KTM83X7NSBCG17JT76RG",
+   "name": "دفتر المعلم المدرسي 0.10.83: رجوع المتصفح و الإعلانات",
+   "grade": null,
+   "subject": null,
+   "task": "يصلّح رجوع في دفتر المعلم المدرسي 0.10.83: المتصفح المدمج اختفى، الإعلانات تنحّات، و زر نور يطلع «تعذّر فتح نور».",
+   "waiting_on": null,
+   "changed_at": "2026-12-29T15:16:20Z"
+  },
+  {
    "agent_id": "agent-01MB0ZHNB6ERWFRQT26BFGBKSV",
    "name": "رياضيات أساسية: إصلاحات و وحدات إعلان",
    "grade": null,
    "subject": null,
    "task": "يصلّح ورقتين وزاريتين في رياضيات 12 أساسية (أزرار القوانين و دوائر التظليل، و ورقة ترجع لتخطيط ورقة الوزارة)، و يزيد وحدات إعلان في صفحات الاختبار و المراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-29T14:45:27Z"
+   "changed_at": "2026-12-29T15:08:14Z"
   },
   {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
@@ -134,16 +134,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T12:28:36Z"
-  },
-  {
-   "agent_id": "agent-01MB0VPBTX0C9F89PX7S575TV5",
-   "name": "قصّات قوانين basic 2526-r2",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-29T12:32:46Z"
+   "changed_at": "2026-12-29T15:16:11Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -152,7 +143,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-29T14:34:43Z"
+   "changed_at": "2026-12-29T15:01:43Z"
   },
   {
    "agent_id": "agent-01MB101MM8AHZCJS38Y4YWS06Z",
@@ -171,42 +162,6 @@
    "task": "يكمل خطة التسويق والأسعار لجاهز لِنور.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MB0PAVRH90TG0GTED2DW4356",
-   "name": "ورقة الرياضيات الأساسية ١٢ — ٢٠٢٣/٢٠٢٤ الدور الثاني",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-29T12:07:25Z"
-  },
-  {
-   "agent_id": "agent-01MB0PBESA6JCBA7S7RNH30D7J",
-   "name": "ورقة الرياضيات الأساسية ١٢ — ٢٠٢٤/٢٠٢٥ الدور الثاني",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-29T12:07:41Z"
-  },
-  {
-   "agent_id": "agent-01MB0PBGV5EYXXTY6W3RHBBKAP",
-   "name": "ورقة الرياضيات المتقدمة ١٢ — ٢٠٢٤/٢٠٢٥ الدور الثاني",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-29T12:07:08Z"
-  },
-  {
-   "agent_id": "agent-01MB0PBHJJEZWKHTGEPBHYTAQZ",
-   "name": "ورقة الرياضيات المتقدمة ١٢ — ٢٠٢٥/٢٠٢٦ الدور الأول",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-29T12:05:02Z"
   }
  ]
 }

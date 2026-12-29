@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T17:13:25+04:00",
+ "updated_at": "2026-12-29T17:44:31+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-29T13:11:04Z"
+   "changed_at": "2026-12-29T13:42:50Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-29T12:41:20Z"
+   "changed_at": "2026-12-29T13:44:11Z"
   },
   {
    "agent_id": "agent-01MAVM0H41DPF09X6WQTN39P9J",
@@ -110,6 +110,15 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MB0ZHNB6ERWFRQT26BFGBKSV",
+   "name": "رياضيات أساسية: إصلاحات و وحدات إعلان",
+   "grade": null,
+   "subject": null,
+   "task": "يصلّح ورقتين وزاريتين في رياضيات 12 أساسية (أزرار القوانين و دوائر التظليل، و ورقة ترجع لتخطيط ورقة الوزارة)، و يزيد وحدات إعلان في صفحات الاختبار و المراجعة.",
+   "waiting_on": null,
+   "changed_at": "2026-12-29T13:44:11Z"
+  },
+  {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
    "name": "رياضيات ١٢: مراجعة + وزارية تفاعلية بشرح",
    "grade": null,
@@ -134,7 +143,16 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-29T13:02:42Z"
+   "changed_at": "2026-12-29T13:31:42Z"
+  },
+  {
+   "agent_id": "agent-01MB101MM8AHZCJS38Y4YWS06Z",
+   "name": "نشر بوستر رياضيات 12 على إنستغرام و فيسبوك",
+   "grade": null,
+   "subject": null,
+   "task": "ينشر بوستر رياضيات 12 (أساسية و متقدمة، مجانًا) على صفحة جاهز للتعليم في فيسبوك و إنستغرام @jahez.learning، مع ستوري 9:16 و رابط يفتح الموقع.",
+   "waiting_on": null,
+   "changed_at": "2026-12-29T13:39:23Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

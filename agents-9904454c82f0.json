@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T15:41:15+04:00",
+ "updated_at": "2026-12-29T16:11:55+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:41:10Z"
+   "changed_at": "2026-12-29T12:09:04Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -34,7 +34,7 @@
    "grade": null,
    "subject": null,
    "task": "—",
-   "waiting_on": null,
+   "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-29T05:08:05Z"
   },
   {
@@ -74,13 +74,13 @@
    "changed_at": "2026-12-29T09:58:49Z"
   },
   {
-   "agent_id": "agent-01MB028ZWX0BPYET5XJT0JE8P0",
-   "name": "تحضير جيميناي: المعادلات الأسية صف ١١",
+   "agent_id": "agent-01MB0TBQDK6RGS0SQ1FTEBMWPV",
+   "name": "بوابتا المعلم والطالب",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T10:13:29Z"
+   "changed_at": "2026-12-29T12:11:24Z"
   },
   {
    "agent_id": "agent-01MAVM0H41DPF09X6WQTN39P9J",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:15:18Z"
+   "changed_at": "2026-12-29T12:11:39Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:35:51Z"
+   "changed_at": "2026-12-29T12:02:43Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",
@@ -137,22 +137,13 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MB0PAV167JSMEQYK3PPN9N7D",
-   "name": "ورقة الرياضيات الأساسية ١٢ — ٢٠٢٣/٢٠٢٤ الدور الأول",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-29T11:15:10Z"
-  },
-  {
    "agent_id": "agent-01MB0PAVRH90TG0GTED2DW4356",
    "name": "ورقة الرياضيات الأساسية ١٢ — ٢٠٢٣/٢٠٢٤ الدور الثاني",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:10:25Z"
+   "changed_at": "2026-12-29T12:07:25Z"
   },
   {
    "agent_id": "agent-01MB0PAWFE5Q5ZZW3N599NBQWS",
@@ -161,7 +152,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:10:32Z"
+   "changed_at": "2026-12-29T12:11:17Z"
   },
   {
    "agent_id": "agent-01MB0PBESA6JCBA7S7RNH30D7J",
@@ -170,7 +161,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:11:10Z"
+   "changed_at": "2026-12-29T12:07:41Z"
   },
   {
    "agent_id": "agent-01MB0PBFFW9GB88EPJ126HBGFW",
@@ -179,7 +170,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:10:51Z"
+   "changed_at": "2026-12-29T12:11:39Z"
   },
   {
    "agent_id": "agent-01MB0PBG5FAQ12NY46VGBFJ5C7",
@@ -188,7 +179,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:11:00Z"
+   "changed_at": "2026-12-29T12:11:29Z"
   },
   {
    "agent_id": "agent-01MB0PBGV5EYXXTY6W3RHBBKAP",
@@ -197,7 +188,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:11:40Z"
+   "changed_at": "2026-12-29T12:07:08Z"
   },
   {
    "agent_id": "agent-01MB0PBHJJEZWKHTGEPBHYTAQZ",
@@ -206,7 +197,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T11:11:00Z"
+   "changed_at": "2026-12-29T12:05:02Z"
   }
  ]
 }

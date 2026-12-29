@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T21:50:24+04:00",
+ "updated_at": "2026-12-29T22:51:40+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-29T17:37:44Z"
+   "changed_at": "2026-12-29T18:38:23Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -44,7 +44,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-29T17:23:27Z"
+   "changed_at": "2026-12-29T18:14:16Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -92,24 +92,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MAYYD9V010ANV563RT8ASWCX",
-   "name": "ثيم الموقع الموحّد + صفحة التحميل",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-29T12:46:25Z"
-  },
-  {
-   "agent_id": "agent-01MB1DCEJ1KW0S59EQAC1QEWAH",
-   "name": "ثيم الموقع الموحّد و صفحة التحميل",
-   "grade": null,
-   "subject": null,
-   "task": "يكمّل ثيم الرئيسية على كل صفحات rouhous.com (المعلمون، الطلاب، المكتبة، التحميل، من نحن، صفحات التطبيقات)، و يخلّي في صفحة التحميل زرّين برك «الموقع» و «التطبيق» بلا «النسخة المستقرة».",
-   "waiting_on": null,
-   "changed_at": "2026-12-29T17:49:57Z"
-  },
-  {
    "agent_id": "agent-01M9Z3BV4K8VKDZ5VYCA5PS3E1",
    "name": "حزمة ترويج للموقع والتطبيقات",
    "grade": null,
@@ -143,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T17:47:39Z"
+   "changed_at": "2026-12-29T18:13:37Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -152,7 +134,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-29T17:35:42Z"
+   "changed_at": "2026-12-29T18:51:00Z"
   },
   {
    "agent_id": "agent-01MB101MM8AHZCJS38Y4YWS06Z",

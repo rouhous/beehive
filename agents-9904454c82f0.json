@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T08:05:14+04:00",
+ "updated_at": "2026-12-30T09:06:36+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T03:44:23Z"
+   "changed_at": "2026-12-30T04:44:45Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -29,13 +29,13 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MB02X0H422SFE0RBS2VKK68B",
-   "name": "برومت الأرقام العربية في الإضافة",
+   "agent_id": "agent-01MB2MR2APB9XE5WK8FM08P0CM",
+   "name": "باتشات: مناقشة حل اتجاه الصيغ",
    "grade": null,
    "subject": null,
-   "task": "—",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
+   "task": "يفتح pachat.ai في مجموعة وكلاء حسام، يقرا اللي تكاتب في الساعة الأخيرة على مشكلة اتجاه المعادلات في أوراق الرياضيات، و يناقش الحلول: يسأل على الناقص و يعترض على اللي ما يخدمش و يطلب مثال يخدم.",
+   "waiting_on": null,
+   "changed_at": "2026-12-30T05:06:28Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-30T00:12:08Z"
+   "changed_at": "2026-12-30T04:53:31Z"
   },
   {
    "agent_id": "agent-01MB268CVB57BR803DAQW4BZHS",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يتأكد من الشكل الحيّ للصيغ و يكمّل زر ✓ بجانب كل سؤال يفتح شرح الحل بعد التصحيح في أوراق الاختبارات.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T04:05:02Z"
+   "changed_at": "2026-12-30T05:06:16Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-30T04:04:33Z"
+   "changed_at": "2026-12-30T05:01:35Z"
   },
   {
    "agent_id": "agent-01MB101MM8AHZCJS38Y4YWS06Z",

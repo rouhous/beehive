@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T14:13:58+04:00",
+ "updated_at": "2026-12-30T15:15:44+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T09:48:21Z"
+   "changed_at": "2026-12-30T10:48:54Z"
   },
   {
    "agent_id": "agent-01MB2Q989S4CVMP5Z8S92PT24B",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يبني فهرس نص لكل ملف PDF و يخلّي البحث في مكتبة الموقع و بوابتي المعلم و الطالب يلقى الكلمات داخل الملف مو في الاسم برك.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T10:10:13Z"
+   "changed_at": "2026-12-30T11:14:13Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-30T09:57:54Z"
+   "changed_at": "2026-12-30T10:19:51Z"
   },
   {
    "agent_id": "agent-01MB2P6WKT394Y7T4Y0GM4GBJW",
@@ -98,7 +98,7 @@
    "subject": null,
    "task": "يزيد على بوستر جاهز للاختبارات و الستوري ثلاث صور من الورقة الحيّة تشرح «؟» للقانون و «✓» لشرح الحل و شريط الرسم، و يعاود يبني البوستر و 4 شرائح ستوري.",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-30T05:55:56Z"
+   "changed_at": "2026-12-30T10:22:24Z"
   },
   {
    "agent_id": "agent-01MAVM0H41DPF09X6WQTN39P9J",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-30T10:09:26Z"
+   "changed_at": "2026-12-30T11:14:54Z"
   },
   {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "يرجّع رابط عداد الزيارات على موقع مراجعة الرياضيات و يبعثو لحسام.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T09:37:04Z"
+   "changed_at": "2026-12-30T10:46:09Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -179,7 +179,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-30T10:05:44Z"
+   "changed_at": "2026-12-30T11:04:54Z"
   },
   {
    "agent_id": "agent-01MB101MM8AHZCJS38Y4YWS06Z",

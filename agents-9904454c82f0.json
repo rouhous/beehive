@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T07:03:43+04:00",
+ "updated_at": "2026-12-30T08:05:14+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T02:43:23Z"
+   "changed_at": "2026-12-30T03:44:23Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-29T05:08:05Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -44,7 +44,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T01:11:25Z"
+   "changed_at": "2026-12-30T03:40:42Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T10:14:47Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MB132MM41M5SJTGA8EQA91EP",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "يصغّر صندوق المعلومات في صفحة بوابة الطالب · المكتبة باش البطاقات تبان من أول شاشة، و يخلّي العدّادات أزرار حقيقية تفلتر، و ٤ بطاقات في السطر.",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-29T14:56:39Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -80,7 +80,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-29T17:10:15Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MAVM0H41DPF09X6WQTN39P9J",
@@ -107,7 +107,7 @@
    "subject": null,
    "task": "يصلّح رجوع في دفتر المعلم المدرسي 0.10.83: المتصفح المدمج اختفى، الإعلانات تنحّات، و زر نور يطلع «تعذّر فتح نور».",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-29T17:09:29Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MB0ZHNB6ERWFRQT26BFGBKSV",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "يصلّح ورقتين وزاريتين في رياضيات 12 أساسية (أزرار القوانين و دوائر التظليل، و ورقة ترجع لتخطيط ورقة الوزارة)، و يزيد وحدات إعلان في صفحات الاختبار و المراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-29T15:45:56Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يتأكد من الشكل الحيّ للصيغ و يكمّل زر ✓ بجانب كل سؤال يفتح شرح الحل بعد التصحيح في أوراق الاختبارات.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T03:03:40Z"
+   "changed_at": "2026-12-30T04:05:02Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-30T02:49:32Z"
+   "changed_at": "2026-12-30T04:04:33Z"
   },
   {
    "agent_id": "agent-01MB101MM8AHZCJS38Y4YWS06Z",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "ينشر بوستر رياضيات 12 (أساسية و متقدمة، مجانًا) على صفحة جاهز للتعليم في فيسبوك و إنستغرام @jahez.learning، مع ستوري 9:16 و رابط يفتح الموقع.",
    "waiting_on": null,
-   "changed_at": "2026-12-29T13:52:34Z"
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

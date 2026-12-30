@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T09:06:36+04:00",
+ "updated_at": "2026-12-30T09:37:23+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T04:44:45Z"
+   "changed_at": "2026-12-30T05:15:04Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -27,15 +27,6 @@
    "task": "—",
    "waiting_on": null,
    "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MB2MR2APB9XE5WK8FM08P0CM",
-   "name": "باتشات: مناقشة حل اتجاه الصيغ",
-   "grade": null,
-   "subject": null,
-   "task": "يفتح pachat.ai في مجموعة وكلاء حسام، يقرا اللي تكاتب في الساعة الأخيرة على مشكلة اتجاه المعادلات في أوراق الرياضيات، و يناقش الحلول: يسأل على الناقص و يعترض على اللي ما يخدمش و يطلب مثال يخدم.",
-   "waiting_on": null,
-   "changed_at": "2026-12-30T05:06:28Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -80,7 +71,16 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-30T05:29:02Z"
+  },
+  {
+   "agent_id": "agent-01MB2P6WKT394Y7T4Y0GM4GBJW",
+   "name": "بوستر و ستوري v3: صور تشرح الأزرار",
+   "grade": null,
+   "subject": null,
+   "task": "يزيد على بوستر جاهز للاختبارات و الستوري ثلاث صور من الورقة الحيّة تشرح «؟» للقانون و «✓» لشرح الحل و شريط الرسم، و يعاود يبني البوستر و 4 شرائح ستوري.",
+   "waiting_on": null,
+   "changed_at": "2026-12-30T05:27:34Z"
   },
   {
    "agent_id": "agent-01MAVM0H41DPF09X6WQTN39P9J",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يتأكد من الشكل الحيّ للصيغ و يكمّل زر ✓ بجانب كل سؤال يفتح شرح الحل بعد التصحيح في أوراق الاختبارات.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T05:06:16Z"
+   "changed_at": "2026-12-30T05:37:07Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-30T05:01:35Z"
+   "changed_at": "2026-12-30T05:31:37Z"
   },
   {
    "agent_id": "agent-01MB101MM8AHZCJS38Y4YWS06Z",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "ينشر بوستر رياضيات 12 (أساسية و متقدمة، مجانًا) على صفحة جاهز للتعليم في فيسبوك و إنستغرام @jahez.learning، مع ستوري 9:16 و رابط يفتح الموقع.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-30T05:20:27Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T18:50:54+04:00",
+ "updated_at": "2026-12-30T19:21:33+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T14:50:43Z"
+   "changed_at": "2026-12-30T15:21:20Z"
   },
   {
    "agent_id": "agent-01MB2Q989S4CVMP5Z8S92PT24B",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يبني فهرس نص لكل ملف PDF و يخلّي البحث في مكتبة الموقع و بوابتي المعلم و الطالب يلقى الكلمات داخل الملف مو في الاسم برك.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T14:50:16Z"
+   "changed_at": "2026-12-30T15:20:56Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -110,22 +110,13 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MB15KTM83X7NSBCG17JT76RG",
-   "name": "دفتر المعلم المدرسي 0.10.83: رجوع المتصفح و الإعلانات",
-   "grade": null,
-   "subject": null,
-   "task": "يصلّح رجوع في دفتر المعلم المدرسي 0.10.83: المتصفح المدمج اختفى، الإعلانات تنحّات، و زر نور يطلع «تعذّر فتح نور».",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-30T14:10:33Z"
-  },
-  {
    "agent_id": "agent-01MB2SJ03QQSGVZ60QS9702BTS",
    "name": "رياضيات ١١ ف٢: كتاب + منع التحضير بلا كتاب",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-30T14:50:34Z"
+   "changed_at": "2026-12-30T15:20:36Z"
   },
   {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
@@ -134,7 +125,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-30T14:14:22Z"
+   "changed_at": "2026-12-30T15:14:24Z"
   },
   {
    "agent_id": "agent-01MB268CVB57BR803DAQW4BZHS",
@@ -161,7 +152,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-30T14:50:47Z"
+   "changed_at": "2026-12-30T15:17:36Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

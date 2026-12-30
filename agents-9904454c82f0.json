@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T19:21:33+04:00",
+ "updated_at": "2026-12-30T19:52:28+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T15:21:20Z"
+   "changed_at": "2026-12-30T15:51:33Z"
   },
   {
    "agent_id": "agent-01MB2Q989S4CVMP5Z8S92PT24B",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يبني فهرس نص لكل ملف PDF و يخلّي البحث في مكتبة الموقع و بوابتي المعلم و الطالب يلقى الكلمات داخل الملف مو في الاسم برك.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T15:20:56Z"
+   "changed_at": "2026-12-30T15:38:10Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-30T15:20:36Z"
+   "changed_at": "2026-12-30T15:47:00Z"
   },
   {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-30T15:17:36Z"
+   "changed_at": "2026-12-30T15:46:35Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

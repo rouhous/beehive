@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T04:29:58+04:00",
+ "updated_at": "2026-12-30T05:00:46+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T00:11:50Z"
+   "changed_at": "2026-12-30T00:42:17Z"
   },
   {
    "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
@@ -44,7 +44,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T00:29:43Z"
+   "changed_at": "2026-12-30T00:58:56Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -128,13 +128,13 @@
    "changed_at": "2026-12-30T00:12:08Z"
   },
   {
-   "agent_id": "agent-01MB24FHSY6PQK34DNMTT1PEZX",
-   "name": "زر ✓ لشرح الحل و فحص حيّ للأوراق",
+   "agent_id": "agent-01MB268CVB57BR803DAQW4BZHS",
+   "name": "شرح الحل: تنسيق و زر ✓",
    "grade": null,
    "subject": null,
-   "task": "يزيد زر ✓ بجانب كل سؤال يفتح شرح الحل بعد التصحيح، و يفحص حيّ أوراق رياضيات 12 (الحلول، الأشكال، شريط النتيجة) بلقطات.",
+   "task": "يتأكد من الشكل الحيّ للصيغ و يكمّل زر ✓ بجانب كل سؤال يفتح شرح الحل بعد التصحيح في أوراق الاختبارات.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T00:29:41Z"
+   "changed_at": "2026-12-30T01:00:22Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",

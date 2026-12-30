@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T10:08:06+04:00",
+ "updated_at": "2026-12-30T10:38:48+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T05:15:04Z"
+   "changed_at": "2026-12-30T06:15:44Z"
   },
   {
    "agent_id": "agent-01MB2Q989S4CVMP5Z8S92PT24B",
@@ -44,7 +44,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T06:07:57Z"
+   "changed_at": "2026-12-30T06:33:32Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -63,6 +63,15 @@
    "task": "يصغّر صندوق المعلومات في صفحة بوابة الطالب · المكتبة باش البطاقات تبان من أول شاشة، و يخلّي العدّادات أزرار حقيقية تفلتر، و ٤ بطاقات في السطر.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MB2SNBYNRGS5CNS9XGJTSC7T",
+   "name": "بوابة المدير: رابط الموقع + وصف المتجر",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-30T06:24:19Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -128,6 +137,15 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MB2SJ03QQSGVZ60QS9702BTS",
+   "name": "رياضيات ١١ ف٢: كتاب + منع التحضير بلا كتاب",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-30T06:38:43Z"
+  },
+  {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
    "name": "رياضيات ١٢: مراجعة + وزارية تفاعلية بشرح",
    "grade": null,
@@ -152,7 +170,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-30T06:03:34Z"
+   "changed_at": "2026-12-30T06:32:45Z"
   },
   {
    "agent_id": "agent-01MB101MM8AHZCJS38Y4YWS06Z",

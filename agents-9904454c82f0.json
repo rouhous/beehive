@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T15:50:50+04:00",
+ "updated_at": "2026-12-31T16:21:36+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-31T11:33:25Z"
+   "changed_at": "2026-12-31T12:21:25Z"
   },
   {
    "agent_id": "agent-01MB59V4Y58ES497APXX10KJPY",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-31T10:17:31Z"
+   "changed_at": "2026-12-31T12:20:53Z"
   },
   {
    "agent_id": "agent-01MB5WGN16QXP7CNX52R69ZPWB",
@@ -83,6 +83,15 @@
    "changed_at": "2026-12-31T11:08:36Z"
   },
   {
+   "agent_id": "agent-01MB5ZC7GKH7SHJX2RERCDZWMM",
+   "name": "تنظيم الدرايف JAHEZ (تنفيذنا)",
+   "grade": null,
+   "subject": null,
+   "task": "ينظّم درايف rouhous@gmail.com على هيكل «JAHEZ — Central Content Hub»: الموقع، الطالب من 1 لـ12، و المكتبة — بلا ما يستنّى موافقة على كل ملف.",
+   "waiting_on": null,
+   "changed_at": "2026-12-31T12:21:28Z"
+  },
+  {
    "agent_id": "agent-01MB5V5P8GP5P77BZ0DVBBN3WA",
    "name": "تنظيم الدرايف عبر ChatGPT",
    "grade": null,
@@ -90,15 +99,6 @@
    "task": "يفتح ChatGPT بحسابك، يقرا آخر اقتراح لتنظيم الدرايف، و يطلب منو ينفّذو — المكتبة، مراجعات المواد، و مجلدات المنصات.",
    "waiting_on": null,
    "changed_at": "2026-12-31T10:46:37Z"
-  },
-  {
-   "agent_id": "agent-01MB5VV3ACX37G9GHCF60M1J0D",
-   "name": "تنظيم الدرايف عبر جاهز (Muse)",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-31T11:20:20Z"
   },
   {
    "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",
@@ -161,7 +161,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-31T11:36:44Z"
+   "changed_at": "2026-12-31T12:07:49Z"
   },
   {
    "agent_id": "agent-01MB571C99BHRF6QS80NJ49RSD",

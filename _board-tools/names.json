@@ -498,5 +498,9 @@
  "تحديث bank/manifest.json على notebook.rouhous.com": {
   "name": "تحديث manifest البنك على notebook.rouhous.com",
   "task": "يتأكد أي نسخة يخدمها notebook.rouhous.com/bank/manifest.json (مازال يوري نسخة 25/12)، و يعاود النشر ولا يفرّغ الكاش باش تجي النسخة الجديدة."
+ },
+ "تنظيم الدرايف عبر ChatGPT": {
+  "name": "تنظيم الدرايف عبر ChatGPT",
+  "task": "يفتح ChatGPT بحسابك، يقرا آخر اقتراح لتنظيم الدرايف، و يطلب منو ينفّذو — المكتبة، مراجعات المواد، و مجلدات المنصات."
  }
 }

@@ -494,5 +494,9 @@
  "مراجعة محادثات: ChatGPT · Gemini · yoyyarou · rouhous": {
   "name": "مراجعة محادثات: ChatGPT · Gemini و غيرهم",
   "task": "يراجع آخر محادثة في ChatGPT و Gemini و محادثتين أخريين، و يعطي ملاحظات و تصوّر — بلا ما ينشر و لا يبدّل شيء."
+ },
+ "تحديث bank/manifest.json على notebook.rouhous.com": {
+  "name": "تحديث manifest البنك على notebook.rouhous.com",
+  "task": "يتأكد أي نسخة يخدمها notebook.rouhous.com/bank/manifest.json (مازال يوري نسخة 25/12)، و يعاود النشر ولا يفرّغ الكاش باش تجي النسخة الجديدة."
  }
 }

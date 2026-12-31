@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T14:50:10+04:00",
+ "updated_at": "2026-12-31T15:20:08+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-31T10:45:43Z"
+   "changed_at": "2026-12-31T11:17:16Z"
   },
   {
    "agent_id": "agent-01MB59V4Y58ES497APXX10KJPY",
@@ -18,6 +18,15 @@
    "task": "—",
    "waiting_on": null,
    "changed_at": "2026-12-31T10:17:31Z"
+  },
+  {
+   "agent_id": "agent-01MB5WGN16QXP7CNX52R69ZPWB",
+   "name": "استرجاع تحاضير رياضيات 10 ف2 (v4)",
+   "grade": null,
+   "subject": null,
+   "task": "يقلّب على دفعة تحاضير رياضيات صف 10 فصل 2 (27 ملف، 78 حصة) اللي تسلّمت 24 ديسمبر، و يرجّع المسارات.",
+   "waiting_on": null,
+   "changed_at": "2026-12-31T11:18:58Z"
   },
   {
    "agent_id": "agent-01MB59PQ7W3JFY0F2CJXRF80S5",
@@ -35,7 +44,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-31T10:47:19Z"
+   "changed_at": "2026-12-31T10:55:25Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -71,16 +80,7 @@
    "subject": null,
    "task": "يعيد ترتيب «تحاضير البنك» و يطبّق قواعد الأرقام و الاتجاه، و يبعث تقرير أولي قبل التعديل الجماعي.",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-31T05:07:10Z"
-  },
-  {
-   "agent_id": "agent-01MB5BBNSFXN2NBH8XFT8YJSB8",
-   "name": "تحديث manifest البنك على notebook.rouhous.com",
-   "grade": null,
-   "subject": null,
-   "task": "يتأكد أي نسخة يخدمها notebook.rouhous.com/bank/manifest.json (مازال يوري نسخة 25/12)، و يعاود النشر ولا يفرّغ الكاش باش تجي النسخة الجديدة.",
-   "waiting_on": null,
-   "changed_at": "2026-12-31T06:10:39Z"
+   "changed_at": "2026-12-31T11:08:36Z"
   },
   {
    "agent_id": "agent-01MB5V5P8GP5P77BZ0DVBBN3WA",
@@ -90,6 +90,15 @@
    "task": "يفتح ChatGPT بحسابك، يقرا آخر اقتراح لتنظيم الدرايف، و يطلب منو ينفّذو — المكتبة، مراجعات المواد، و مجلدات المنصات.",
    "waiting_on": null,
    "changed_at": "2026-12-31T10:46:37Z"
+  },
+  {
+   "agent_id": "agent-01MB5VV3ACX37G9GHCF60M1J0D",
+   "name": "تنظيم الدرايف عبر جاهز (Muse)",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-31T11:19:45Z"
   },
   {
    "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",
@@ -146,22 +155,13 @@
    "changed_at": "2026-12-31T07:23:28Z"
   },
   {
-   "agent_id": "agent-01MB55DR3HEWSFG42N2T89WWFV",
-   "name": "مراجعة محادثات: ChatGPT · Gemini و غيرهم",
+   "agent_id": "agent-01MB5WYQDP2SD9V1QGGWXZ5NNQ",
+   "name": "مهمة الدرايف إلى جاهز في باتشات",
    "grade": null,
    "subject": null,
-   "task": "يراجع آخر محادثة في ChatGPT و Gemini و محادثتين أخريين، و يعطي ملاحظات و تصوّر — بلا ما ينشر و لا يبدّل شيء.",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-31T05:16:30Z"
-  },
-  {
-   "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
-   "name": "مراقب قناة Slack",
-   "grade": null,
-   "subject": null,
-   "task": "يقرا رسائل القناة ويوصلها",
+   "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-31T10:33:37Z"
+   "changed_at": "2026-12-31T11:17:22Z"
   },
   {
    "agent_id": "agent-01MB571C99BHRF6QS80NJ49RSD",

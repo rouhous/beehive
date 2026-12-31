@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T14:18:41+04:00",
+ "updated_at": "2026-12-31T14:50:10+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-31T10:02:35Z"
+   "changed_at": "2026-12-31T10:45:43Z"
   },
   {
    "agent_id": "agent-01MB59V4Y58ES497APXX10KJPY",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-31T10:18:10Z"
+   "changed_at": "2026-12-31T10:47:19Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -81,6 +81,15 @@
    "task": "يتأكد أي نسخة يخدمها notebook.rouhous.com/bank/manifest.json (مازال يوري نسخة 25/12)، و يعاود النشر ولا يفرّغ الكاش باش تجي النسخة الجديدة.",
    "waiting_on": null,
    "changed_at": "2026-12-31T06:10:39Z"
+  },
+  {
+   "agent_id": "agent-01MB5V5P8GP5P77BZ0DVBBN3WA",
+   "name": "تنظيم الدرايف عبر ChatGPT",
+   "grade": null,
+   "subject": null,
+   "task": "يفتح ChatGPT بحسابك، يقرا آخر اقتراح لتنظيم الدرايف، و يطلب منو ينفّذو — المكتبة، مراجعات المواد، و مجلدات المنصات.",
+   "waiting_on": null,
+   "changed_at": "2026-12-31T10:46:37Z"
   },
   {
    "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",
@@ -152,7 +161,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-31T10:18:35Z"
+   "changed_at": "2026-12-31T10:33:37Z"
   },
   {
    "agent_id": "agent-01MB571C99BHRF6QS80NJ49RSD",

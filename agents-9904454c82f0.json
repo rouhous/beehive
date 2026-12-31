@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T11:14:23+04:00",
+ "updated_at": "2026-12-31T11:45:05+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-31T07:00:50Z"
+   "changed_at": "2026-12-31T07:31:06Z"
   },
   {
    "agent_id": "agent-01MB59V4Y58ES497APXX10KJPY",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-31T05:30:47Z"
+   "changed_at": "2026-12-31T07:31:00Z"
   },
   {
    "agent_id": "agent-01MB56Y5T8GMN0N7P5W4Q3YEBH",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يجرد صفحات rouhous.com و myexams.rouhous.com و يطلّع اللي فيها noindex، يصنّفها مقصودة ولا لا، و يشيلو من الصفحات اللي لازم تبان في جوجل.",
    "waiting_on": null,
-   "changed_at": "2026-12-31T03:10:40Z"
+   "changed_at": "2026-12-31T07:23:28Z"
   },
   {
    "agent_id": "agent-01MB55DR3HEWSFG42N2T89WWFV",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-31T07:03:35Z"
+   "changed_at": "2026-12-31T07:34:39Z"
   },
   {
    "agent_id": "agent-01MB571C99BHRF6QS80NJ49RSD",

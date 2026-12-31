@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T07:39:21+04:00",
+ "updated_at": "2026-12-31T08:10:07+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -110,6 +110,15 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MB53V8XKS9SQJG4SDHB7TFA0",
+   "name": "حقيبة المعلم — رياضيات ١٢",
+   "grade": null,
+   "subject": null,
+   "task": "ينفّذ البند الأول من خطة تطوير الموقع في مادة الرياضيات: يجهّز حقيبة المعلم لصف 12.",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-31T04:01:39Z"
+  },
+  {
    "agent_id": "agent-01MB2SJ03QQSGVZ60QS9702BTS",
    "name": "رياضيات ١١ ف٢: كتاب + منع التحضير بلا كتاب",
    "grade": null,
@@ -161,7 +170,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-31T03:35:39Z"
+   "changed_at": "2026-12-31T04:04:40Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T19:25:53+04:00",
+ "updated_at": "2026-12-31T19:56:35+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-31T15:20:55Z"
+   "changed_at": "2026-12-31T15:42:25Z"
   },
   {
    "agent_id": "agent-01MB59V4Y58ES497APXX10KJPY",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "ينظّم درايف rouhous@gmail.com على هيكل «JAHEZ — Central Content Hub»: الموقع، الطالب من 1 لـ12، و المكتبة — بلا ما يستنّى موافقة على كل ملف.",
    "waiting_on": null,
-   "changed_at": "2026-12-31T15:24:55Z"
+   "changed_at": "2026-12-31T15:56:02Z"
   },
   {
    "agent_id": "agent-01MB5V5P8GP5P77BZ0DVBBN3WA",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-31T13:31:35Z"
+   "changed_at": "2026-12-31T15:31:48Z"
   },
   {
    "agent_id": "agent-01MB56Y5T8GMN0N7P5W4Q3YEBH",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "يجرد صفحات rouhous.com و myexams.rouhous.com و يطلّع اللي فيها noindex، يصنّفها مقصودة ولا لا، و يشيلو من الصفحات اللي لازم تبان في جوجل.",
    "waiting_on": null,
-   "changed_at": "2026-12-31T07:23:28Z"
+   "changed_at": "2026-12-31T15:55:35Z"
   },
   {
    "agent_id": "agent-01MB5WYQDP2SD9V1QGGWXZ5NNQ",

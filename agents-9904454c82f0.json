@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T09:42:14+04:00",
+ "updated_at": "2026-12-31T10:13:00+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-31T05:30:05Z"
+   "changed_at": "2026-12-31T06:00:23Z"
   },
   {
    "agent_id": "agent-01MB59V4Y58ES497APXX10KJPY",
@@ -16,8 +16,8 @@
    "grade": null,
    "subject": null,
    "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-31T05:41:57Z"
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-31T06:11:50Z"
   },
   {
    "agent_id": "agent-01MB59PQ7W3JFY0F2CJXRF80S5",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-31T05:42:09Z"
+   "changed_at": "2026-12-31T06:12:32Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -72,6 +72,15 @@
    "task": "يعيد ترتيب «تحاضير البنك» و يطبّق قواعد الأرقام و الاتجاه، و يبعث تقرير أولي قبل التعديل الجماعي.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": "2026-12-31T05:07:10Z"
+  },
+  {
+   "agent_id": "agent-01MB5BBNSFXN2NBH8XFT8YJSB8",
+   "name": "تحديث manifest البنك على notebook.rouhous.com",
+   "grade": null,
+   "subject": null,
+   "task": "يتأكد أي نسخة يخدمها notebook.rouhous.com/bank/manifest.json (مازال يوري نسخة 25/12)، و يعاود النشر ولا يفرّغ الكاش باش تجي النسخة الجديدة.",
+   "waiting_on": null,
+   "changed_at": "2026-12-31T06:10:39Z"
   },
   {
    "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",
@@ -143,7 +152,7 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-31T05:34:34Z"
+   "changed_at": "2026-12-31T06:02:37Z"
   },
   {
    "agent_id": "agent-01MB571C99BHRF6QS80NJ49RSD",
@@ -160,8 +169,8 @@
    "grade": null,
    "subject": null,
    "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-31T05:41:08Z"
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-31T06:11:17Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

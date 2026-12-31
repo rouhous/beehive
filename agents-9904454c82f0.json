@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T06:07:10+04:00",
+ "updated_at": "2026-12-31T06:37:53+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-31T01:32:01Z"
+   "changed_at": "2026-12-31T02:28:08Z"
   },
   {
    "agent_id": "agent-01MB2Q989S4CVMP5Z8S92PT24B",
@@ -146,13 +146,22 @@
    "changed_at": "2026-12-30T10:46:09Z"
   },
   {
+   "agent_id": "agent-01MB4YJB1K2XGTQ69ZVD4XEB81",
+   "name": "فهرسة جوجل: noindex في الموقعين",
+   "grade": null,
+   "subject": null,
+   "task": "يجرد صفحات rouhous.com و myexams.rouhous.com و يطلّع اللي فيها noindex، يصنّفها مقصودة ولا لا، و يشيلو من الصفحات اللي لازم تبان في جوجل.",
+   "waiting_on": null,
+   "changed_at": "2026-12-31T02:36:58Z"
+  },
+  {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
    "name": "مراقب قناة Slack",
    "grade": null,
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-31T02:05:36Z"
+   "changed_at": "2026-12-31T02:34:38Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

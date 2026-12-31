@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T03:33:33+04:00",
+ "updated_at": "2026-12-31T04:04:19+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T23:26:27Z"
+   "changed_at": "2026-12-30T23:56:39Z"
   },
   {
    "agent_id": "agent-01MB2Q989S4CVMP5Z8S92PT24B",
@@ -128,13 +128,13 @@
    "changed_at": "2026-12-30T23:30:10Z"
   },
   {
-   "agent_id": "agent-01MB268CVB57BR803DAQW4BZHS",
-   "name": "شرح الحل: تنسيق و زر ✓",
+   "agent_id": "agent-01MB4N7F67K8YQSJTDTE99A105",
+   "name": "شرح الحل و زر ✓ (تسليم)",
    "grade": null,
    "subject": null,
-   "task": "يتأكد من الشكل الحيّ للصيغ و يكمّل زر ✓ بجانب كل سؤال يفتح شرح الحل بعد التصحيح في أوراق الاختبارات.",
+   "task": "يكمّل شغل شرح الحل في أوراق الاختبارات: يتأكد إن الصيغ بانت من جديد على ورقة 2324 أساسية سؤال 8، يصلّح سطر الخطوة 4، و يكمّل زر ✓ اللي يفتح الشرح بعد التصحيح.",
    "waiting_on": null,
-   "changed_at": "2026-12-30T13:27:44Z"
+   "changed_at": "2026-12-31T00:04:11Z"
   },
   {
    "agent_id": "agent-01MB30MKZKRNXXST61534QWXPH",

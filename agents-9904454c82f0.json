@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T18:24:24+04:00",
+ "updated_at": "2026-12-31T18:55:11+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-31T14:24:06Z"
+   "changed_at": "2026-12-31T14:53:54Z"
   },
   {
    "agent_id": "agent-01MB59V4Y58ES497APXX10KJPY",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "ينظّم درايف rouhous@gmail.com على هيكل «JAHEZ — Central Content Hub»: الموقع، الطالب من 1 لـ12، و المكتبة — بلا ما يستنّى موافقة على كل ملف.",
    "waiting_on": null,
-   "changed_at": "2026-12-31T14:22:59Z"
+   "changed_at": "2026-12-31T14:50:50Z"
   },
   {
    "agent_id": "agent-01MB5V5P8GP5P77BZ0DVBBN3WA",

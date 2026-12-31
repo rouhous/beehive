@@ -1,15 +1,6 @@
 {
- "updated_at": "2026-12-15T07:04:09+04:00",
+ "updated_at": "2027-01-01T02:36:46+04:00",
  "agents": [
-  {
-   "agent_id": "agent-01M9VRPEAG17JNB37WG6S7FXQD",
-   "name": "My Exams: أماكن الإعلانات",
-   "grade": null,
-   "subject": null,
-   "task": "يحدد أماكن الإعلانات في صفحات My Exams ويجهزها.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T02:58:30Z"
-  },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
    "name": "My Exams: متابعة البناء",
@@ -17,151 +8,178 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:58:24Z"
+   "changed_at": "2026-12-31T22:09:22Z"
   },
   {
-   "agent_id": "agent-01M9TSHZ3955AW3QKZQYCE5MKH",
-   "name": "أوراق إسلامية الوزارية: الصف 6",
+   "agent_id": "agent-01MB59V4Y58ES497APXX10KJPY",
+   "name": "إصلاحات واجهة الموقع",
    "grade": null,
    "subject": null,
-   "task": "يحوّل أوراق إسلامية الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
+   "task": "يصلّح الرئيسية: التوجيه الجديد، زر دخول، بطاقة عربي ١٢، شريط الاختبارات القادمة، و الجوال.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T20:17:51Z"
+   "changed_at": null
   },
   {
-   "agent_id": "agent-01M9TSR9NCB4J1H1MDMFPB7F6T",
-   "name": "أوراق إسلامية الوزارية: الصف 7",
+   "agent_id": "agent-01MB5WGN16QXP7CNX52R69ZPWB",
+   "name": "استرجاع تحاضير رياضيات 10 ف2 (v4)",
    "grade": null,
    "subject": null,
-   "task": "يحوّل أوراق إسلامية الوزارية للصف 7 لأوراق تفاعلية على اختباراتي.",
+   "task": "يقلّب على دفعة تحاضير رياضيات صف 10 فصل 2 (27 ملف، 78 حصة) اللي تسلّمت 24 ديسمبر، و يرجّع المسارات.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:11:05Z"
+   "changed_at": null
   },
   {
-   "agent_id": "agent-01M9TSJEXXBC4332EEG3RAD03Z",
-   "name": "أوراق اجتماعيات الوزارية: الصف 6",
+   "agent_id": "agent-01MB59PQ7W3JFY0F2CJXRF80S5",
+   "name": "الإضافة: نظام المدرسة + عدد الحصص",
    "grade": null,
    "subject": null,
-   "task": "يحوّل أوراق اجتماعيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
+   "task": "يزيد في إضافة نور زر فترة واحدة/فترتين و تعديل عدد الحصص من نشرات ٢٠٢٦/٢٠٢٧.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:27:47Z"
+   "changed_at": null
   },
   {
-   "agent_id": "agent-01M9QFG2QXDVPW54XJ9TK6P354",
-   "name": "أوراق الصف 6: عربي وإسلامية تفاعلية",
+   "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
+   "name": "بناء تطبيقات: الاختبارات ورحلتي",
    "grade": null,
    "subject": null,
-   "task": "يحوّل أوراق عربي وإسلامية الصف 6 لأوراق تفاعلية، ويبني امتحاناتهم التجريبية.",
+   "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:26:31Z"
+   "changed_at": null
   },
   {
-   "agent_id": "agent-01M9SCPYTWQ8E7RB2049C1894S",
-   "name": "أوراق العلوم الوزارية (متابعة)",
+   "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
+   "name": "بنك التحاضير: المتبقي غير الموقوف",
    "grade": null,
    "subject": null,
-   "task": "يكمّل تحويل أوراق الأحياء والفيزياء والكيمياء الوزارية للصفوف 8-12 لأوراق تفاعلية على اختباراتي.",
+   "task": "يكمّل مهارات ١٠ و تقنية ٥ و ١١ في بنك التحاضير و يسلّمهم ZIP.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T20:38:20Z"
+   "changed_at": null
   },
   {
-   "agent_id": "agent-01M9TG4GNB6EAW15Z1FRSJ4XJM",
-   "name": "أوراق الوزارة: الصف 5",
+   "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
+   "name": "بوابة المعلم: تطبيق مستقل",
    "grade": null,
    "subject": null,
-   "task": "يحوّل أوراق الوزارة للصف 5 لأوراق تفاعلية على اختباراتي.",
+   "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T21:44:09Z"
+   "changed_at": null
   },
   {
-   "agent_id": "agent-01M9TSJ05ZMF1GMSJXDJJ3SVHX",
-   "name": "أوراق رياضيات الوزارية: الصف 6",
+   "agent_id": "agent-01MB0TBQDK6RGS0SQ1FTEBMWPV",
+   "name": "بوابتا المعلم والطالب",
    "grade": null,
    "subject": null,
-   "task": "يحوّل أوراق رياضيات الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
+   "task": "يكمّل مكتبة الموقع: بوابتين، بحث داخلي، و بطاقات ملفات بلا روابط ميتة.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:42:44Z"
+   "changed_at": null
   },
   {
-   "agent_id": "agent-01M9TSJ14EZARXM06R4TF1NRSR",
-   "name": "أوراق علوم الوزارية: الصف 6",
+   "agent_id": "agent-01MB5674TKR3Z7TM6402V227YY",
+   "name": "تحاضير البنك ف٢: ترتيب + أرقام واتجاه",
    "grade": null,
    "subject": null,
-   "task": "يحوّل أوراق علوم الوزارية للصف 6 لأوراق تفاعلية على اختباراتي.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T02:15:48Z"
+   "task": "يعيد ترتيب «تحاضير البنك» و يطبّق قواعد الأرقام و الاتجاه، و يبعث تقرير أولي قبل التعديل الجماعي.",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": null
   },
   {
-   "agent_id": "agent-01M9TSJFV2WNZ82MEFVTY552WB",
-   "name": "الإنجليزي الصف 6: تدريب واختبارات وحدات",
+   "agent_id": "agent-01MB5ZC7GKH7SHJX2RERCDZWMM",
+   "name": "تنظيم الدرايف JAHEZ (تنفيذنا)",
    "grade": null,
    "subject": null,
-   "task": "يبني تدريب واختبارات وحدات لالإنجليزي الصف 6 على الموقع.",
+   "task": "ينظّم درايف rouhous@gmail.com على هيكل «JAHEZ — Central Content Hub»: الموقع، الطالب من 1 لـ12، و المكتبة — بلا ما يستنّى موافقة على كل ملف.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:56:01Z"
+   "changed_at": null
   },
   {
-   "agent_id": "agent-01M9TSTXF57GRQ4N1AM2RAJTYR",
-   "name": "الإنجليزي الصف 7: تدريب واختبارات وحدات",
+   "agent_id": "agent-01MB5V5P8GP5P77BZ0DVBBN3WA",
+   "name": "تنظيم الدرايف عبر ChatGPT",
    "grade": null,
    "subject": null,
-   "task": "يبني تدريب واختبارات وحدات لالإنجليزي الصف 7 على الموقع.",
+   "task": "يفتح ChatGPT بحسابك، يقرا آخر اقتراح لتنظيم الدرايف، و يطلب منو ينفّذو — المكتبة، مراجعات المواد، و مجلدات المنصات.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T22:28:59Z"
+   "changed_at": null
   },
   {
-   "agent_id": "agent-01M9V2PRQRMTE11Q8CP4QGFVCZ",
-   "name": "الحلقة 1: كمّل قطع الفم والتركيب",
+   "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",
+   "name": "تنظيم الدرايف: هيكل JAHEZ معدّلًا على المبني",
    "grade": null,
    "subject": null,
-   "task": "يكمّل قطع حركة الفم لباقي الحلقة ويركّبها في فيديو واحد.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T02:47:50Z"
+   "task": "ينفّذ هيكل JAHEZ على الدرايف بعد ما تعرض الخطة عليه — بلا حذف.",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": null
   },
   {
-   "agent_id": "agent-01M9VNKXV64GST3T7N4HBYMSGG",
-   "name": "الدفتر: بناء نسخة الإعلانات",
+   "agent_id": "agent-01MB56RHXARWWE9MQ5JB3WNZPP",
+   "name": "جرد «تحاضير» وحذف القديم",
    "grade": null,
    "subject": null,
-   "task": "يبني نسخة الدفتر بالإعلانات الحقيقية ويبعثها لتجربتك.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T01:43:11Z"
+   "task": "يجرد مجلد تحاضير و يحذف القديم للسلة، و يبعث تقرير.",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": null
   },
   {
-   "agent_id": "agent-01M9TTQ4R4FBFJQKET1H8753XD",
-   "name": "الصف 8: تدريب واختبارات وحدات",
+   "agent_id": "agent-01MB53V8XKS9SQJG4SDHB7TFA0",
+   "name": "حقيبة المعلم — رياضيات ١٢",
    "grade": null,
    "subject": null,
-   "task": "يبني تدريب واختبارات وحدات لالصف 8 على الموقع.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T02:28:04Z"
+   "task": "ينفّذ البند الأول من خطة تطوير الموقع في مادة الرياضيات: يجهّز حقيبة المعلم لصف 12.",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": null
   },
   {
-   "agent_id": "agent-01M9VQF8H5ATT6TG1X01X48ST7",
-   "name": "تطبيق الإنجليزي: الحجم وخطة التحديث",
+   "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
+   "name": "رياضيات ١٢: مراجعة + وزارية تفاعلية بشرح",
    "grade": null,
    "subject": null,
-   "task": "يشوف حجم تطبيق الإنجليزي ويخطط لتحديث من السيرفر بدل نسخة جديدة.",
+   "task": "يبني مراجعة و اختبارات وزارية تفاعلية لرياضيات ١٢ أساسية و متقدمة مع شرح الحل.",
    "waiting_on": null,
-   "changed_at": "2026-12-15T02:12:16Z"
+   "changed_at": "2026-12-31T21:32:24Z"
   },
   {
-   "agent_id": "agent-01M9VN5H1036G3FE3X9SHEYF30",
-   "name": "سياسة الخصوصية لإعلانات جاهز",
+   "agent_id": "agent-01MB56Y5T8GMN0N7P5W4Q3YEBH",
+   "name": "عيّنة تحاضير: عربي · إسلامية · رياضيات · إنجليزي",
    "grade": null,
    "subject": null,
-   "task": "يحدّث سياسة الخصوصية لأجل الإعلانات وينشرها.",
-   "waiting_on": null,
-   "changed_at": "2026-12-15T01:38:49Z"
+   "task": "يبني ٤ تحاضير عيّنة، درس لكل مادة، من الكتب الرسمية.",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": null
   },
   {
-   "agent_id": "agent-01M9TF516892VKEMAV5D2RK9A6",
-   "name": "مطابقة العربي 5-12 على نسخة 2026",
+   "agent_id": "agent-01MB4YJB1K2XGTQ69ZVD4XEB81",
+   "name": "فهرسة جوجل: noindex في الموقعين",
    "grade": null,
    "subject": null,
-   "task": "يطابق أوراق العربي للصفوف 5-12 على وثيقة 2026، صف بصف، ويبلغك قبل ما يبدل كل صف.",
+   "task": "يجرد صفحات rouhous.com و myexams.rouhous.com و يطلّع اللي فيها noindex، يصنّفها مقصودة ولا لا، و يشيلو من الصفحات اللي لازم تبان في جوجل.",
    "waiting_on": null,
-   "changed_at": "2026-12-14T20:14:13Z"
+   "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MB5WYQDP2SD9V1QGGWXZ5NNQ",
+   "name": "مهمة الدرايف إلى جاهز في باتشات",
+   "grade": null,
+   "subject": null,
+   "task": "يبعث مهمة تنظيم الدرايف لوكيل «جاهز» في باتشات و يرجع بالجواب.",
+   "waiting_on": null,
+   "changed_at": "2026-12-31T21:03:56Z"
+  },
+  {
+   "agent_id": "agent-01MB571C99BHRF6QS80NJ49RSD",
+   "name": "نشرات توزيع المنهج ٢٠٢٦/٢٠٢٧",
+   "grade": null,
+   "subject": null,
+   "task": "يلوج على نشرات توزيع الوحدات و الحصص ٢٠٢٦/٢٠٢٧ و يجرد اللي لقاه.",
+   "waiting_on": null,
+   "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MB59V1ZBV8R1NP4ZX59MM60S",
+   "name": "نقل الإضافة إلى بوابة المعلم",
+   "grade": null,
+   "subject": null,
+   "task": "ينقل واجهة إضافة نور كاملة لبوابة المعلم و يخلّي أيقونة رقيقة في نور.",
+   "waiting_on": null,
+   "changed_at": null
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

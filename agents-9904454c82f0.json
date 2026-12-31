@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T08:40:51+04:00",
+ "updated_at": "2026-12-31T09:42:14+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,34 +8,25 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2026-12-31T04:29:18Z"
+   "changed_at": "2026-12-31T05:30:05Z"
   },
   {
-   "agent_id": "agent-01MB2Q989S4CVMP5Z8S92PT24B",
-   "name": "البحث داخل محتوى الملفات في المكتبات",
-   "grade": null,
-   "subject": null,
-   "task": "يبني فهرس نص لكل ملف PDF و يخلّي البحث في مكتبة الموقع و بوابتي المعلم و الطالب يلقى الكلمات داخل الملف مو في الاسم برك.",
-   "waiting_on": null,
-   "changed_at": "2026-12-30T17:47:43Z"
-  },
-  {
-   "agent_id": "agent-01MAPMNPZQSY91ECSY75DGKJE6",
-   "name": "العلوم صف ٨: مراجعة + اختبارات تجريبية",
+   "agent_id": "agent-01MB59V4Y58ES497APXX10KJPY",
+   "name": "إصلاحات واجهة الموقع",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-31T05:41:57Z"
   },
   {
-   "agent_id": "agent-01MANYCHKSDR4CWGS5G3QTMS3M",
-   "name": "الفيزياء صف ١٠: مراجعة + اختبارات تجريبية",
+   "agent_id": "agent-01MB59PQ7W3JFY0F2CJXRF80S5",
+   "name": "الإضافة: نظام المدرسة + عدد الحصص",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2026-12-31T05:42:09Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -56,15 +47,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MB2SNBYNRGS5CNS9XGJTSC7T",
-   "name": "بوابة المدير: رابط الموقع + وصف المتجر",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-30T17:10:49Z"
-  },
-  {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
    "name": "بوابة المعلم: تطبيق مستقل",
    "grade": null,
@@ -83,40 +65,31 @@
    "changed_at": "2026-12-31T02:46:43Z"
   },
   {
-   "agent_id": "agent-01MB2P6WKT394Y7T4Y0GM4GBJW",
-   "name": "بوستر و ستوري v3: صور تشرح الأزرار",
-   "grade": null,
-   "subject": null,
-   "task": "يزيد على بوستر جاهز للاختبارات و الستوري ثلاث صور من الورقة الحيّة تشرح «؟» للقانون و «✓» لشرح الحل و شريط الرسم، و يعاود يبني البوستر و 4 شرائح ستوري.",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-30T10:22:24Z"
-  },
-  {
    "agent_id": "agent-01MB5674TKR3Z7TM6402V227YY",
    "name": "تحاضير البنك ف٢: ترتيب + أرقام واتجاه",
    "grade": null,
    "subject": null,
    "task": "يعيد ترتيب «تحاضير البنك» و يطبّق قواعد الأرقام و الاتجاه، و يبعث تقرير أولي قبل التعديل الجماعي.",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-31T04:40:42Z"
+   "changed_at": "2026-12-31T05:07:10Z"
   },
   {
-   "agent_id": "agent-01MAVM0H41DPF09X6WQTN39P9J",
-   "name": "تدقيق أوراق صف ١٢ — بقية المواد",
+   "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",
+   "name": "تنظيم الدرايف: هيكل JAHEZ معدّلًا على المبني",
    "grade": null,
    "subject": null,
    "task": "—",
-   "waiting_on": null,
-   "changed_at": null
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-31T05:22:21Z"
   },
   {
-   "agent_id": "agent-01M9Z3BV4K8VKDZ5VYCA5PS3E1",
-   "name": "حزمة ترويج للموقع والتطبيقات",
+   "agent_id": "agent-01MB56RHXARWWE9MQ5JB3WNZPP",
+   "name": "جرد «تحاضير» وحذف القديم",
    "grade": null,
    "subject": null,
-   "task": "يجهّز منشورات وبوسترات للترويج للموقع والتطبيقات بروابط تنزيل مباشرة.",
-   "waiting_on": null,
-   "changed_at": null
+   "task": "—",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-31T04:54:44Z"
   },
   {
    "agent_id": "agent-01MB53V8XKS9SQJG4SDHB7TFA0",
@@ -128,40 +101,22 @@
    "changed_at": "2026-12-31T04:01:39Z"
   },
   {
-   "agent_id": "agent-01MB2SJ03QQSGVZ60QS9702BTS",
-   "name": "رياضيات ١١ ف٢: كتاب + منع التحضير بلا كتاب",
-   "grade": null,
-   "subject": null,
-   "task": "—",
-   "waiting_on": null,
-   "changed_at": "2026-12-30T17:26:03Z"
-  },
-  {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
    "name": "رياضيات ١٢: مراجعة + وزارية تفاعلية بشرح",
    "grade": null,
    "subject": null,
    "task": "—",
    "waiting_on": null,
-   "changed_at": "2026-12-31T03:30:35Z"
+   "changed_at": "2026-12-31T05:30:47Z"
   },
   {
-   "agent_id": "agent-01MB4N7F67K8YQSJTDTE99A105",
-   "name": "شرح الحل و زر ✓ (تسليم)",
+   "agent_id": "agent-01MB56Y5T8GMN0N7P5W4Q3YEBH",
+   "name": "عيّنة تحاضير: عربي · إسلامية · رياضيات · إنجليزي",
    "grade": null,
    "subject": null,
-   "task": "يكمّل شغل شرح الحل في أوراق الاختبارات: يتأكد إن الصيغ بانت من جديد على ورقة 2324 أساسية سؤال 8، يصلّح سطر الخطوة 4، و يكمّل زر ✓ اللي يفتح الشرح بعد التصحيح.",
-   "waiting_on": null,
-   "changed_at": "2026-12-31T00:12:08Z"
-  },
-  {
-   "agent_id": "agent-01MB30MKZKRNXXST61534QWXPH",
-   "name": "عداد زيارات موقع مراجعة الرياضيات",
-   "grade": null,
-   "subject": null,
-   "task": "يرجّع رابط عداد الزيارات على موقع مراجعة الرياضيات و يبعثو لحسام.",
-   "waiting_on": null,
-   "changed_at": "2026-12-30T10:46:09Z"
+   "task": "—",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2026-12-31T04:57:59Z"
   },
   {
    "agent_id": "agent-01MB4YJB1K2XGTQ69ZVD4XEB81",
@@ -179,7 +134,7 @@
    "subject": null,
    "task": "يراجع آخر محادثة في ChatGPT و Gemini و محادثتين أخريين، و يعطي ملاحظات و تصوّر — بلا ما ينشر و لا يبدّل شيء.",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2026-12-31T04:26:49Z"
+   "changed_at": "2026-12-31T05:16:30Z"
   },
   {
    "agent_id": "agent-01MA97KTW36THE05J772ARMFB8",
@@ -188,7 +143,25 @@
    "subject": null,
    "task": "يقرا رسائل القناة ويوصلها",
    "waiting_on": null,
-   "changed_at": "2026-12-31T04:32:35Z"
+   "changed_at": "2026-12-31T05:34:34Z"
+  },
+  {
+   "agent_id": "agent-01MB571C99BHRF6QS80NJ49RSD",
+   "name": "نشرات توزيع المنهج ٢٠٢٦/٢٠٢٧",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-31T04:59:01Z"
+  },
+  {
+   "agent_id": "agent-01MB59V1ZBV8R1NP4ZX59MM60S",
+   "name": "نقل الإضافة إلى بوابة المعلم",
+   "grade": null,
+   "subject": null,
+   "task": "—",
+   "waiting_on": null,
+   "changed_at": "2026-12-31T05:41:08Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

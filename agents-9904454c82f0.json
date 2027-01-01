@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T23:35:59+04:00",
+ "updated_at": "2027-01-02T00:06:38+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -65,6 +65,15 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MB9CB25XW4RED45QXY1YZ429",
+   "name": "تفكيك يلا بورد بطريقة replica-recon",
+   "grade": null,
+   "subject": null,
+   "task": "يشغّل طريقة replica-recon على تطبيق يلا بورد و يطلّع خريطة إعادة البناء.",
+   "waiting_on": null,
+   "changed_at": "2027-01-01T20:06:07Z"
+  },
+  {
    "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",
    "name": "تنظيم الدرايف: هيكل JAHEZ معدّلًا على المبني",
    "grade": null,
@@ -81,6 +90,15 @@
    "task": "يشيل «الرفيق» من تطبيق رحلتي، يخلّي طلب الميكروفون عند أول استعمال، و يصلّح مهارة النطق.",
    "waiting_on": null,
    "changed_at": "2027-01-01T19:35:52Z"
+  },
+  {
+   "agent_id": "agent-01MB9C8M1YF3FJSBDGJKA4T9QB",
+   "name": "رحلتي: ترخيص و تحديث إجباري و بوّابة Play",
+   "grade": null,
+   "subject": null,
+   "task": "يزيد في رحلتي التحديث و إغلاق الميزة بعد عدد مستخدمين ولا مدة تجربة، مع تحديث إجباري و تنصيب من Play برك.",
+   "waiting_on": null,
+   "changed_at": null
   },
   {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",

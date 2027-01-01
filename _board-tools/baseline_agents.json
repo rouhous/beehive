@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T18:59:08+04:00",
+ "updated_at": "2027-01-01T21:02:11+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "ينقل المهمة من آخر محادثة في ChatGPT و يكمّلها في AI Studio بعد ما خلصت حصة ChatGPT.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T14:57:25Z"
+   "changed_at": "2027-01-01T15:14:09Z"
   },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -44,7 +44,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T13:23:01Z"
+   "changed_at": "2027-01-01T17:01:57Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -83,15 +83,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MB8TGQ3473T9GBN8PH9J27E2",
-   "name": "تفكيك REA ليلا بورد",
-   "grade": null,
-   "subject": null,
-   "task": "يثبّت أداة REA و يفكّك ملف يلا بورد باش يطلّع خريطة الوحدات و صيغة ملف الدرس و كيفاش يخدم محرك السبورة.",
-   "waiting_on": null,
-   "changed_at": "2027-01-01T14:38:40Z"
-  },
-  {
    "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",
    "name": "تنظيم الدرايف: هيكل JAHEZ معدّلًا على المبني",
    "grade": null,
@@ -116,7 +107,7 @@
    "subject": null,
    "task": "يبني مراجعة و اختبارات وزارية تفاعلية لرياضيات ١٢ أساسية و متقدمة مع شرح الحل.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T13:34:07Z"
+   "changed_at": "2027-01-01T15:34:17Z"
   },
   {
    "agent_id": "agent-01MB7P2A434KXMMRF1S7AXWZKX",
@@ -144,6 +135,15 @@
    "task": "يفحص حزمة تطبيق يلا بورد من الداخل و يقول شنوة ينجم يتاخذ منها.",
    "waiting_on": null,
    "changed_at": "2027-01-01T13:38:23Z"
+  },
+  {
+   "agent_id": "agent-01MB9333K7XHFRZV4WGKSV3A5X",
+   "name": "فحص خريطة الموقع في Search Console",
+   "grade": null,
+   "subject": null,
+   "task": "يقرا حالة خريطة الموقع في Google Search Console لموقع rouhous.github.io و يبلّغ بالنتيجة.",
+   "waiting_on": "ينتظر جهة خارجية",
+   "changed_at": "2027-01-01T17:02:02Z"
   },
   {
    "agent_id": "agent-01MB88T26AS3VAQ8SY7DVH282H",

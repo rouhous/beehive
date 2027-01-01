@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T17:26:53+04:00",
+ "updated_at": "2027-01-01T17:57:34+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -74,13 +74,22 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MB8QR76N0KESWME2Z0SFQY81",
+   "name": "خلاصة أبحاث المواقع العمانية",
+   "grade": null,
+   "subject": null,
+   "task": "يلخّص اللي تقدّمو المواقع التعليمية العمانية للمعلم و يرتّب اللي يستحق يتزاد عندنا.",
+   "waiting_on": null,
+   "changed_at": "2027-01-01T13:43:04Z"
+  },
+  {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
    "name": "رياضيات ١٢: مراجعة + وزارية تفاعلية بشرح",
    "grade": null,
    "subject": null,
    "task": "يبني مراجعة و اختبارات وزارية تفاعلية لرياضيات ١٢ أساسية و متقدمة مع شرح الحل.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T11:33:50Z"
+   "changed_at": "2027-01-01T13:34:07Z"
   },
   {
    "agent_id": "agent-01MB7P2A434KXMMRF1S7AXWZKX",
@@ -99,6 +108,15 @@
    "task": "يولّد ٢١ صورة تعليمية ثلاثية الأبعاد لدروس الثانوي، بلا نص عربي داخل الصورة.",
    "waiting_on": null,
    "changed_at": "2027-01-01T06:44:27Z"
+  },
+  {
+   "agent_id": "agent-01MB8QD9JTMRPMA86KVP1FPN38",
+   "name": "فحص حزمة يلا بورد",
+   "grade": null,
+   "subject": null,
+   "task": "يفحص حزمة تطبيق يلا بورد من الداخل و يقول شنوة ينجم يتاخذ منها.",
+   "waiting_on": null,
+   "changed_at": "2027-01-01T13:38:23Z"
   },
   {
    "agent_id": "agent-01MB88T26AS3VAQ8SY7DVH282H",
@@ -125,7 +143,7 @@
    "subject": null,
    "task": "ينشر في مجموعة باتشات النصوص اللي تجيه من الوكيل الرئيسي حرفيًا، و يرجّع الرد.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T13:26:41Z"
+   "changed_at": "2027-01-01T13:49:36Z"
   },
   {
    "agent_id": "agent-01MB571C99BHRF6QS80NJ49RSD",
@@ -143,7 +161,7 @@
    "subject": null,
    "task": "ينقل واجهة إضافة نور كاملة لبوابة المعلم و يخلّي أيقونة رقيقة في نور.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T13:25:02Z"
+   "changed_at": "2027-01-01T13:56:34Z"
   },
   {
    "agent_id": "agent-01MB7S2YN9T3J46PF23R46S0NX",

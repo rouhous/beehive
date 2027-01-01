@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T09:15:25+04:00",
+ "updated_at": "2027-01-01T11:18:21+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T05:13:43Z"
+   "changed_at": "2027-01-01T07:04:42Z"
   },
   {
    "agent_id": "agent-01MB7RPEVGGCKWCWDSNH8JX6SY",
@@ -16,17 +16,8 @@
    "grade": null,
    "subject": null,
    "task": "يعمّر قسم «ملخصات و ملفات عامة» في صفحة ملخصات المادة بملفات المراجعة و الملخصات، بداية بصف ١٢.",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2027-01-01T05:02:45Z"
-  },
-  {
-   "agent_id": "agent-01MB59V4Y58ES497APXX10KJPY",
-   "name": "إصلاحات واجهة الموقع",
-   "grade": null,
-   "subject": null,
-   "task": "يصلّح الرئيسية: التوجيه الجديد، زر دخول، بطاقة عربي ١٢، شريط الاختبارات القادمة، و الجوال.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T04:53:24Z"
+   "changed_at": "2027-01-01T07:07:48Z"
   },
   {
    "agent_id": "agent-01MB5WGN16QXP7CNX52R69ZPWB",
@@ -34,15 +25,6 @@
    "grade": null,
    "subject": null,
    "task": "يقلّب على دفعة تحاضير رياضيات صف 10 فصل 2 (27 ملف، 78 حصة) اللي تسلّمت 24 ديسمبر، و يرجّع المسارات.",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MB59PQ7W3JFY0F2CJXRF80S5",
-   "name": "الإضافة: نظام المدرسة + عدد الحصص",
-   "grade": null,
-   "subject": null,
-   "task": "يزيد في إضافة نور زر فترة واحدة/فترتين و تعديل عدد الحصص من نشرات ٢٠٢٦/٢٠٢٧.",
    "waiting_on": null,
    "changed_at": null
   },
@@ -125,7 +107,7 @@
    "subject": null,
    "task": "يبني مراجعة و اختبارات وزارية تفاعلية لرياضيات ١٢ أساسية و متقدمة مع شرح الحل.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T03:33:06Z"
+   "changed_at": "2027-01-01T05:33:14Z"
   },
   {
    "agent_id": "agent-01MB7P2A434KXMMRF1S7AXWZKX",
@@ -133,8 +115,26 @@
    "grade": null,
    "subject": null,
    "task": "يصلّح مزامنة الشفاه في مقطع الأفاتار و يدمجو مع فيديو البطاقات في فيديو واحد ١٠٨٠×١٩٢٠.",
-   "waiting_on": "ينتظر ردك أو قرارك",
+   "waiting_on": null,
    "changed_at": "2027-01-01T04:41:53Z"
+  },
+  {
+   "agent_id": "agent-01MB7ZRSTQA6FETBBTW3P0D17J",
+   "name": "صور الدروس ٣د",
+   "grade": null,
+   "subject": null,
+   "task": "يولّد ٢١ صورة تعليمية ثلاثية الأبعاد لدروس الثانوي، بلا نص عربي داخل الصورة.",
+   "waiting_on": null,
+   "changed_at": "2027-01-01T06:44:27Z"
+  },
+  {
+   "agent_id": "agent-01MB7ZZAHNZC3R37NAVM7K39FK",
+   "name": "مكتبة الصور في الدرايف",
+   "grade": null,
+   "subject": null,
+   "task": "يبني مكتبة صور دائمة في الدرايف مرتّبة بالمادة، و يجمع فيها صور المشروع من المستودعات و الدروس.",
+   "waiting_on": null,
+   "changed_at": "2027-01-01T07:17:37Z"
   },
   {
    "agent_id": "agent-01MB5WYQDP2SD9V1QGGWXZ5NNQ",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يبعث مهمة تنظيم الدرايف لوكيل «جاهز» في باتشات و يرجع بالجواب.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T05:07:01Z"
+   "changed_at": "2027-01-01T06:52:02Z"
   },
   {
    "agent_id": "agent-01MB571C99BHRF6QS80NJ49RSD",

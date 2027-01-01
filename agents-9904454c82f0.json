@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T07:43:09+04:00",
+ "updated_at": "2027-01-01T08:13:58+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T03:42:56Z"
+   "changed_at": "2027-01-01T04:12:55Z"
   },
   {
    "agent_id": "agent-01MB59V4Y58ES497APXX10KJPY",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "يكمّل مهارات ١٠ و تقنية ٥ و ١١ في بنك التحاضير و يسلّمهم ZIP.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2027-01-01T04:01:13Z"
   },
   {
    "agent_id": "agent-01M9Z2D3JJPZA4GQSQDA5F9KZT",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "ينظّم درايف rouhous@gmail.com على هيكل «JAHEZ — Central Content Hub»: الموقع، الطالب من 1 لـ12، و المكتبة — بلا ما يستنّى موافقة على كل ملف.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2027-01-01T04:10:45Z"
   },
   {
    "agent_id": "agent-01MB5V5P8GP5P77BZ0DVBBN3WA",
@@ -119,15 +119,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MB53V8XKS9SQJG4SDHB7TFA0",
-   "name": "حقيبة المعلم — رياضيات ١٢",
-   "grade": null,
-   "subject": null,
-   "task": "ينفّذ البند الأول من خطة تطوير الموقع في مادة الرياضيات: يجهّز حقيبة المعلم لصف 12.",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
-  },
-  {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
    "name": "رياضيات ١٢: مراجعة + وزارية تفاعلية بشرح",
    "grade": null,
@@ -135,6 +126,15 @@
    "task": "يبني مراجعة و اختبارات وزارية تفاعلية لرياضيات ١٢ أساسية و متقدمة مع شرح الحل.",
    "waiting_on": null,
    "changed_at": "2027-01-01T03:33:06Z"
+  },
+  {
+   "agent_id": "agent-01MB7P2A434KXMMRF1S7AXWZKX",
+   "name": "سؤال اليوم: دمج ومزامنة",
+   "grade": null,
+   "subject": null,
+   "task": "يصلّح مزامنة الشفاه في مقطع الأفاتار و يدمجو مع فيديو البطاقات في فيديو واحد ١٠٨٠×١٩٢٠.",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2027-01-01T03:57:03Z"
   },
   {
    "agent_id": "agent-01MB56Y5T8GMN0N7P5W4Q3YEBH",

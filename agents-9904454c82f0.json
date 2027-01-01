@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T15:55:45+04:00",
+ "updated_at": "2027-01-01T16:25:22+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -65,15 +65,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MB5ZC7GKH7SHJX2RERCDZWMM",
-   "name": "تنظيم الدرايف JAHEZ (تنفيذنا)",
-   "grade": null,
-   "subject": null,
-   "task": "ينظّم درايف rouhous@gmail.com على هيكل «JAHEZ — Central Content Hub»: الموقع، الطالب من 1 لـ12، و المكتبة — بلا ما يستنّى موافقة على كل ملف.",
-   "waiting_on": null,
-   "changed_at": "2027-01-01T04:10:45Z"
-  },
-  {
    "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",
    "name": "تنظيم الدرايف: هيكل JAHEZ معدّلًا على المبني",
    "grade": null,
@@ -116,7 +107,7 @@
    "subject": null,
    "task": "يقرا ردود وكيل «جاهز» في مجموعة باتشات و يبلّغ باللي يوصل — بلا ما يبعث هو حاجة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T11:39:10Z"
+   "changed_at": "2027-01-01T12:20:06Z"
   },
   {
    "agent_id": "agent-01MB88T26AS3VAQ8SY7DVH282H",

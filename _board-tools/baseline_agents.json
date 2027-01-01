@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T08:13:58+04:00",
+ "updated_at": "2027-01-01T08:44:37+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,16 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T04:12:55Z"
+   "changed_at": "2027-01-01T04:43:24Z"
+  },
+  {
+   "agent_id": "agent-01MB7RPEVGGCKWCWDSNH8JX6SY",
+   "name": "revfiles: روابط المراجعة والملخصات",
+   "grade": null,
+   "subject": null,
+   "task": "يعمّر قسم «ملخصات و ملفات عامة» في صفحة ملخصات المادة بملفات المراجعة و الملخصات، بداية بصف ١٢.",
+   "waiting_on": null,
+   "changed_at": "2027-01-01T04:44:13Z"
   },
   {
    "agent_id": "agent-01MB59V4Y58ES497APXX10KJPY",
@@ -17,7 +26,7 @@
    "subject": null,
    "task": "يصلّح الرئيسية: التوجيه الجديد، زر دخول، بطاقة عربي ١٢، شريط الاختبارات القادمة، و الجوال.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2027-01-01T04:44:27Z"
   },
   {
    "agent_id": "agent-01MB5WGN16QXP7CNX52R69ZPWB",
@@ -134,7 +143,7 @@
    "subject": null,
    "task": "يصلّح مزامنة الشفاه في مقطع الأفاتار و يدمجو مع فيديو البطاقات في فيديو واحد ١٠٨٠×١٩٢٠.",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2027-01-01T03:57:03Z"
+   "changed_at": "2027-01-01T04:41:53Z"
   },
   {
    "agent_id": "agent-01MB56Y5T8GMN0N7P5W4Q3YEBH",

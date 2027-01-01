@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T16:25:22+04:00",
+ "updated_at": "2027-01-01T16:56:13+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -107,7 +107,7 @@
    "subject": null,
    "task": "يقرا ردود وكيل «جاهز» في مجموعة باتشات و يبلّغ باللي يوصل — بلا ما يبعث هو حاجة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T12:20:06Z"
+   "changed_at": "2027-01-01T12:40:32Z"
   },
   {
    "agent_id": "agent-01MB88T26AS3VAQ8SY7DVH282H",
@@ -117,6 +117,15 @@
    "task": "يبني مشروع Google Cloud «Jahez Dashboard» و يربطو بـAdSense و AdMob و Play Console، و يسلّم المفاتيح في الخزنة.",
    "waiting_on": null,
    "changed_at": "2027-01-01T10:16:14Z"
+  },
+  {
+   "agent_id": "agent-01MB8N227KP1WFP0WRVEKZCT9Z",
+   "name": "مقترح تطوير الإضافة مع ChatGPT",
+   "grade": null,
+   "subject": null,
+   "task": "يقرا مقترح ChatGPT لتطوير الإضافة في نظام العمل الجديد و يرجّع خلاصتو الأمينة.",
+   "waiting_on": null,
+   "changed_at": "2027-01-01T12:56:05Z"
   },
   {
    "agent_id": "agent-01MB7ZZAHNZC3R37NAVM7K39FK",

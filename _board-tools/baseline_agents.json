@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T21:02:11+04:00",
+ "updated_at": "2027-01-01T23:35:59+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -27,24 +27,6 @@
    "task": "يعمّر قسم «ملخصات و ملفات عامة» في صفحة ملخصات المادة بملفات المراجعة و الملخصات، بداية بصف ١٢.",
    "waiting_on": null,
    "changed_at": "2027-01-01T07:07:48Z"
-  },
-  {
-   "agent_id": "agent-01MB8VS2H1HXADRSRHM3YA4YGS",
-   "name": "بحث السبورات المفتوحة",
-   "grade": null,
-   "subject": null,
-   "task": "يلوج على سبورات تعليمية مفتوحة المصدر تصلح لسبورة معلم عربية تخدم بلا إنترنت على الويب و الهاتف.",
-   "waiting_on": null,
-   "changed_at": "2027-01-01T14:53:14Z"
-  },
-  {
-   "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
-   "name": "بناء تطبيقات: الاختبارات ورحلتي",
-   "grade": null,
-   "subject": null,
-   "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
-   "waiting_on": null,
-   "changed_at": "2027-01-01T17:01:57Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -92,13 +74,13 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MB8QR76N0KESWME2Z0SFQY81",
-   "name": "خلاصة أبحاث المواقع العمانية",
+   "agent_id": "agent-01MB9BT97QWRNRFHSDJ87AKXCK",
+   "name": "رحلتي: إزالة الرفيق و إصلاح النطق",
    "grade": null,
    "subject": null,
-   "task": "يلخّص اللي تقدّمو المواقع التعليمية العمانية للمعلم و يرتّب اللي يستحق يتزاد عندنا.",
+   "task": "يشيل «الرفيق» من تطبيق رحلتي، يخلّي طلب الميكروفون عند أول استعمال، و يصلّح مهارة النطق.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T13:43:04Z"
+   "changed_at": "2027-01-01T19:35:52Z"
   },
   {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
@@ -107,7 +89,7 @@
    "subject": null,
    "task": "يبني مراجعة و اختبارات وزارية تفاعلية لرياضيات ١٢ أساسية و متقدمة مع شرح الحل.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T15:34:17Z"
+   "changed_at": "2027-01-01T19:34:44Z"
   },
   {
    "agent_id": "agent-01MB7P2A434KXMMRF1S7AXWZKX",
@@ -126,24 +108,6 @@
    "task": "يولّد ٢١ صورة تعليمية ثلاثية الأبعاد لدروس الثانوي، بلا نص عربي داخل الصورة.",
    "waiting_on": null,
    "changed_at": "2027-01-01T06:44:27Z"
-  },
-  {
-   "agent_id": "agent-01MB8QD9JTMRPMA86KVP1FPN38",
-   "name": "فحص حزمة يلا بورد",
-   "grade": null,
-   "subject": null,
-   "task": "يفحص حزمة تطبيق يلا بورد من الداخل و يقول شنوة ينجم يتاخذ منها.",
-   "waiting_on": null,
-   "changed_at": "2027-01-01T13:38:23Z"
-  },
-  {
-   "agent_id": "agent-01MB9333K7XHFRZV4WGKSV3A5X",
-   "name": "فحص خريطة الموقع في Search Console",
-   "grade": null,
-   "subject": null,
-   "task": "يقرا حالة خريطة الموقع في Google Search Console لموقع rouhous.github.io و يبلّغ بالنتيجة.",
-   "waiting_on": "ينتظر جهة خارجية",
-   "changed_at": "2027-01-01T17:02:02Z"
   },
   {
    "agent_id": "agent-01MB88T26AS3VAQ8SY7DVH282H",

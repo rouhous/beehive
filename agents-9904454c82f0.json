@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T08:44:37+04:00",
+ "updated_at": "2027-01-01T09:15:25+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T04:43:24Z"
+   "changed_at": "2027-01-01T05:13:43Z"
   },
   {
    "agent_id": "agent-01MB7RPEVGGCKWCWDSNH8JX6SY",
@@ -16,8 +16,8 @@
    "grade": null,
    "subject": null,
    "task": "يعمّر قسم «ملخصات و ملفات عامة» في صفحة ملخصات المادة بملفات المراجعة و الملخصات، بداية بصف ١٢.",
-   "waiting_on": null,
-   "changed_at": "2027-01-01T04:44:13Z"
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2027-01-01T05:02:45Z"
   },
   {
    "agent_id": "agent-01MB59V4Y58ES497APXX10KJPY",
@@ -26,7 +26,7 @@
    "subject": null,
    "task": "يصلّح الرئيسية: التوجيه الجديد، زر دخول، بطاقة عربي ١٢، شريط الاختبارات القادمة، و الجوال.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T04:44:27Z"
+   "changed_at": "2027-01-01T04:53:24Z"
   },
   {
    "agent_id": "agent-01MB5WGN16QXP7CNX52R69ZPWB",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "يبني بوابة المعلم كتطبيق وحدو: دخول بجوجل، وطلب كود تفعيل بعد الاشتراك.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2027-01-01T05:09:11Z"
   },
   {
    "agent_id": "agent-01MB0TBQDK6RGS0SQ1FTEBMWPV",
@@ -119,15 +119,6 @@
    "changed_at": null
   },
   {
-   "agent_id": "agent-01MB56RHXARWWE9MQ5JB3WNZPP",
-   "name": "جرد «تحاضير» وحذف القديم",
-   "grade": null,
-   "subject": null,
-   "task": "يجرد مجلد تحاضير و يحذف القديم للسلة، و يبعث تقرير.",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
-  },
-  {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
    "name": "رياضيات ١٢: مراجعة + وزارية تفاعلية بشرح",
    "grade": null,
@@ -146,22 +137,13 @@
    "changed_at": "2027-01-01T04:41:53Z"
   },
   {
-   "agent_id": "agent-01MB56Y5T8GMN0N7P5W4Q3YEBH",
-   "name": "عيّنة تحاضير: عربي · إسلامية · رياضيات · إنجليزي",
-   "grade": null,
-   "subject": null,
-   "task": "يبني ٤ تحاضير عيّنة، درس لكل مادة، من الكتب الرسمية.",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
-  },
-  {
    "agent_id": "agent-01MB5WYQDP2SD9V1QGGWXZ5NNQ",
    "name": "مهمة الدرايف إلى جاهز في باتشات",
    "grade": null,
    "subject": null,
    "task": "يبعث مهمة تنظيم الدرايف لوكيل «جاهز» في باتشات و يرجع بالجواب.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T03:05:42Z"
+   "changed_at": "2027-01-01T05:07:01Z"
   },
   {
    "agent_id": "agent-01MB571C99BHRF6QS80NJ49RSD",
@@ -180,6 +162,15 @@
    "task": "ينقل واجهة إضافة نور كاملة لبوابة المعلم و يخلّي أيقونة رقيقة في نور.",
    "waiting_on": null,
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MB7S2YN9T3J46PF23R46S0NX",
+   "name": "نمط المراجعة كالعربية لكل المواد",
+   "grade": null,
+   "subject": null,
+   "task": "يعمّم نمط صفحة المراجعة (خرائط ذهنية و قوائم منسدلة) على كل الصفوف و المواد في جاهز للاختبارات.",
+   "waiting_on": null,
+   "changed_at": "2027-01-01T05:01:15Z"
   },
   {
    "agent_id": "agent-01M8RP62K947C2A42KC1FZYY3P",

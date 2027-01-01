@@ -610,5 +610,9 @@
  "تفكيك REA ليلا بورد": {
   "name": "تفكيك REA ليلا بورد",
   "task": "يثبّت أداة REA و يفكّك ملف يلا بورد باش يطلّع خريطة الوحدات و صيغة ملف الدرس و كيفاش يخدم محرك السبورة."
+ },
+ "Search Console sitemap check": {
+  "name": "فحص خريطة الموقع في Search Console",
+  "task": "يقرا حالة خريطة الموقع في Google Search Console لموقع rouhous.github.io و يبلّغ بالنتيجة."
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T13:21:13+04:00",
+ "updated_at": "2027-01-01T14:53:20+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -35,7 +35,7 @@
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2027-01-01T10:53:13Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "يكمّل مكتبة الموقع: بوابتين، بحث داخلي، و بطاقات ملفات بلا روابط ميتة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T09:20:16Z"
+   "changed_at": "2027-01-01T10:17:09Z"
   },
   {
    "agent_id": "agent-01MB5674TKR3Z7TM6402V227YY",
@@ -83,15 +83,6 @@
    "changed_at": "2027-01-01T04:10:45Z"
   },
   {
-   "agent_id": "agent-01MB5V5P8GP5P77BZ0DVBBN3WA",
-   "name": "تنظيم الدرايف عبر ChatGPT",
-   "grade": null,
-   "subject": null,
-   "task": "يفتح ChatGPT بحسابك، يقرا آخر اقتراح لتنظيم الدرايف، و يطلب منو ينفّذو — المكتبة، مراجعات المواد، و مجلدات المنصات.",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
    "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",
    "name": "تنظيم الدرايف: هيكل JAHEZ معدّلًا على المبني",
    "grade": null,
@@ -107,7 +98,7 @@
    "subject": null,
    "task": "يبني مراجعة و اختبارات وزارية تفاعلية لرياضيات ١٢ أساسية و متقدمة مع شرح الحل.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T07:33:25Z"
+   "changed_at": "2027-01-01T09:33:38Z"
   },
   {
    "agent_id": "agent-01MB7P2A434KXMMRF1S7AXWZKX",
@@ -128,13 +119,22 @@
    "changed_at": "2027-01-01T06:44:27Z"
   },
   {
+   "agent_id": "agent-01MB8DJ2N9DM6J8KQTEYNSSW9H",
+   "name": "متابعة جاهز في باتشات",
+   "grade": null,
+   "subject": null,
+   "task": "يقرا ردود وكيل «جاهز» في مجموعة باتشات و يبلّغ باللي يوصل — بلا ما يبعث هو حاجة.",
+   "waiting_on": null,
+   "changed_at": "2027-01-01T10:47:04Z"
+  },
+  {
    "agent_id": "agent-01MB88T26AS3VAQ8SY7DVH282H",
    "name": "مشروع جوجل للوحة المراقبة",
    "grade": null,
    "subject": null,
    "task": "يبني مشروع Google Cloud «Jahez Dashboard» و يربطو بـAdSense و AdMob و Play Console، و يسلّم المفاتيح في الخزنة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T09:20:50Z"
+   "changed_at": "2027-01-01T10:16:14Z"
   },
   {
    "agent_id": "agent-01MB7ZZAHNZC3R37NAVM7K39FK",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يبني مكتبة صور دائمة في الدرايف مرتّبة بالمادة، و يجمع فيها صور المشروع من المستودعات و الدروس.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T09:20:45Z"
+   "changed_at": "2027-01-01T10:53:04Z"
   },
   {
    "agent_id": "agent-01MB5WYQDP2SD9V1QGGWXZ5NNQ",
@@ -152,7 +152,7 @@
    "subject": null,
    "task": "يبعث مهمة تنظيم الدرايف لوكيل «جاهز» في باتشات و يرجع بالجواب.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T08:54:31Z"
+   "changed_at": "2027-01-01T10:43:33Z"
   },
   {
    "agent_id": "agent-01MB571C99BHRF6QS80NJ49RSD",
@@ -170,7 +170,7 @@
    "subject": null,
    "task": "ينقل واجهة إضافة نور كاملة لبوابة المعلم و يخلّي أيقونة رقيقة في نور.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2027-01-01T10:53:12Z"
   },
   {
    "agent_id": "agent-01MB7S2YN9T3J46PF23R46S0NX",

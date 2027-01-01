@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T18:28:19+04:00",
+ "updated_at": "2027-01-01T18:59:08+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "ينقل المهمة من آخر محادثة في ChatGPT و يكمّلها في AI Studio بعد ما خلصت حصة ChatGPT.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T14:28:02Z"
+   "changed_at": "2027-01-01T14:57:25Z"
   },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -27,6 +27,15 @@
    "task": "يعمّر قسم «ملخصات و ملفات عامة» في صفحة ملخصات المادة بملفات المراجعة و الملخصات، بداية بصف ١٢.",
    "waiting_on": null,
    "changed_at": "2027-01-01T07:07:48Z"
+  },
+  {
+   "agent_id": "agent-01MB8VS2H1HXADRSRHM3YA4YGS",
+   "name": "بحث السبورات المفتوحة",
+   "grade": null,
+   "subject": null,
+   "task": "يلوج على سبورات تعليمية مفتوحة المصدر تصلح لسبورة معلم عربية تخدم بلا إنترنت على الويب و الهاتف.",
+   "waiting_on": null,
+   "changed_at": "2027-01-01T14:53:14Z"
   },
   {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
@@ -72,6 +81,15 @@
    "task": "يعيد ترتيب «تحاضير البنك» و يطبّق قواعد الأرقام و الاتجاه، و يبعث تقرير أولي قبل التعديل الجماعي.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MB8TGQ3473T9GBN8PH9J27E2",
+   "name": "تفكيك REA ليلا بورد",
+   "grade": null,
+   "subject": null,
+   "task": "يثبّت أداة REA و يفكّك ملف يلا بورد باش يطلّع خريطة الوحدات و صيغة ملف الدرس و كيفاش يخدم محرك السبورة.",
+   "waiting_on": null,
+   "changed_at": "2027-01-01T14:38:40Z"
   },
   {
    "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",

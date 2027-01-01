@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T06:10:56+04:00",
+ "updated_at": "2027-01-01T06:41:41+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T01:41:22Z"
+   "changed_at": "2027-01-01T02:41:39Z"
   },
   {
    "agent_id": "agent-01MB59V4Y58ES497APXX10KJPY",
@@ -143,15 +143,6 @@
    "subject": null,
    "task": "يبني ٤ تحاضير عيّنة، درس لكل مادة، من الكتب الرسمية.",
    "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": null
-  },
-  {
-   "agent_id": "agent-01MB4YJB1K2XGTQ69ZVD4XEB81",
-   "name": "فهرسة جوجل: noindex في الموقعين",
-   "grade": null,
-   "subject": null,
-   "task": "يجرد صفحات rouhous.com و myexams.rouhous.com و يطلّع اللي فيها noindex، يصنّفها مقصودة ولا لا، و يشيلو من الصفحات اللي لازم تبان في جوجل.",
-   "waiting_on": null,
    "changed_at": null
   },
   {

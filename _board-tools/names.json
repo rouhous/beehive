@@ -614,5 +614,9 @@
  "Search Console sitemap check": {
   "name": "فحص خريطة الموقع في Search Console",
   "task": "يقرا حالة خريطة الموقع في Google Search Console لموقع rouhous.github.io و يبلّغ بالنتيجة."
+ },
+ "Rihlati speech diagnosis + companion removal": {
+  "name": "رحلتي: إزالة الرفيق و إصلاح النطق",
+  "task": "يشيل «الرفيق» من تطبيق رحلتي، يخلّي طلب الميكروفون عند أول استعمال، و يصلّح مهارة النطق."
  }
 }

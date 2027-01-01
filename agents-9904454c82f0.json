@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T22:03:28+04:00",
+ "updated_at": "2027-01-01T22:34:25+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -27,15 +27,6 @@
    "task": "يعمّر قسم «ملخصات و ملفات عامة» في صفحة ملخصات المادة بملفات المراجعة و الملخصات، بداية بصف ١٢.",
    "waiting_on": null,
    "changed_at": "2027-01-01T07:07:48Z"
-  },
-  {
-   "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
-   "name": "بناء تطبيقات: الاختبارات ورحلتي",
-   "grade": null,
-   "subject": null,
-   "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
-   "waiting_on": null,
-   "changed_at": "2027-01-01T18:03:06Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",

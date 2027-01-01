@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T14:53:20+04:00",
+ "updated_at": "2027-01-01T15:23:55+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -20,22 +20,13 @@
    "changed_at": "2027-01-01T07:07:48Z"
   },
   {
-   "agent_id": "agent-01MB5WGN16QXP7CNX52R69ZPWB",
-   "name": "استرجاع تحاضير رياضيات 10 ف2 (v4)",
-   "grade": null,
-   "subject": null,
-   "task": "يقلّب على دفعة تحاضير رياضيات صف 10 فصل 2 (27 ملف، 78 حصة) اللي تسلّمت 24 ديسمبر، و يرجّع المسارات.",
-   "waiting_on": null,
-   "changed_at": null
-  },
-  {
    "agent_id": "agent-01M9Y4NGNQKGZX57A6H5S2R3MJ",
    "name": "بناء تطبيقات: الاختبارات ورحلتي",
    "grade": null,
    "subject": null,
    "task": "ياخذ بناء تطبيق جاهز للاختبارات ورحلتي من الوكيل اللي قبله ويكمّل النسخ الموقعة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T10:53:13Z"
+   "changed_at": "2027-01-01T10:56:38Z"
   },
   {
    "agent_id": "agent-01MAS4ZSPD1HGZT6X4XZCRZPDF",
@@ -125,7 +116,7 @@
    "subject": null,
    "task": "يقرا ردود وكيل «جاهز» في مجموعة باتشات و يبلّغ باللي يوصل — بلا ما يبعث هو حاجة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T10:47:04Z"
+   "changed_at": "2027-01-01T11:18:44Z"
   },
   {
    "agent_id": "agent-01MB88T26AS3VAQ8SY7DVH282H",
@@ -143,16 +134,7 @@
    "subject": null,
    "task": "يبني مكتبة صور دائمة في الدرايف مرتّبة بالمادة، و يجمع فيها صور المشروع من المستودعات و الدروس.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T10:53:04Z"
-  },
-  {
-   "agent_id": "agent-01MB5WYQDP2SD9V1QGGWXZ5NNQ",
-   "name": "مهمة الدرايف إلى جاهز في باتشات",
-   "grade": null,
-   "subject": null,
-   "task": "يبعث مهمة تنظيم الدرايف لوكيل «جاهز» في باتشات و يرجع بالجواب.",
-   "waiting_on": null,
-   "changed_at": "2027-01-01T10:43:33Z"
+   "changed_at": "2027-01-01T11:19:56Z"
   },
   {
    "agent_id": "agent-01MB571C99BHRF6QS80NJ49RSD",
@@ -170,7 +152,7 @@
    "subject": null,
    "task": "ينقل واجهة إضافة نور كاملة لبوابة المعلم و يخلّي أيقونة رقيقة في نور.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T10:53:12Z"
+   "changed_at": "2027-01-01T10:56:14Z"
   },
   {
    "agent_id": "agent-01MB7S2YN9T3J46PF23R46S0NX",

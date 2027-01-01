@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T02:09:21+04:00",
+ "updated_at": "2027-01-02T02:40:10+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "يشغّل طريقة replica-recon على تطبيق يلا بورد و يطلّع خريطة إعادة البناء.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T21:58:17Z"
+   "changed_at": "2027-01-01T22:29:16Z"
   },
   {
    "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",
@@ -97,7 +97,7 @@
    "grade": null,
    "subject": null,
    "task": "يزيد في رحلتي التحديث و إغلاق الميزة بعد عدد مستخدمين ولا مدة تجربة، مع تحديث إجباري و تنصيب من Play برك.",
-   "waiting_on": null,
+   "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
   },
   {

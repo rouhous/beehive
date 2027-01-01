@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T11:18:21+04:00",
+ "updated_at": "2027-01-01T13:21:13+04:00",
  "agents": [
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -62,7 +62,7 @@
    "subject": null,
    "task": "يكمّل مكتبة الموقع: بوابتين، بحث داخلي، و بطاقات ملفات بلا روابط ميتة.",
    "waiting_on": null,
-   "changed_at": null
+   "changed_at": "2027-01-01T09:20:16Z"
   },
   {
    "agent_id": "agent-01MB5674TKR3Z7TM6402V227YY",
@@ -107,7 +107,7 @@
    "subject": null,
    "task": "يبني مراجعة و اختبارات وزارية تفاعلية لرياضيات ١٢ أساسية و متقدمة مع شرح الحل.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T05:33:14Z"
+   "changed_at": "2027-01-01T07:33:25Z"
   },
   {
    "agent_id": "agent-01MB7P2A434KXMMRF1S7AXWZKX",
@@ -128,13 +128,22 @@
    "changed_at": "2027-01-01T06:44:27Z"
   },
   {
+   "agent_id": "agent-01MB88T26AS3VAQ8SY7DVH282H",
+   "name": "مشروع جوجل للوحة المراقبة",
+   "grade": null,
+   "subject": null,
+   "task": "يبني مشروع Google Cloud «Jahez Dashboard» و يربطو بـAdSense و AdMob و Play Console، و يسلّم المفاتيح في الخزنة.",
+   "waiting_on": null,
+   "changed_at": "2027-01-01T09:20:50Z"
+  },
+  {
    "agent_id": "agent-01MB7ZZAHNZC3R37NAVM7K39FK",
    "name": "مكتبة الصور في الدرايف",
    "grade": null,
    "subject": null,
    "task": "يبني مكتبة صور دائمة في الدرايف مرتّبة بالمادة، و يجمع فيها صور المشروع من المستودعات و الدروس.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T07:17:37Z"
+   "changed_at": "2027-01-01T09:20:45Z"
   },
   {
    "agent_id": "agent-01MB5WYQDP2SD9V1QGGWXZ5NNQ",
@@ -143,7 +152,7 @@
    "subject": null,
    "task": "يبعث مهمة تنظيم الدرايف لوكيل «جاهز» في باتشات و يرجع بالجواب.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T06:52:02Z"
+   "changed_at": "2027-01-01T08:54:31Z"
   },
   {
    "agent_id": "agent-01MB571C99BHRF6QS80NJ49RSD",

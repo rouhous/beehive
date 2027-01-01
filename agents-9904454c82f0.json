@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T03:10:50+04:00",
+ "updated_at": "2027-01-02T03:41:29+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "يشغّل طريقة replica-recon على تطبيق يلا بورد و يطلّع خريطة إعادة البناء.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T23:04:48Z"
+   "changed_at": "2027-01-01T23:35:19Z"
   },
   {
    "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",
@@ -107,7 +107,7 @@
    "subject": null,
    "task": "يبني مراجعة و اختبارات وزارية تفاعلية لرياضيات ١٢ أساسية و متقدمة مع شرح الحل.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T21:34:55Z"
+   "changed_at": "2027-01-01T23:35:04Z"
   },
   {
    "agent_id": "agent-01MB7P2A434KXMMRF1S7AXWZKX",

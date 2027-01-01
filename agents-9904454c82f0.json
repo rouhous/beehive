@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T00:06:38+04:00",
+ "updated_at": "2027-01-02T00:37:18+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "يشغّل طريقة replica-recon على تطبيق يلا بورد و يطلّع خريطة إعادة البناء.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T20:06:07Z"
+   "changed_at": "2027-01-01T20:36:01Z"
   },
   {
    "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",
@@ -117,15 +117,6 @@
    "task": "يصلّح مزامنة الشفاه في مقطع الأفاتار و يدمجو مع فيديو البطاقات في فيديو واحد ١٠٨٠×١٩٢٠.",
    "waiting_on": null,
    "changed_at": "2027-01-01T04:41:53Z"
-  },
-  {
-   "agent_id": "agent-01MB7ZRSTQA6FETBBTW3P0D17J",
-   "name": "صور الدروس ٣د",
-   "grade": null,
-   "subject": null,
-   "task": "يولّد ٢١ صورة تعليمية ثلاثية الأبعاد لدروس الثانوي، بلا نص عربي داخل الصورة.",
-   "waiting_on": null,
-   "changed_at": "2027-01-01T06:44:27Z"
   },
   {
    "agent_id": "agent-01MB88T26AS3VAQ8SY7DVH282H",

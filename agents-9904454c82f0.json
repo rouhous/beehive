@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T04:43:06+04:00",
+ "updated_at": "2027-01-02T05:13:49+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "يشغّل طريقة replica-recon على تطبيق يلا بورد و يطلّع خريطة إعادة البناء.",
    "waiting_on": null,
-   "changed_at": "2027-01-02T00:36:18Z"
+   "changed_at": "2027-01-02T01:06:46Z"
   },
   {
    "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",

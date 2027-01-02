@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T07:47:23+04:00",
+ "updated_at": "2027-01-02T08:18:04+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "ينقل المهمة من آخر محادثة في ChatGPT و يكمّلها في AI Studio بعد ما خلصت حصة ChatGPT.",
    "waiting_on": null,
-   "changed_at": "2027-01-02T03:47:16Z"
+   "changed_at": "2027-01-02T04:00:59Z"
   },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "يشيل «الرفيق» من تطبيق رحلتي، يخلّي طلب الميكروفون عند أول استعمال، و يصلّح مهارة النطق.",
    "waiting_on": null,
-   "changed_at": "2027-01-02T03:39:04Z"
+   "changed_at": "2027-01-02T03:50:21Z"
   },
   {
    "agent_id": "agent-01MB9C8M1YF3FJSBDGJKA4T9QB",
@@ -97,7 +97,7 @@
    "grade": null,
    "subject": null,
    "task": "يزيد في رحلتي التحديث و إغلاق الميزة بعد عدد مستخدمين ولا مدة تجربة، مع تحديث إجباري و تنصيب من Play برك.",
-   "waiting_on": "ينتظر ردك أو قرارك",
+   "waiting_on": null,
    "changed_at": "2027-01-02T03:42:30Z"
   },
   {
@@ -106,8 +106,8 @@
    "grade": null,
    "subject": null,
    "task": "يطبّق هجرة جداول الحسابات و الاستحقاقات على قاعدة رحلتي في سوبابيز و يتأكد إنها تخدم.",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2027-01-02T03:47:15Z"
+   "waiting_on": null,
+   "changed_at": "2027-01-02T03:53:01Z"
   },
   {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
@@ -117,15 +117,6 @@
    "task": "يبني مراجعة و اختبارات وزارية تفاعلية لرياضيات ١٢ أساسية و متقدمة مع شرح الحل.",
    "waiting_on": null,
    "changed_at": "2027-01-02T03:35:34Z"
-  },
-  {
-   "agent_id": "agent-01MB7P2A434KXMMRF1S7AXWZKX",
-   "name": "سؤال اليوم: دمج ومزامنة",
-   "grade": null,
-   "subject": null,
-   "task": "يصلّح مزامنة الشفاه في مقطع الأفاتار و يدمجو مع فيديو البطاقات في فيديو واحد ١٠٨٠×١٩٢٠.",
-   "waiting_on": null,
-   "changed_at": "2027-01-01T04:41:53Z"
   },
   {
    "agent_id": "agent-01MB88T26AS3VAQ8SY7DVH282H",

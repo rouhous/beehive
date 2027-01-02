@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T12:23:48+04:00",
+ "updated_at": "2027-01-02T13:56:12+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "يكمّل مكتبة الموقع: بوابتين، بحث داخلي، و بطاقات ملفات بلا روابط ميتة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T10:17:09Z"
+   "changed_at": "2027-01-02T09:06:19Z"
   },
   {
    "agent_id": "agent-01MB5674TKR3Z7TM6402V227YY",
@@ -81,6 +81,15 @@
    "task": "ينفّذ هيكل JAHEZ على الدرايف بعد ما تعرض الخطة عليه — بلا حذف.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MBASG7EJ3KKJAX8J7H8F74VB",
+   "name": "دراسة إنستغرام جديدة عبر كلود",
+   "grade": null,
+   "subject": null,
+   "task": "يطلب من كلود فحص و دراسة جديدة لحساب جاهز للتعليم على إنستغرام و يرجّع الناتج بالعربي.",
+   "waiting_on": null,
+   "changed_at": "2027-01-02T09:31:13Z"
   },
   {
    "agent_id": "agent-01MB9BT97QWRNRFHSDJ87AKXCK",
@@ -116,16 +125,7 @@
    "subject": null,
    "task": "يبني مراجعة و اختبارات وزارية تفاعلية لرياضيات ١٢ أساسية و متقدمة مع شرح الحل.",
    "waiting_on": null,
-   "changed_at": "2027-01-02T07:36:03Z"
-  },
-  {
-   "agent_id": "agent-01MB88T26AS3VAQ8SY7DVH282H",
-   "name": "مشروع جوجل للوحة المراقبة",
-   "grade": null,
-   "subject": null,
-   "task": "يبني مشروع Google Cloud «Jahez Dashboard» و يربطو بـAdSense و AdMob و Play Console، و يسلّم المفاتيح في الخزنة.",
-   "waiting_on": null,
-   "changed_at": "2027-01-02T08:20:49Z"
+   "changed_at": "2027-01-02T09:36:15Z"
   },
   {
    "agent_id": "agent-01MB8NZ89N6BK21P1Y92HH5CPJ",
@@ -171,6 +171,15 @@
    "task": "يكمل خطة التسويق والأسعار لجاهز لِنور.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MBASR5T774K1ZZEPXBBAB2PW",
+   "name": "يوتيوب: هل المشاهدات تكتمل؟",
+   "grade": null,
+   "subject": null,
+   "task": "يقرا أرقام يوتيوب استوديو الحقيقية لكل فيديو و يرجّع جدول بالمشاهدات و متوسط المدة و نسبة المشاهدة.",
+   "waiting_on": null,
+   "changed_at": "2027-01-02T08:59:35Z"
   }
  ]
 }

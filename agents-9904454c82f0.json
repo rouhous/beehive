@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T10:20:58+04:00",
+ "updated_at": "2027-01-02T10:51:39+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -126,15 +126,6 @@
    "task": "يبني مشروع Google Cloud «Jahez Dashboard» و يربطو بـAdSense و AdMob و Play Console، و يسلّم المفاتيح في الخزنة.",
    "waiting_on": null,
    "changed_at": "2027-01-01T10:16:14Z"
-  },
-  {
-   "agent_id": "agent-01MB7ZZAHNZC3R37NAVM7K39FK",
-   "name": "مكتبة الصور في الدرايف",
-   "grade": null,
-   "subject": null,
-   "task": "يبني مكتبة صور دائمة في الدرايف مرتّبة بالمادة، و يجمع فيها صور المشروع من المستودعات و الدروس.",
-   "waiting_on": null,
-   "changed_at": "2027-01-02T05:46:22Z"
   },
   {
    "agent_id": "agent-01MB8NZ89N6BK21P1Y92HH5CPJ",

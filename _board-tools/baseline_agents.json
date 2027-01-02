@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T07:47:23+04:00",
+ "updated_at": "2027-01-02T13:56:12+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "ينقل المهمة من آخر محادثة في ChatGPT و يكمّلها في AI Studio بعد ما خلصت حصة ChatGPT.",
    "waiting_on": null,
-   "changed_at": "2027-01-02T03:47:16Z"
+   "changed_at": "2027-01-02T04:00:59Z"
   },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2027-01-02T03:29:37Z"
+   "changed_at": "2027-01-02T06:12:28Z"
   },
   {
    "agent_id": "agent-01MB7RPEVGGCKWCWDSNH8JX6SY",
@@ -53,7 +53,7 @@
    "subject": null,
    "task": "يكمّل مكتبة الموقع: بوابتين، بحث داخلي، و بطاقات ملفات بلا روابط ميتة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T10:17:09Z"
+   "changed_at": "2027-01-02T09:06:19Z"
   },
   {
    "agent_id": "agent-01MB5674TKR3Z7TM6402V227YY",
@@ -83,13 +83,22 @@
    "changed_at": null
   },
   {
+   "agent_id": "agent-01MBASG7EJ3KKJAX8J7H8F74VB",
+   "name": "دراسة إنستغرام جديدة عبر كلود",
+   "grade": null,
+   "subject": null,
+   "task": "يطلب من كلود فحص و دراسة جديدة لحساب جاهز للتعليم على إنستغرام و يرجّع الناتج بالعربي.",
+   "waiting_on": null,
+   "changed_at": "2027-01-02T09:31:13Z"
+  },
+  {
    "agent_id": "agent-01MB9BT97QWRNRFHSDJ87AKXCK",
    "name": "رحلتي: إزالة الرفيق و إصلاح النطق",
    "grade": null,
    "subject": null,
    "task": "يشيل «الرفيق» من تطبيق رحلتي، يخلّي طلب الميكروفون عند أول استعمال، و يصلّح مهارة النطق.",
    "waiting_on": null,
-   "changed_at": "2027-01-02T03:39:04Z"
+   "changed_at": "2027-01-02T03:50:21Z"
   },
   {
    "agent_id": "agent-01MB9C8M1YF3FJSBDGJKA4T9QB",
@@ -97,7 +106,7 @@
    "grade": null,
    "subject": null,
    "task": "يزيد في رحلتي التحديث و إغلاق الميزة بعد عدد مستخدمين ولا مدة تجربة، مع تحديث إجباري و تنصيب من Play برك.",
-   "waiting_on": "ينتظر ردك أو قرارك",
+   "waiting_on": null,
    "changed_at": "2027-01-02T03:42:30Z"
   },
   {
@@ -106,8 +115,8 @@
    "grade": null,
    "subject": null,
    "task": "يطبّق هجرة جداول الحسابات و الاستحقاقات على قاعدة رحلتي في سوبابيز و يتأكد إنها تخدم.",
-   "waiting_on": "ينتظر ردك أو قرارك",
-   "changed_at": "2027-01-02T03:47:15Z"
+   "waiting_on": null,
+   "changed_at": "2027-01-02T03:53:01Z"
   },
   {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
@@ -116,34 +125,7 @@
    "subject": null,
    "task": "يبني مراجعة و اختبارات وزارية تفاعلية لرياضيات ١٢ أساسية و متقدمة مع شرح الحل.",
    "waiting_on": null,
-   "changed_at": "2027-01-02T03:35:34Z"
-  },
-  {
-   "agent_id": "agent-01MB7P2A434KXMMRF1S7AXWZKX",
-   "name": "سؤال اليوم: دمج ومزامنة",
-   "grade": null,
-   "subject": null,
-   "task": "يصلّح مزامنة الشفاه في مقطع الأفاتار و يدمجو مع فيديو البطاقات في فيديو واحد ١٠٨٠×١٩٢٠.",
-   "waiting_on": null,
-   "changed_at": "2027-01-01T04:41:53Z"
-  },
-  {
-   "agent_id": "agent-01MB88T26AS3VAQ8SY7DVH282H",
-   "name": "مشروع جوجل للوحة المراقبة",
-   "grade": null,
-   "subject": null,
-   "task": "يبني مشروع Google Cloud «Jahez Dashboard» و يربطو بـAdSense و AdMob و Play Console، و يسلّم المفاتيح في الخزنة.",
-   "waiting_on": null,
-   "changed_at": "2027-01-01T10:16:14Z"
-  },
-  {
-   "agent_id": "agent-01MB7ZZAHNZC3R37NAVM7K39FK",
-   "name": "مكتبة الصور في الدرايف",
-   "grade": null,
-   "subject": null,
-   "task": "يبني مكتبة صور دائمة في الدرايف مرتّبة بالمادة، و يجمع فيها صور المشروع من المستودعات و الدروس.",
-   "waiting_on": null,
-   "changed_at": "2027-01-02T03:30:20Z"
+   "changed_at": "2027-01-02T09:36:15Z"
   },
   {
    "agent_id": "agent-01MB8NZ89N6BK21P1Y92HH5CPJ",
@@ -189,6 +171,15 @@
    "task": "يكمل خطة التسويق والأسعار لجاهز لِنور.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MBASR5T774K1ZZEPXBBAB2PW",
+   "name": "يوتيوب: هل المشاهدات تكتمل؟",
+   "grade": null,
+   "subject": null,
+   "task": "يقرا أرقام يوتيوب استوديو الحقيقية لكل فيديو و يرجّع جدول بالمشاهدات و متوسط المدة و نسبة المشاهدة.",
+   "waiting_on": null,
+   "changed_at": "2027-01-02T08:59:35Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T11:53:05+04:00",
+ "updated_at": "2027-01-02T12:23:48+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -125,7 +125,7 @@
    "subject": null,
    "task": "يبني مشروع Google Cloud «Jahez Dashboard» و يربطو بـAdSense و AdMob و Play Console، و يسلّم المفاتيح في الخزنة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T10:16:14Z"
+   "changed_at": "2027-01-02T08:20:49Z"
   },
   {
    "agent_id": "agent-01MB8NZ89N6BK21P1Y92HH5CPJ",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T00:06:38+04:00",
+ "updated_at": "2027-01-02T07:47:23+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "ينقل المهمة من آخر محادثة في ChatGPT و يكمّلها في AI Studio بعد ما خلصت حصة ChatGPT.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T15:14:09Z"
+   "changed_at": "2027-01-02T03:47:16Z"
   },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T07:04:42Z"
+   "changed_at": "2027-01-02T03:29:37Z"
   },
   {
    "agent_id": "agent-01MB7RPEVGGCKWCWDSNH8JX6SY",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "يشغّل طريقة replica-recon على تطبيق يلا بورد و يطلّع خريطة إعادة البناء.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T20:06:07Z"
+   "changed_at": "2027-01-02T02:43:32Z"
   },
   {
    "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "يشيل «الرفيق» من تطبيق رحلتي، يخلّي طلب الميكروفون عند أول استعمال، و يصلّح مهارة النطق.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T19:35:52Z"
+   "changed_at": "2027-01-02T03:39:04Z"
   },
   {
    "agent_id": "agent-01MB9C8M1YF3FJSBDGJKA4T9QB",
@@ -97,8 +97,17 @@
    "grade": null,
    "subject": null,
    "task": "يزيد في رحلتي التحديث و إغلاق الميزة بعد عدد مستخدمين ولا مدة تجربة، مع تحديث إجباري و تنصيب من Play برك.",
-   "waiting_on": null,
-   "changed_at": null
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2027-01-02T03:42:30Z"
+  },
+  {
+   "agent_id": "agent-01MBA7VZRZ9BWZ9KFNRAF4ZHE5",
+   "name": "رحلتي: تطبيق الجداول على سوبابيز",
+   "grade": null,
+   "subject": null,
+   "task": "يطبّق هجرة جداول الحسابات و الاستحقاقات على قاعدة رحلتي في سوبابيز و يتأكد إنها تخدم.",
+   "waiting_on": "ينتظر ردك أو قرارك",
+   "changed_at": "2027-01-02T03:47:15Z"
   },
   {
    "agent_id": "agent-01MB0EYMN2V31H942982NGGF2H",
@@ -107,7 +116,7 @@
    "subject": null,
    "task": "يبني مراجعة و اختبارات وزارية تفاعلية لرياضيات ١٢ أساسية و متقدمة مع شرح الحل.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T19:34:44Z"
+   "changed_at": "2027-01-02T03:35:34Z"
   },
   {
    "agent_id": "agent-01MB7P2A434KXMMRF1S7AXWZKX",
@@ -117,15 +126,6 @@
    "task": "يصلّح مزامنة الشفاه في مقطع الأفاتار و يدمجو مع فيديو البطاقات في فيديو واحد ١٠٨٠×١٩٢٠.",
    "waiting_on": null,
    "changed_at": "2027-01-01T04:41:53Z"
-  },
-  {
-   "agent_id": "agent-01MB7ZRSTQA6FETBBTW3P0D17J",
-   "name": "صور الدروس ٣د",
-   "grade": null,
-   "subject": null,
-   "task": "يولّد ٢١ صورة تعليمية ثلاثية الأبعاد لدروس الثانوي، بلا نص عربي داخل الصورة.",
-   "waiting_on": null,
-   "changed_at": "2027-01-01T06:44:27Z"
   },
   {
    "agent_id": "agent-01MB88T26AS3VAQ8SY7DVH282H",
@@ -143,7 +143,7 @@
    "subject": null,
    "task": "يبني مكتبة صور دائمة في الدرايف مرتّبة بالمادة، و يجمع فيها صور المشروع من المستودعات و الدروس.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T11:19:56Z"
+   "changed_at": "2027-01-02T03:30:20Z"
   },
   {
    "agent_id": "agent-01MB8NZ89N6BK21P1Y92HH5CPJ",

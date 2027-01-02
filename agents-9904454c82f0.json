@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T17:01:47+04:00",
+ "updated_at": "2027-01-02T17:31:03+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يبني صفحة تواصل برابط عشوائي، بلا حساب، بدخول بموافقتك و شكل بحال واتساب.",
    "waiting_on": null,
-   "changed_at": "2027-01-02T12:53:09Z"
+   "changed_at": "2027-01-02T13:26:16Z"
   },
   {
    "agent_id": "agent-01MB8NZ89N6BK21P1Y92HH5CPJ",
@@ -180,6 +180,15 @@
    "task": "يكمل خطة التسويق والأسعار لجاهز لِنور.",
    "waiting_on": "ينتظر ردك أو قرارك",
    "changed_at": null
+  },
+  {
+   "agent_id": "agent-01MBB96H2H8A0E6SJJYPGT16FH",
+   "name": "وكيل الغرفة: يقرأ ويردّ",
+   "grade": null,
+   "subject": null,
+   "task": "يقرا رسائل غرفة التواصل على chat.rouhous.com و يردّ عليها.",
+   "waiting_on": null,
+   "changed_at": "2027-01-02T13:30:26Z"
   },
   {
    "agent_id": "agent-01MBASR5T774K1ZZEPXBBAB2PW",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T09:19:36+04:00",
+ "updated_at": "2027-01-02T09:50:16+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -17,7 +17,7 @@
    "subject": null,
    "task": "يكمل بناء My Exams صف بصف ويضيف صفحة الدرس والتغذية الراجعة.",
    "waiting_on": null,
-   "changed_at": "2027-01-02T05:19:26Z"
+   "changed_at": "2027-01-02T05:49:00Z"
   },
   {
    "agent_id": "agent-01MB7RPEVGGCKWCWDSNH8JX6SY",
@@ -116,7 +116,7 @@
    "subject": null,
    "task": "يبني مراجعة و اختبارات وزارية تفاعلية لرياضيات ١٢ أساسية و متقدمة مع شرح الحل.",
    "waiting_on": null,
-   "changed_at": "2027-01-02T03:35:34Z"
+   "changed_at": "2027-01-02T05:35:47Z"
   },
   {
    "agent_id": "agent-01MB88T26AS3VAQ8SY7DVH282H",
@@ -134,7 +134,7 @@
    "subject": null,
    "task": "يبني مكتبة صور دائمة في الدرايف مرتّبة بالمادة، و يجمع فيها صور المشروع من المستودعات و الدروس.",
    "waiting_on": null,
-   "changed_at": "2027-01-02T03:30:20Z"
+   "changed_at": "2027-01-02T05:46:22Z"
   },
   {
    "agent_id": "agent-01MB8NZ89N6BK21P1Y92HH5CPJ",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T06:15:05+04:00",
+ "updated_at": "2027-01-02T06:45:57+04:00",
  "agents": [
   {
    "agent_id": "agent-01MB8SNEBV5M38K36ESWJJGQZ3",
@@ -8,7 +8,7 @@
    "subject": null,
    "task": "ينقل المهمة من آخر محادثة في ChatGPT و يكمّلها في AI Studio بعد ما خلصت حصة ChatGPT.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T15:14:09Z"
+   "changed_at": "2027-01-02T02:44:36Z"
   },
   {
    "agent_id": "agent-01M9BABFNW1QRSXVRCBHYVGY6B",
@@ -71,7 +71,7 @@
    "subject": null,
    "task": "يشغّل طريقة replica-recon على تطبيق يلا بورد و يطلّع خريطة إعادة البناء.",
    "waiting_on": null,
-   "changed_at": "2027-01-02T02:07:45Z"
+   "changed_at": "2027-01-02T02:43:32Z"
   },
   {
    "agent_id": "agent-01MB58NSD18TYY2Z231618XZ82",
@@ -89,7 +89,7 @@
    "subject": null,
    "task": "يشيل «الرفيق» من تطبيق رحلتي، يخلّي طلب الميكروفون عند أول استعمال، و يصلّح مهارة النطق.",
    "waiting_on": null,
-   "changed_at": "2027-01-01T19:35:52Z"
+   "changed_at": "2027-01-02T02:45:45Z"
   },
   {
    "agent_id": "agent-01MB9C8M1YF3FJSBDGJKA4T9QB",
